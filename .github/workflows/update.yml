@@ -1,77 +1,65 @@
 name: KBCT IPTV V5
 
 on:
-schedule:
-- cron: '5 */3 * * *'
-workflow_dispatch:
+  schedule:
+    - cron: '5 */3 * * *'
+
+  workflow_dispatch:
 
 permissions:
-contents: write
+  contents: write
 
 concurrency:
-group: kbct-v5
-cancel-in-progress: false
+  group: kbct-v5
+  cancel-in-progress: false
 
 jobs:
-update:
-runs-on: ubuntu-latest
-timeout-minutes: 10
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
 
-steps:
-  - name: Setup Node.js
-    uses: actions/setup-node@v4
-    with:
-      node-version: '22'
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
 
-  - name: Download Generator
-    env:
-      TOKEN: ${{ github.token }}
-      REPO: ${{ github.repository }}
-      BRANCH: ${{ github.event.repository.default_branch }}
-    run: |
-      set -euo pipefail
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
 
-      API="https://api.github.com/repos/$REPO/contents/index.js?ref=$BRANCH"
+      - name: Run IPTV Generator
+        run: node index.js
 
-      curl --fail --silent --show-error \
-        --retry 3 \
-        --retry-delay 2 \
-        -H "Authorization: Bearer $TOKEN" \
-        -H "Accept: application/vnd.github+json" \
-        -H "X-GitHub-Api-Version: 2022-11-28" \
-        "$API" -o index.json
+      - name: Verify Playlist
+        run: |
+          if [ ! -s Copy/kbct.m3u ]; then
+            echo "Playlist missing or empty"
+            exit 1
+          fi
 
-      node <<'NODE'
-      const fs = require('fs');
+          grep -q '^#EXTM3U' Copy/kbct.m3u || exit 1
 
-      const data = JSON.parse(fs.readFileSync('index.json', 'utf8'));
+          echo "Playlist verified."
 
-      if (!data.content || data.encoding !== 'base64') {
-        throw new Error('Unable to download index.js from repository.');
-      }
+      - name: Commit and Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      fs.writeFileSync(
-        'index.js',
-        Buffer.from(data.content.replace(/\n/g, ''), 'base64')
-      );
+          git add Copy/kbct.m3u Copy/kbct-backup.m3u
 
-      console.log('Generator downloaded successfully.');
-      NODE
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto Update KBCT IPTV V5"
+            git push
+          else
+            echo "No changes detected."
+          fi
 
-      rm -f index.json
-
-  - name: Run Generator
-    env:
-      GITHUB_TOKEN: ${{ github.token }}
-      GITHUB_REPOSITORY: ${{ github.repository }}
-      GITHUB_BRANCH: ${{ github.event.repository.default_branch }}
-    run: node index.js
-
-  - name: Workflow Summary
-    if: always()
-    run: |
-      echo "# KBCT IPTV V5" >> "$GITHUB_STEP_SUMMARY"
-      echo "- Generator: index.js" >> "$GITHUB_STEP_SUMMARY"
-      echo "- Output: Copy/kbct.m3u" >> "$GITHUB_STEP_SUMMARY"
-      echo "- Schedule: Every 3 hours, at minute 5 (UTC)" >> "$GITHUB_STEP_SUMMARY"
-      echo "- Source access: Check generator logs" >> "$GITHUB_STEP_SUMMARY"
+      - name: Workflow Summary
+        if: always()
+        run: |
+          echo "# KBCT IPTV V5" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Node.js: 22" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Environment Variables: None" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Output: Copy/kbct.m3u" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Schedule: Every 3 hours" >> "$GITHUB_STEP_SUMMARY"
