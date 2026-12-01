@@ -4,7 +4,7 @@ const CONFIG = Object.freeze({
 
     APP: "KBCT IPTV GENERATOR",
 
-    VERSION: "2.0.0",
+    VERSION: "3.0.0",
 
     SOURCE:
         "https://go.skym3u.dev/fgs3fc.m3u?s=85f2",
@@ -14,12 +14,14 @@ const CONFIG = Object.freeze({
 
     BRANCH: "main",
 
+    TIMEOUT: 60000,
+
+    RETRIES: 4,
+
+    RETRY_DELAY: 3000,
+
     USER_AGENT:
-        "Mozilla/5.0 (Linux; Android 16) KBCT-IPTV/2.0",
-
-    TIMEOUT: 45000,
-
-    MAX_REDIRECTS: 8,
+        "KBCT-IPTV-Generator/3.0",
 
     MIN_CHANNELS: 1,
 
@@ -32,7 +34,6 @@ const CONFIG = Object.freeze({
         "sky m3u",
         "subscribe now",
         "join telegram",
-        "join our channel",
         "telegram promo"
     ]
 
@@ -51,27 +52,37 @@ function log(type, message) {
 
 }
 
+function env(name, fallback = "") {
+
+    return process.env[name] || fallback;
+
+}
+
 function requiredEnv(name) {
 
-    const value = process.env[name];
+    const value = env(name);
 
     if (!value) {
-        throw new Error(`Missing environment: ${name}`);
+        throw new Error(`Missing environment variable: ${name}`);
     }
 
     return value;
 
 }
 
-// --------------------------------------
+// ======================================
 // HTTP ENGINE
-// --------------------------------------
+// ======================================
 
-async function request(url, options = {}, redirects = 0) {
+async function httpRequest(
+    url,
+    options = {},
+    redirects = 0
+) {
 
     const controller = new AbortController();
 
-    const timer = setTimeout(
+    const timeout = setTimeout(
         () => controller.abort(),
         CONFIG.TIMEOUT
     );
@@ -107,25 +118,22 @@ async function request(url, options = {}, redirects = 0) {
                 response.headers.get("location");
 
             if (!location) {
-                throw new Error("Redirect without location");
+                throw new Error("Invalid redirect");
             }
 
-            if (redirects >= CONFIG.MAX_REDIRECTS) {
-                throw new Error("Maximum redirects reached");
+            if (redirects >= 8) {
+                throw new Error("Too many redirects");
             }
 
-            return request(
-                new URL(location, url).href,
+            const nextURL = new URL(
+                location,
+                url
+            ).href;
+
+            return await httpRequest(
+                nextURL,
                 options,
                 redirects + 1
-            );
-
-        }
-
-        if (!response.ok) {
-
-            throw new Error(
-                `HTTP ${response.status}: ${url}`
             );
 
         }
@@ -134,123 +142,144 @@ async function request(url, options = {}, redirects = 0) {
 
     } finally {
 
-        clearTimeout(timer);
+        clearTimeout(timeout);
 
     }
 
 }
 
-// --------------------------------------
-// SOURCE DOWNLOAD
-// --------------------------------------
+// ======================================
+// SOURCE ENGINE
+// ======================================
 
 async function downloadPlaylist() {
 
-    log("DOWNLOAD", "Downloading source playlist");
+    const source = env(
+        "SOURCE_URL",
+        CONFIG.SOURCE
+    );
 
-    const response = await request(CONFIG.SOURCE);
+    const headers = {
 
-    const content = await response.text();
+        "User-Agent":
+            env("SOURCE_USER_AGENT", CONFIG.USER_AGENT),
 
-    if (!content || content.length < 10) {
+        "Accept":
+            "application/vnd.apple.mpegurl, application/x-mpegURL, */*",
 
-        throw new Error("Source playlist is empty");
+        "Accept-Language":
+            "en-US,en;q=0.9"
+
+    };
+
+    // Optional provider-authorized headers.
+
+    if (env("SOURCE_REFERER")) {
+
+        headers["Referer"] =
+            env("SOURCE_REFERER");
 
     }
 
-    if (!content.includes("#EXTM3U")) {
+    if (env("SOURCE_AUTHORIZATION")) {
 
-        throw new Error(
-            "Source is not a valid M3U playlist"
-        );
+        headers["Authorization"] =
+            env("SOURCE_AUTHORIZATION");
 
     }
 
-    log(
-        "DOWNLOAD",
-        `Downloaded ${content.length} characters`
-    );
+    for (
+        let attempt = 1;
+        attempt <= CONFIG.RETRIES;
+        attempt++
+    ) {
 
-    return content;
+        try {
+
+            log(
+                "SOURCE",
+                `Download attempt ${attempt}/${CONFIG.RETRIES}`
+            );
+
+            const response = await httpRequest(
+                source,
+                {
+                    method: "GET",
+                    headers
+                }
+            );
+
+            if (response.status === 403) {
+
+                throw new Error(
+                    "HTTP 403: Source server denied access. Check provider authorization or IP restrictions."
+                );
+
+            }
+
+            if (!response.ok) {
+
+                throw new Error(
+                    `HTTP ${response.status}`
+                );
+
+            }
+
+            const content = await response.text();
+
+            if (!content || content.length < 10) {
+
+                throw new Error(
+                    "Empty playlist response"
+                );
+
+            }
+
+            if (!content.includes("#EXTM3U")) {
+
+                throw new Error(
+                    "Invalid M3U response or HTML page received"
+                );
+
+            }
+
+            log(
+                "SOURCE",
+                `Downloaded ${content.length} characters`
+            );
+
+            return content;
+
+        } catch (error) {
+
+            log(
+                "WARNING",
+                error.message
+            );
+
+            if (attempt === CONFIG.RETRIES) {
+
+                throw new Error(
+                    `Source download failed: ${error.message}`
+                );
+
+            }
+
+            await sleep(
+                CONFIG.RETRY_DELAY * attempt
+            );
+
+        }
+
+    }
+
+    throw new Error("Source unavailable");
 
 }
 
-// --------------------------------------
-// PROMO DETECTION
-// --------------------------------------
-
-function isPromotional(entry) {
-
-    const metadata = entry
-        .filter(line => line.startsWith("#"))
-        .join(" ")
-        .toLowerCase();
-
-    return CONFIG.REMOVE_KEYWORDS.some(keyword =>
-        metadata.includes(keyword)
-    );
-
-}
-
-// --------------------------------------
-// CHANNEL INFORMATION
-// --------------------------------------
-
-function getChannelName(entry) {
-
-    const line = entry.find(item =>
-        item.startsWith("#EXTINF:")
-    );
-
-    if (!line) return "";
-
-    const index = line.lastIndexOf(",");
-
-    return index >= 0
-        ? line.slice(index + 1).trim()
-        : "";
-
-}
-
-function getGroup(entry) {
-
-    const extinf = entry.find(line =>
-        line.startsWith("#EXTINF:")
-    );
-
-    if (!extinf) return "";
-
-    const match = extinf.match(
-        /group-title="([^"]*)"/i
-    );
-
-    return match ? match[1].trim() : "";
-
-}
-
-function getStream(entry) {
-
-    return entry.find(line => {
-
-        const value = line.trim();
-
-        return /^https?:\/\//i.test(value);
-
-    }) || "";
-
-}
-
-function normalize(value) {
-
-    return value
-        .toLowerCase()
-        .replace(/[^a-z0-9]/g, "");
-
-}
-
-// --------------------------------------
-// ADVANCED M3U PARSER
-// --------------------------------------
+// ======================================
+// PLAYLIST PARSER
+// ======================================
 
 function parsePlaylist(content) {
 
@@ -258,6 +287,16 @@ function parsePlaylist(content) {
         .replace(/^\uFEFF/, "")
         .split(/\r?\n/)
         .map(line => line.trim());
+
+    if (
+        !lines.some(line =>
+            line.startsWith("#EXTM3U")
+        )
+    ) {
+
+        throw new Error("Invalid M3U header");
+
+    }
 
     const entries = [];
 
@@ -274,7 +313,9 @@ function parsePlaylist(content) {
         if (line.startsWith("#EXTINF:")) {
 
             if (current.length) {
+
                 entries.push(current);
+
             }
 
             current = [line];
@@ -300,49 +341,95 @@ function parsePlaylist(content) {
     }
 
     if (current.length) {
+
         entries.push(current);
+
     }
 
     return entries;
 
 }
 
-// --------------------------------------
-// STREAM VALIDATION
-// --------------------------------------
+// ======================================
+// CHANNEL INFORMATION
+// ======================================
 
-function validStream(stream) {
+function getChannelName(entry) {
 
-    if (!stream) return false;
+    const line = entry.find(item =>
+        item.startsWith("#EXTINF:")
+    );
 
-    try {
+    if (!line) return "";
 
-        const url = new URL(stream);
+    const index = line.lastIndexOf(",");
 
-        return (
-            url.protocol === "http:" ||
-            url.protocol === "https:"
-        );
-
-    } catch {
-
-        return false;
-
-    }
+    return index >= 0
+        ? line.slice(index + 1).trim()
+        : "";
 
 }
 
-// --------------------------------------
-// DUPLICATE ENGINE
-// --------------------------------------
+function getGroup(entry) {
+
+    const line = entry.find(item =>
+        item.startsWith("#EXTINF:")
+    );
+
+    if (!line) return "";
+
+    const match = line.match(
+        /group-title="([^"]*)"/i
+    );
+
+    return match ? match[1].trim() : "";
+
+}
+
+function getStream(entry) {
+
+    return entry.find(line =>
+        /^https?:\/\//i.test(line)
+    ) || "";
+
+}
+
+function normalize(value) {
+
+    return value
+        .toLowerCase()
+        .replace(/[^a-z0-9]/g, "");
+
+}
+
+// ======================================
+// PROMO FILTER
+// ======================================
+
+function isPromo(entry) {
+
+    const metadata = entry
+        .filter(line =>
+            line.startsWith("#EXTINF:")
+        )
+        .join(" ")
+        .toLowerCase();
+
+    return CONFIG.REMOVE_KEYWORDS.some(
+        keyword => metadata.includes(keyword)
+    );
+
+}
+
+// ======================================
+// DUPLICATE FILTER
+// ======================================
 
 function processPlaylist(entries) {
 
     const output = [];
 
     const seenStreams = new Set();
-
-    const seenChannels = new Set();
 
     const stats = {
 
@@ -364,9 +451,7 @@ function processPlaylist(entries) {
 
         const stream = getStream(entry);
 
-        const group = getGroup(entry);
-
-        if (!name || !validStream(stream)) {
+        if (!name || !stream) {
 
             stats.invalid++;
 
@@ -374,10 +459,7 @@ function processPlaylist(entries) {
 
         }
 
-        // Remove promotional metadata only.
-        // Stream URLs and key references are preserved.
-
-        if (isPromotional(entry)) {
+        if (isPromo(entry)) {
 
             stats.promo++;
 
@@ -385,7 +467,31 @@ function processPlaylist(entries) {
 
         }
 
-        // Exact duplicate stream detection.
+        let validURL;
+
+        try {
+
+            validURL = new URL(stream);
+
+            if (
+                !["http:", "https:"].includes(
+                    validURL.protocol
+                )
+            ) {
+                throw new Error("Invalid protocol");
+            }
+
+        } catch {
+
+            stats.invalid++;
+
+            continue;
+
+        }
+
+        // Exact stream duplicate removal.
+        // Different streams with the same channel name
+        // are retained.
 
         const streamKey = stream.trim();
 
@@ -397,22 +503,7 @@ function processPlaylist(entries) {
 
         }
 
-        // Duplicate channel detection.
-
-        const channelKey =
-            normalize(name) + "|" + normalize(group);
-
-        if (seenChannels.has(channelKey)) {
-
-            stats.duplicate++;
-
-            continue;
-
-        }
-
         seenStreams.add(streamKey);
-
-        seenChannels.add(channelKey);
 
         output.push(entry);
 
@@ -421,54 +512,52 @@ function processPlaylist(entries) {
     stats.final = output.length;
 
     return {
-
         entries: output,
-
         stats
-
     };
 
 }
 
-// --------------------------------------
+// ======================================
 // PLAYLIST BUILDER
-// --------------------------------------
+// ======================================
 
 function buildPlaylist(entries) {
 
-    const output = ["#EXTM3U"];
+    const result = ["#EXTM3U"];
 
     for (const entry of entries) {
 
-        output.push(...entry);
+        result.push(...entry);
 
     }
 
-    return output.join("\n") + "\n";
+    return result.join("\n") + "\n";
 
 }
 
-// --------------------------------------
-// GITHUB API ENGINE
-// --------------------------------------
+// ======================================
+// GITHUB API
+// ======================================
 
-async function githubRequest(url, options = {}) {
+async function githubAPI(url, options = {}) {
 
     const token = requiredEnv("GITHUB_TOKEN");
 
-    const response = await request(url, {
+    return httpRequest(url, {
 
         ...options,
 
         headers: {
 
-            "Authorization": `Bearer ${token}`,
+            "Authorization":
+                `Bearer ${token}`,
 
-            "Accept": "application/vnd.github+json",
+            "Accept":
+                "application/vnd.github+json",
 
-            "X-GitHub-Api-Version": "2022-11-28",
-
-            "Content-Type": "application/json",
+            "X-GitHub-Api-Version":
+                "2022-11-28",
 
             ...options.headers
 
@@ -476,74 +565,66 @@ async function githubRequest(url, options = {}) {
 
     });
 
-    return response;
-
 }
 
-// --------------------------------------
-// UPLOAD ENGINE
-// --------------------------------------
+// ======================================
+// GITHUB UPLOAD
+// ======================================
 
-async function uploadToGitHub(content) {
+async function uploadPlaylist(content) {
 
-    const repository = requiredEnv("GITHUB_REPOSITORY");
+    const repository = requiredEnv(
+        "GITHUB_REPOSITORY"
+    );
 
-    const [owner, repo] = repository.split("/");
+    const [owner, repo] =
+        repository.split("/");
 
     if (!owner || !repo) {
 
-        throw new Error("Invalid GitHub repository");
+        throw new Error(
+            "Invalid GitHub repository"
+        );
 
     }
 
-    const encodedPath = CONFIG.OUTPUT
+    const filePath = CONFIG.OUTPUT
         .split("/")
         .map(encodeURIComponent)
         .join("/");
 
     const endpoint =
-        `${API}/repos/${owner}/${repo}/contents/${encodedPath}`;
+        `${API}/repos/${owner}/${repo}/contents/${filePath}`;
 
-    log("GITHUB", "Checking existing output");
+    log("GITHUB", "Checking existing playlist");
 
-    let existingSha = null;
+    const existing = await githubAPI(
+        `${endpoint}?ref=${encodeURIComponent(CONFIG.BRANCH)}`
+    );
 
-    const existingResponse = await fetch(endpoint, {
+    let sha = null;
 
-        headers: {
+    if (existing.status === 200) {
 
-            "Authorization":
-                `Bearer ${requiredEnv("GITHUB_TOKEN")}`,
+        const data = await existing.json();
 
-            "Accept":
-                "application/vnd.github+json",
+        sha = data.sha;
 
-            "X-GitHub-Api-Version":
-                "2022-11-28"
+        if (data.content && data.encoding === "base64") {
 
-        }
+            const previous = Buffer
+                .from(
+                    data.content.replace(/\s/g, ""),
+                    "base64"
+                )
+                .toString("utf8");
 
-    });
+            if (previous === content) {
 
-    if (existingResponse.ok) {
-
-        const data = await existingResponse.json();
-
-        existingSha = data.sha;
-
-        const oldContent = await fetch(data.download_url, {
-            headers: {
-                "User-Agent": CONFIG.USER_AGENT
-            }
-        });
-
-        if (oldContent.ok) {
-
-            const oldText = await oldContent.text();
-
-            if (oldText === content) {
-
-                log("GITHUB", "Playlist unchanged");
+                log(
+                    "GITHUB",
+                    "Playlist unchanged. No upload required."
+                );
 
                 return;
 
@@ -551,10 +632,12 @@ async function uploadToGitHub(content) {
 
         }
 
-    } else if (existingResponse.status !== 404) {
+    } else if (existing.status !== 404) {
+
+        const errorText = await existing.text();
 
         throw new Error(
-            `GitHub API error: ${existingResponse.status}`
+            `GitHub read error ${existing.status}: ${errorText}`
         );
 
     }
@@ -571,19 +654,23 @@ async function uploadToGitHub(content) {
 
     };
 
-    if (existingSha) {
+    if (sha) {
 
-        payload.sha = existingSha;
+        payload.sha = sha;
 
     }
 
     log("GITHUB", "Uploading playlist");
 
-    const response = await githubRequest(
+    const response = await githubAPI(
         endpoint,
         {
 
             method: "PUT",
+
+            headers: {
+                "Content-Type": "application/json"
+            },
 
             body: JSON.stringify(payload)
 
@@ -595,52 +682,61 @@ async function uploadToGitHub(content) {
     if (!response.ok) {
 
         throw new Error(
-            `Upload failed: ${JSON.stringify(result)}`
+            `GitHub upload failed: ${JSON.stringify(result)}`
         );
 
     }
 
-    log("GITHUB", "Upload successful");
-
     log(
         "GITHUB",
-        `Commit: ${result.commit.sha}`
+        `Upload successful: ${result.commit.sha}`
     );
 
 }
 
-// --------------------------------------
-// MAIN ENGINE
-// --------------------------------------
+// ======================================
+// MAIN
+// ======================================
 
 async function main() {
 
     console.log(`
 ========================================
-       KBCT IPTV GENERATOR V2
+       KBCT IPTV GENERATOR V3
 ========================================
        ADVANCED JAVASCRIPT ENGINE
-       NO PYTHON / NO GIT CHECKOUT
+       NO PYTHON
+       NO GIT CHECKOUT
+       GITHUB REST API
 ========================================
 `);
 
     const started = Date.now();
 
+    // 1. Download
+
     const source = await downloadPlaylist();
 
-    log("PARSER", "Parsing playlist");
+    // 2. Parse
+
+    log("PARSER", "Parsing source playlist");
 
     const entries = parsePlaylist(source);
 
-    log("PARSER", `Detected ${entries.length} entries`);
+    log(
+        "PARSER",
+        `Found ${entries.length} entries`
+    );
 
     if (!entries.length) {
 
-        throw new Error("No channels detected");
+        throw new Error("No playlist entries found");
 
     }
 
-    log("FILTER", "Running advanced filtering");
+    // 3. Filter
+
+    log("FILTER", "Processing channels");
 
     const processed = processPlaylist(entries);
 
@@ -654,36 +750,40 @@ async function main() {
 
     }
 
+    // 4. Build
+
     const playlist = buildPlaylist(
         processed.entries
     );
 
-    log("UPLOAD", "Preparing GitHub upload");
+    // 5. Upload
 
-    await uploadToGitHub(playlist);
+    await uploadPlaylist(playlist);
 
-    const stats = processed.stats;
+    // 6. Report
+
+    const s = processed.stats;
 
     console.log(`
 ========================================
-              FINAL REPORT
+             FINAL REPORT
 ========================================
 
-Source Channels : ${stats.total}
+TOTAL CHANNELS : ${s.total}
 
-Final Channels  : ${stats.final}
+FINAL CHANNELS : ${s.final}
 
-Promo Removed   : ${stats.promo}
+PROMO REMOVED  : ${s.promo}
 
-Duplicates      : ${stats.duplicate}
+DUPLICATES     : ${s.duplicate}
 
-Invalid         : ${stats.invalid}
+INVALID        : ${s.invalid}
 
-Output          : ${CONFIG.OUTPUT}
+OUTPUT         : ${CONFIG.OUTPUT}
 
-Execution Time  : ${Date.now() - started} ms
+TIME           : ${Date.now() - started} ms
 
-Status          : SUCCESS
+STATUS         : SUCCESS
 
 ========================================
 `);
@@ -692,7 +792,10 @@ Status          : SUCCESS
 
 main().catch(error => {
 
-    console.error("\n[KBCT ERROR]", error.message);
+    console.error(
+        "\n[KBCT FATAL ERROR]",
+        error.message
+    );
 
     process.exitCode = 1;
 
