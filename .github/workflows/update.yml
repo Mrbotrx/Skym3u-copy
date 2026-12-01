@@ -1,4 +1,4 @@
-name: KBCT IPTV Advanced Auto Update
+name: KBCT IPTV V3 Advanced
 
 on:
   schedule:
@@ -10,12 +10,14 @@ permissions:
   contents: write
 
 concurrency:
-  group: kbct-advanced-update
+  group: kbct-iptv-v3
   cancel-in-progress: false
 
 jobs:
   generator:
+
     runs-on: ubuntu-latest
+
     timeout-minutes: 10
 
     steps:
@@ -25,48 +27,47 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Verify Environment
-        run: |
-          node --version
-          npm --version
-
-      - name: Download Project Files Using GitHub API
+      - name: Download index.js
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          REPOSITORY: ${{ github.repository }}
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
         run: |
-          mkdir -p Copy
-
-          echo "Downloading index.js..."
 
           curl --fail --silent --show-error \
-            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Authorization: Bearer $TOKEN" \
             -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/$REPOSITORY/contents/index.js?ref=main" \
+            "https://api.github.com/repos/$REPO/contents/index.js?ref=main" \
             -o index.json
 
           node -e "
             const fs = require('fs');
             const data = JSON.parse(fs.readFileSync('index.json'));
-            if (!data.content) throw new Error('index.js not found in repository root');
-            fs.writeFileSync('index.js', Buffer.from(data.content, 'base64'));
-            console.log('index.js downloaded successfully');
+            if (!data.content) throw new Error('index.js missing');
+            fs.writeFileSync(
+              'index.js',
+              Buffer.from(data.content, 'base64')
+            );
           "
 
           rm index.json
 
-      - name: Run KBCT IPTV Generator
+      - name: Run KBCT Generator
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-        run: |
-          node index.js
 
-      - name: Execution Report
+          SOURCE_URL: https://go.skym3u.dev/fgs3fc.m3u?s=85f2
+
+        run: node index.js
+
+      - name: Generate Summary
         if: always()
         run: |
-          echo "## KBCT IPTV Generator" >> $GITHUB_STEP_SUMMARY
-          echo "Repository: $GITHUB_REPOSITORY" >> $GITHUB_STEP_SUMMARY
-          echo "Output: Copy/kbct.m3u" >> $GITHUB_STEP_SUMMARY
-          echo "Checkout: Disabled" >> $GITHUB_STEP_SUMMARY
+
+          echo "# KBCT IPTV V3" >> $GITHUB_STEP_SUMMARY
+
           echo "Engine: Node.js 22" >> $GITHUB_STEP_SUMMARY
+
+          echo "Checkout: Disabled" >> $GITHUB_STEP_SUMMARY
+
+          echo "Output: Copy/kbct.m3u" >> $GITHUB_STEP_SUMMARY
