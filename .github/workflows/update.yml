@@ -1,4 +1,4 @@
-name: KBCT IPTV V3 Advanced
+name: KBCT IPTV V4
 
 on:
   schedule:
@@ -10,12 +10,11 @@ permissions:
   contents: write
 
 concurrency:
-  group: kbct-iptv-v3
+  group: kbct-v4
   cancel-in-progress: false
 
 jobs:
-  generator:
-
+  update:
     runs-on: ubuntu-latest
 
     timeout-minutes: 10
@@ -27,12 +26,11 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Download index.js
+      - name: Download Generator
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: |
-
           curl --fail --silent --show-error \
             -H "Authorization: Bearer $TOKEN" \
             -H "Accept: application/vnd.github+json" \
@@ -43,31 +41,21 @@ jobs:
             const fs = require('fs');
             const data = JSON.parse(fs.readFileSync('index.json'));
             if (!data.content) throw new Error('index.js missing');
-            fs.writeFileSync(
-              'index.js',
-              Buffer.from(data.content, 'base64')
-            );
+            fs.writeFileSync('index.js', Buffer.from(data.content, 'base64'));
           "
 
           rm index.json
 
-      - name: Run KBCT Generator
+      - name: Run Generator
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-
-          SOURCE_URL: https://go.skym3u.dev/fgs3fc.m3u?s=85f2
-
         run: node index.js
 
-      - name: Generate Summary
+      - name: Summary
         if: always()
         run: |
-
-          echo "# KBCT IPTV V3" >> $GITHUB_STEP_SUMMARY
-
-          echo "Engine: Node.js 22" >> $GITHUB_STEP_SUMMARY
-
-          echo "Checkout: Disabled" >> $GITHUB_STEP_SUMMARY
-
+          echo "# KBCT IPTV V4" >> $GITHUB_STEP_SUMMARY
+          echo "No checkout used." >> $GITHUB_STEP_SUMMARY
+          echo "No paid proxy required." >> $GITHUB_STEP_SUMMARY
           echo "Output: Copy/kbct.m3u" >> $GITHUB_STEP_SUMMARY
