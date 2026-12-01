@@ -2,383 +2,462 @@
 
 const fs = require("node:fs");
 const path = require("node:path");
+const https = require("node:https");
+const http = require("node:http");
+const { URL } = require("node:url");
+
+// ==========================================
+// KBCT IPTV V5 CONFIGURATION
+// ==========================================
 
 const CONFIG = {
-APP_NAME: "KBCT IPTV V5",
+    NAME: "KBCT IPTV V5",
+    VERSION: "5.0.0",
 
-SOURCE_URL:
-    process.env.SOURCE_URL ||
-    "https://go.skym3u.dev/fgs3fc.m3u?s=85f2",
+    SOURCE: "https://go.skym3u.dev/fgs3fc.m3u?s=85f2",
 
-FALLBACK_SOURCES: (
-    process.env.FALLBACK_SOURCE_URLS || ""
-).split(",").map(x => x.trim()).filter(Boolean),
+    // Add only authorized alternative playlist sources.
+    FALLBACK_SOURCES: [],
 
-OUTPUT_FILE: path.join("Copy", "kbct.m3u"),
+    OUTPUT: "Copy/kbct.m3u",
+    BACKUP: "Copy/kbct-backup.m3u",
 
-TIMEOUT: 25000,
-MAX_RETRIES: 3,
-RETRY_DELAY: 2500,
+    TIMEOUT: 25000,
+    RETRIES: 3,
+    RETRY_DELAY: 2500,
 
-USER_AGENT:
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+    MAX_SIZE: 50 * 1024 * 1024,
 
-MAX_SIZE: 50 * 1024 * 1024
-
+    USER_AGENT:
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
 };
 
-const sleep = ms =>
-new Promise(resolve => setTimeout(resolve, ms));
+// ==========================================
+// LOGGER
+// ==========================================
 
 function log(message) {
-console.log("[${CONFIG.APP_NAME}] ${message}");
-}
-
-function normalizeURL(url) {
-try {
-const parsed = new URL(url.trim());
-
-    parsed.hash = "";
-
-    return parsed.toString();
-} catch {
-    return url.trim();
-}
-
-}
-
-async function fetchSource(url) {
-
-for (let attempt = 1; attempt <= CONFIG.MAX_RETRIES; attempt++) {
-
-    const controller = new AbortController();
-
-    const timer = setTimeout(
-        () => controller.abort(),
-        CONFIG.TIMEOUT
+    console.log(
+        `[${new Date().toISOString()}] [KBCT] ${message}`
     );
+}
 
-    try {
+function sleep(ms) {
+    return new Promise(resolve => setTimeout(resolve, ms));
+}
 
-        log(`Fetching source: ${url}`);
-        log(`Attempt ${attempt}/${CONFIG.MAX_RETRIES}`);
+// ==========================================
+// HTTP FETCH
+// ==========================================
 
-        const response = await fetch(url, {
-            method: "GET",
-            redirect: "follow",
+function request(url, redirects = 0) {
 
+    return new Promise((resolve, reject) => {
+
+        if (redirects > 5) {
+            return reject(new Error("Too many redirects"));
+        }
+
+        let parsed;
+
+        try {
+            parsed = new URL(url);
+        } catch {
+            return reject(new Error("Invalid URL"));
+        }
+
+        const client =
+            parsed.protocol === "https:"
+                ? https
+                : http;
+
+        const req = client.get(parsed, {
             headers: {
                 "User-Agent": CONFIG.USER_AGENT,
                 "Accept": "application/x-mpegURL, application/vnd.apple.mpegurl, text/plain, */*",
                 "Cache-Control": "no-cache"
             },
+            timeout: CONFIG.TIMEOUT
+        }, response => {
 
-            signal: controller.signal
+            const status = response.statusCode || 0;
+
+            if (
+                [301, 302, 303, 307, 308].includes(status)
+            ) {
+
+                const location = response.headers.location;
+
+                response.resume();
+
+                if (!location) {
+                    return reject(
+                        new Error("Redirect location missing")
+                    );
+                }
+
+                return resolve(
+                    request(
+                        new URL(location, parsed).toString(),
+                        redirects + 1
+                    )
+                );
+            }
+
+            if (status !== 200) {
+
+                response.resume();
+
+                return reject(
+                    new Error(`HTTP ${status}`)
+                );
+            }
+
+            const chunks = [];
+            let size = 0;
+
+            response.on("data", chunk => {
+
+                size += chunk.length;
+
+                if (size > CONFIG.MAX_SIZE) {
+
+                    req.destroy(
+                        new Error("Playlist exceeds maximum size")
+                    );
+
+                    return;
+                }
+
+                chunks.push(chunk);
+            });
+
+            response.on("end", () => {
+
+                resolve(
+                    Buffer.concat(chunks).toString("utf8")
+                );
+
+            });
+
+            response.on("error", reject);
+
         });
 
-        if (!response.ok) {
+        req.on("timeout", () => {
+            req.destroy(new Error("Request timeout"));
+        });
 
-            const status = response.status;
+        req.on("error", reject);
 
-            if (
-                status === 403 ||
-                status === 401 ||
-                status === 404
-            ) {
-                throw new Error(
-                    `Source rejected request: HTTP ${status}`
-                );
+    });
+}
+
+// ==========================================
+// RETRY SYSTEM
+// ==========================================
+
+async function fetchWithRetry(url) {
+
+    let lastError;
+
+    for (
+        let attempt = 1;
+        attempt <= CONFIG.RETRIES;
+        attempt++
+    ) {
+
+        try {
+
+            log(`Fetching: ${url}`);
+            log(`Attempt ${attempt}/${CONFIG.RETRIES}`);
+
+            const content = await request(url);
+
+            if (!content.trim().startsWith("#EXTM3U")) {
+                throw new Error("Invalid M3U header");
             }
 
-            if (
-                status === 429 ||
-                status === 408 ||
-                status >= 500
-            ) {
-                throw new Error(
-                    `Temporary HTTP error: ${status}`
+            log("Source downloaded successfully.");
+
+            return content;
+
+        } catch (error) {
+
+            lastError = error;
+
+            log(`Fetch failed: ${error.message}`);
+
+            if (attempt < CONFIG.RETRIES) {
+
+                await sleep(
+                    CONFIG.RETRY_DELAY * attempt
                 );
+
+            }
+        }
+    }
+
+    throw lastError;
+}
+
+// ==========================================
+// PLAYLIST PARSER
+// ==========================================
+
+function parseM3U(content) {
+
+    const lines = content
+        .replace(/^\uFEFF/, "")
+        .split(/\r?\n/)
+        .map(line => line.trim());
+
+    if (!lines[0] || !lines[0].startsWith("#EXTM3U")) {
+        throw new Error("M3U header missing");
+    }
+
+    const header = lines[0];
+    const entries = [];
+
+    let current = [];
+
+    for (let i = 1; i < lines.length; i++) {
+
+        const line = lines[i];
+
+        if (!line) continue;
+
+        if (line.startsWith("#EXTINF:")) {
+
+            if (current.length) {
+                entries.push(current);
             }
 
-            throw new Error(`HTTP ${status}`);
+            current = [line];
+
+        } else if (current.length) {
+
+            current.push(line);
+
         }
-
-        const declaredSize = Number(
-            response.headers.get("content-length") || 0
-        );
-
-        if (declaredSize > CONFIG.MAX_SIZE) {
-            throw new Error("Source exceeds maximum allowed size.");
-        }
-
-        const buffer = Buffer.from(
-            await response.arrayBuffer()
-        );
-
-        if (buffer.length > CONFIG.MAX_SIZE) {
-            throw new Error("Downloaded playlist is too large.");
-        }
-
-        const content = buffer.toString("utf8")
-            .replace(/^\uFEFF/, "")
-            .trim();
-
-        if (!content.startsWith("#EXTM3U")) {
-            throw new Error(
-                "Invalid playlist: M3U header missing."
-            );
-        }
-
-        log(`Downloaded ${buffer.length} bytes successfully.`);
-
-        return content;
-
-    } catch (error) {
-
-        log(`Fetch error: ${error.message}`);
-
-        if (attempt === CONFIG.MAX_RETRIES) {
-            throw error;
-        }
-
-        await sleep(
-            CONFIG.RETRY_DELAY * attempt
-        );
-
-    } finally {
-
-        clearTimeout(timer);
-
     }
+
+    if (current.length) {
+        entries.push(current);
+    }
+
+    return {
+        header,
+        entries
+    };
 }
 
-throw new Error("All fetch attempts failed.");
+// ==========================================
+// DUPLICATE REMOVAL
+// ==========================================
 
-}
+function removeDuplicates(entries) {
 
-function parsePlaylist(content) {
+    const seen = new Set();
+    const result = [];
 
-const lines = content
-    .split(/\r?\n/)
-    .map(line => line.trim())
-    .filter(Boolean);
+    let duplicates = 0;
 
-if (!lines[0].startsWith("#EXTM3U")) {
-    throw new Error("Invalid M3U playlist.");
-}
+    for (const entry of entries) {
 
-const header = [];
-const entries = [];
+        const stream = entry.find(line =>
+            /^https?:\/\//i.test(line)
+        );
 
-let currentEntry = [];
+        if (!stream) continue;
 
-for (const line of lines) {
+        let key;
 
-    if (line.startsWith("#EXTINF:")) {
+        try {
 
-        if (currentEntry.length) {
-            entries.push(currentEntry);
+            const parsed = new URL(stream);
+
+            parsed.hash = "";
+
+            key = parsed.toString();
+
+        } catch {
+
+            key = stream;
+
         }
 
-        currentEntry = [line];
+        if (seen.has(key)) {
 
-    } else if (currentEntry.length) {
+            duplicates++;
+            continue;
 
-        currentEntry.push(line);
+        }
 
-    } else {
+        seen.add(key);
 
-        header.push(line);
-
+        result.push(entry);
     }
+
+    return {
+        entries: result,
+        duplicates
+    };
 }
 
-if (currentEntry.length) {
-    entries.push(currentEntry);
+// ==========================================
+// PLAYLIST VALIDATION
+// ==========================================
+
+function validatePlaylist(entries) {
+
+    if (!entries.length) {
+        throw new Error("No channels found");
+    }
+
+    const valid = entries.filter(entry => {
+
+        const hasInfo = entry.some(line =>
+            line.startsWith("#EXTINF:")
+        );
+
+        const hasURL = entry.some(line =>
+            /^https?:\/\//i.test(line)
+        );
+
+        return hasInfo && hasURL;
+
+    });
+
+    if (!valid.length) {
+        throw new Error("No valid channels found");
+    }
+
+    return valid;
 }
 
-return {
-    header,
-    entries
-};
+// ==========================================
+// SAFE FILE SAVE
+// ==========================================
 
-}
+function savePlaylist(content) {
 
-function removeDuplicates(playlist) {
+    const output = path.resolve(CONFIG.OUTPUT);
+    const backup = path.resolve(CONFIG.BACKUP);
 
-const seen = new Set();
-const uniqueEntries = [];
+    fs.mkdirSync(path.dirname(output), {
+        recursive: true
+    });
 
-let duplicates = 0;
+    const temporary = output + ".tmp";
 
-for (const entry of playlist.entries) {
-
-    const streamURL = entry.find(line =>
-        /^https?:\/\//i.test(line)
+    fs.writeFileSync(
+        temporary,
+        content,
+        "utf8"
     );
 
-    if (!streamURL) {
-        uniqueEntries.push(entry);
-        continue;
-    }
+    if (fs.existsSync(output)) {
 
-    const key = normalizeURL(streamURL);
-
-    if (seen.has(key)) {
-
-        duplicates++;
-        continue;
+        fs.copyFileSync(
+            output,
+            backup
+        );
 
     }
 
-    seen.add(key);
+    fs.renameSync(
+        temporary,
+        output
+    );
 
-    uniqueEntries.push(entry);
+    log(`Saved: ${CONFIG.OUTPUT}`);
 }
 
-return {
-    header: playlist.header,
-    entries: uniqueEntries,
-    duplicates
-};
+// ==========================================
+// GENERATOR
+// ==========================================
 
-}
+async function generate(source) {
 
-function buildPlaylist(playlist) {
+    const content = await fetchWithRetry(source);
 
-const output = [
-    ...playlist.header,
-    ...playlist.entries.flat()
-];
+    const parsed = parseM3U(content);
 
-return output.join("\n") + "\n";
+    const filtered = validatePlaylist(
+        parsed.entries
+    );
 
-}
+    const unique = removeDuplicates(filtered);
 
-function validatePlaylist(content) {
+    const finalPlaylist = [
+        parsed.header,
+        ...unique.entries.flat()
+    ].join("\n") + "\n";
 
-const playlist = parsePlaylist(content);
+    // Validate final output before replacing old playlist.
+    const verification = parseM3U(finalPlaylist);
 
-if (!playlist.entries.length) {
-    throw new Error("Playlist contains no channel entries.");
-}
+    validatePlaylist(verification.entries);
 
-const validEntries = playlist.entries.filter(entry =>
-    entry.some(line => /^https?:\/\//i.test(line))
-);
+    savePlaylist(finalPlaylist);
 
-if (!validEntries.length) {
-    throw new Error("No valid HTTP/HTTPS stream URLs found.");
-}
-
-return playlist;
-
-}
-
-async function savePlaylist(content) {
-
-const output = CONFIG.OUTPUT_FILE;
-
-const directory = path.dirname(output);
-
-fs.mkdirSync(directory, {
-    recursive: true
-});
-
-const temporaryFile = output + ".tmp";
-
-fs.writeFileSync(
-    temporaryFile,
-    content,
-    "utf8"
-);
-
-fs.renameSync(
-    temporaryFile,
-    output
-);
-
-log(`Playlist saved: ${output}`);
+    log("--------------------------------");
+    log(`Original channels: ${parsed.entries.length}`);
+    log(`Valid channels: ${filtered.length}`);
+    log(`Unique channels: ${unique.entries.length}`);
+    log(`Duplicates removed: ${unique.duplicates}`);
+    log("--------------------------------");
 
 }
 
-async function processSource(url) {
-
-const content = await fetchSource(url);
-
-const parsed = validatePlaylist(content);
-
-const result = removeDuplicates(parsed);
-
-const finalContent = buildPlaylist(result);
-
-validatePlaylist(finalContent);
-
-await savePlaylist(finalContent);
-
-log("--------------------------------");
-log(`Total channels: ${parsed.entries.length}`);
-log(`Unique channels: ${result.entries.length}`);
-log(`Duplicates removed: ${result.duplicates}`);
-log(`Output: ${CONFIG.OUTPUT_FILE}`);
-log("--------------------------------");
-
-return true;
-
-}
+// ==========================================
+// MAIN
+// ==========================================
 
 async function main() {
 
-log("Starting IPTV Generator...");
+    log(`${CONFIG.NAME} v${CONFIG.VERSION}`);
+    log("Generator started.");
 
-const sources = [
-    CONFIG.SOURCE_URL,
-    ...CONFIG.FALLBACK_SOURCES
-];
+    const sources = [
+        CONFIG.SOURCE,
+        ...CONFIG.FALLBACK_SOURCES
+    ];
 
-let lastError;
+    let lastError;
 
-for (let i = 0; i < sources.length; i++) {
+    for (const source of sources) {
 
-    const source = sources[i];
+        try {
 
-    try {
+            await generate(source);
 
-        log(`Source ${i + 1}/${sources.length}`);
+            log("GENERATION COMPLETED SUCCESSFULLY");
 
-        await processSource(source);
+            return;
 
-        log("GENERATION SUCCESSFUL");
+        } catch (error) {
 
-        return;
+            lastError = error;
 
-    } catch (error) {
-
-        lastError = error;
-
-        log(`Source failed: ${error.message}`);
-
-        if (i < sources.length - 1) {
-            log("Trying next configured source...");
+            log(`Source failed: ${error.message}`);
         }
     }
+
+    log("All configured sources failed.");
+
+    throw lastError || new Error("No sources available");
 }
 
-log("ALL SOURCES FAILED.");
-
-if (fs.existsSync(CONFIG.OUTPUT_FILE)) {
-    log("Previous playlist preserved.");
-}
-
-throw lastError || new Error("No source available.");
-
-}
+// ==========================================
+// EXECUTION
+// ==========================================
 
 main().catch(error => {
 
-console.error("\nGENERATOR FAILED:");
-console.error(error);
+    console.error("FATAL ERROR:", error.message);
 
-process.exitCode = 1;
+    process.exitCode = 1;
 
 });
