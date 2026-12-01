@@ -1,0 +1,13 @@
+{
+  "name": "kbct-iptv-advanced",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Advanced IPTV Playlist Generator",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
