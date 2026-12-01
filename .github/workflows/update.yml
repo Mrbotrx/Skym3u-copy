@@ -1,0 +1,48 @@
+name: KBCT IPTV Advanced Auto Update
+
+on:
+  schedule:
+    - cron: '5 */3 * * *'
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kbct-advanced-update
+  cancel-in-progress: false
+
+jobs:
+  generator:
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 10
+
+    steps:
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify Environment
+        run: |
+          node --version
+          npm --version
+
+      - name: Run KBCT IPTV Generator
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          node -e "console.log('KBCT Engine Ready')"
+          node index.js
+
+      - name: Update Summary
+        if: always()
+        run: |
+          echo "## KBCT IPTV Generator" >> $GITHUB_STEP_SUMMARY
+          echo "Execution completed." >> $GITHUB_STEP_SUMMARY
+          echo "Output: Copy/kbct.m3u" >> $GITHUB_STEP_SUMMARY
