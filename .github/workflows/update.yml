@@ -15,9 +15,7 @@ concurrency:
 
 jobs:
   generator:
-
     runs-on: ubuntu-latest
-
     timeout-minutes: 10
 
     steps:
@@ -32,17 +30,43 @@ jobs:
           node --version
           npm --version
 
+      - name: Download Project Files Using GitHub API
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          mkdir -p Copy
+
+          echo "Downloading index.js..."
+
+          curl --fail --silent --show-error \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$REPOSITORY/contents/index.js?ref=main" \
+            -o index.json
+
+          node -e "
+            const fs = require('fs');
+            const data = JSON.parse(fs.readFileSync('index.json'));
+            if (!data.content) throw new Error('index.js not found in repository root');
+            fs.writeFileSync('index.js', Buffer.from(data.content, 'base64'));
+            console.log('index.js downloaded successfully');
+          "
+
+          rm index.json
+
       - name: Run KBCT IPTV Generator
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
-          node -e "console.log('KBCT Engine Ready')"
           node index.js
 
-      - name: Update Summary
+      - name: Execution Report
         if: always()
         run: |
           echo "## KBCT IPTV Generator" >> $GITHUB_STEP_SUMMARY
-          echo "Execution completed." >> $GITHUB_STEP_SUMMARY
+          echo "Repository: $GITHUB_REPOSITORY" >> $GITHUB_STEP_SUMMARY
           echo "Output: Copy/kbct.m3u" >> $GITHUB_STEP_SUMMARY
+          echo "Checkout: Disabled" >> $GITHUB_STEP_SUMMARY
+          echo "Engine: Node.js 22" >> $GITHUB_STEP_SUMMARY
