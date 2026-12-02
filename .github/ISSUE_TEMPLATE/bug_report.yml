@@ -1,0 +1,74 @@
+name: "🐛 Report a Bug"
+description: "Something isn't working as expected? Let us know."
+title: "[BUG] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Hey! Thanks for helping us improve Skym3u-copy ❤️
+
+        Please share a few details about the problem.
+        The more information you provide, the easier it is to fix.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "What happened?"
+      description: "Tell us what went wrong in your own words."
+      placeholder: "I noticed that..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: "How can we reproduce it?"
+      description: "What steps should we follow to see this issue?"
+      placeholder: |
+        1. Run the script
+        2. Download the playlist
+        3. Check the output
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect?"
+      placeholder: "I expected the script to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: error
+    attributes:
+      label: "Error message or logs"
+      description: "Paste any relevant error messages."
+      render: shell
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: "Which part is affected?"
+      options:
+        - Playlist Download
+        - Stream Validation
+        - Fast / Slow Detection
+        - Dead Stream Filtering
+        - Auto Category
+        - Duplicate Removal
+        - GitHub Actions
+        - M3U Generation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Anything else?"
+      placeholder: "Screenshots, suggestions or additional information..."
+    validations:
+      required: false
