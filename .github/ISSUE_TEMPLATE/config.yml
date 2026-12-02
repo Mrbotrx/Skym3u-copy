@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: "🔐 Security Vulnerability"
+    url: https://github.com/Mrbotrx/Skym3u-copy/security/advisories/new
+    about: "Privately report security vulnerabilities."
+
+  - name: "👨‍💻 Project Developer"
+    url: https://github.com/Mrbotrx
+    about: "Visit KALLYAN BISWAS's GitHub profile."
+
+  - name: "📖 Project Documentation"
+    url: https://github.com/Mrbotrx/Skym3u-copy/wiki
+    about: "Explore project documentation and guides."
