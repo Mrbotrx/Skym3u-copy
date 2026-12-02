@@ -1,0 +1,59 @@
+name: BDXI2 Advanced IPTV Auto Update
+
+on:
+  schedule:
+    - cron: '0 */7 * * *'
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: BDXI2-AUTO-UPDATE
+  cancel-in-progress: false
+
+jobs:
+
+  update:
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 360
+
+    steps:
+
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install Requirements
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run BDXI2
+        env:
+          IPTV_SOURCE_URL: ${{ secrets.IPTV_SOURCE_URL }}
+        run: |
+          python BDXI2.py
+
+      - name: Commit Updated Playlist
+        run: |
+
+          git config user.name "BDXI2 BOT"
+          git config user.email "actions@github.com"
+
+          git add IPTVLINKS/kingofkb.m3u
+
+          if git diff --cached --quiet; then
+            echo "No playlist changes."
+          else
+            git commit -m "BDXI2: Auto updated IPTV playlist"
+            git push
+          fi
