@@ -2,7 +2,7 @@
 #PLAYLIST: KB_Sports
 #PROJECT: SPORTS_3
 #CHANNELS: 250
-#UPDATED: 2026-12-23 00:10 UTC
+#UPDATED: 2026-12-23 11:59 UTC
 #CREATED BY: KALLYAN BISWAS
 #FACEBOOK: https://www.facebook.com/kallyan.biswas.29
 #TELEGRAM: https://t.me/iptvlinksm3u8
@@ -14,497 +14,497 @@ http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="003" tvg-name="Tivibu Spor (1080p) ❣️KB" tvg-logo="https://i.imgur.com/qvrKQY3.png" group-title="Sports",003 | Tivibu Spor (1080p) ❣️KB
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
-#EXTINF:-1 tvg-id="004" tvg-name="Inter TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-title="Sports",004 | Inter TV (1080p) ❣️KB
+#EXTINF:-1 tvg-id="004" tvg-name="Equidia (1080p) ❣️KB" tvg-logo="https://i.imgur.com/QPpbRcZ.png" group-title="Sports",004 | Equidia (1080p) ❣️KB
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
+#EXTINF:-1 tvg-id="005" tvg-name="Inter TV (Italy) (1080p) ❣️KB" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-title="Sports",005 | Inter TV (Italy) (1080p) ❣️KB
 https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
-#EXTINF:-1 tvg-id="005" tvg-name="ACC Digital Network (1080p) ❣️KB" tvg-logo="https://i.imgur.com/V6Kaqha.png" group-title="Sports",005 | ACC Digital Network (1080p) ❣️KB
-https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="006" tvg-name="Rally TV (1080p) ❣️KB" tvg-logo="https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png" group-title="Sports",006 | Rally TV (1080p) ❣️KB
-https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
-#EXTINF:-1 tvg-id="007" tvg-name="FloHockey (1080p) ❣️KB" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png" group-title="Sports",007 | FloHockey (1080p) ❣️KB
-https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="008" tvg-name="Red Bull TV SD (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",008 | Red Bull TV SD (1080p) ❣️KB
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
-#EXTINF:-1 tvg-id="009" tvg-name="Unbeaten (1080p) ❣️KB" tvg-logo="https://i.imgur.com/LmkNt3v.png" group-title="Sports",009 | Unbeaten (1080p) ❣️KB
-https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
-#EXTINF:-1 tvg-id="010" tvg-name="NBC Sports NOW (1080p) ❣️KB" tvg-logo="https://i.imgur.com/EzNf2Yx.png" group-title="Sports",010 | NBC Sports NOW (1080p) ❣️KB
-https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-#EXTINF:-1 tvg-id="011" tvg-name="The Cowboy Channel Canada (1080p) ❣️KB" tvg-logo="https://i.imgur.com/xwntWOP.png" group-title="Sports",011 | The Cowboy Channel Canada (1080p) ❣️KB
-https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
-#EXTINF:-1 tvg-id="012" tvg-name="FloRacing (1080p) ❣️KB" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" group-title="Sports",012 | FloRacing (1080p) ❣️KB
-https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="013" tvg-name="Fubo Sports Network (1080p) ❣️KB" tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="Sports",013 | Fubo Sports Network (1080p) ❣️KB
-https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="014" tvg-name="World Poker Tour (1080p) ❣️KB" tvg-logo="https://i.imgur.com/98kLMjj.png" group-title="Sports",014 | World Poker Tour (1080p) ❣️KB
-https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8
-#EXTINF:-1 tvg-id="015" tvg-name="NHRA TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/jZgcm4k.png" group-title="Sports",015 | NHRA TV (1080p) ❣️KB
+#EXTINF:-1 tvg-id="006" tvg-name="NHRA TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/jZgcm4k.png" group-title="Sports",006 | NHRA TV (1080p) ❣️KB
 https://d265y4sk8257lt.cloudfront.net/nh.m3u8
+#EXTINF:-1 tvg-id="007" tvg-name="World of Freesports (1080p) ❣️KB" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="Sports",007 | World of Freesports (1080p) ❣️KB
+https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="008" tvg-name="FloRacing (1080p) ❣️KB" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" group-title="Sports",008 | FloRacing (1080p) ❣️KB
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="009" tvg-name="Pac-12 Insider (1080p) ❣️KB" tvg-logo="https://i.imgur.com/736QREy.png" group-title="Sports",009 | Pac-12 Insider (1080p) ❣️KB
+https://pac12-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="010" tvg-name="FloHockey (1080p) ❣️KB" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png" group-title="Sports",010 | FloHockey (1080p) ❣️KB
+https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="011" tvg-name="NHL Network (1080p) ❣️KB" tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="Sports",011 | NHL Network (1080p) ❣️KB
+https://nhl-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="012" tvg-name="Sports First TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/Vxnwrjm.png" group-title="Sports",012 | Sports First TV (1080p) ❣️KB
+https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
+#EXTINF:-1 tvg-id="013" tvg-name="ACC Digital Network (1080p) ❣️KB" tvg-logo="https://i.imgur.com/V6Kaqha.png" group-title="Sports",013 | ACC Digital Network (1080p) ❣️KB
+https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="014" tvg-name="Monster Jam (1080p) ❣️KB" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-title="Outdoor;Sports",014 | Monster Jam (1080p) ❣️KB
+https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="015" tvg-name="World Poker Tour (1080p) ❣️KB" tvg-logo="https://i.imgur.com/98kLMjj.png" group-title="Sports",015 | World Poker Tour (1080p) ❣️KB
+https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8
 #EXTINF:-1 tvg-id="016" tvg-name="ACL Cornhole TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/lBIq2ZD.png" group-title="Sports",016 | ACL Cornhole TV (1080p) ❣️KB
 https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
-#EXTINF:-1 tvg-id="017" tvg-name="TyC Sports (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Sports",017 | TyC Sports (1080p) ❣️KB
-https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#EXTINF:-1 tvg-id="018" tvg-name="RACER International (1080p) ❣️KB" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png" group-title="Sports",018 | RACER International (1080p) ❣️KB
-https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
-#EXTINF:-1 tvg-id="019" tvg-name="World of Freesports (1080p) ❣️KB" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="Sports",019 | World of Freesports (1080p) ❣️KB
-https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="020" tvg-name="American Ninja Warrior (1080p) ❣️KB" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="Sports",020 | American Ninja Warrior (1080p) ❣️KB
-https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
-#EXTINF:-1 tvg-id="021" tvg-name="Alkarma TV Talmaza Discipleship (1080p) [Not 24/7] ❣️KB" tvg-logo="https://i.imgur.com/t2ZkRbr.png" group-title="Sports;Religious",021 | Alkarma TV Talmaza Discipleship (1080p) [Not 24/7] ❣️KB
+#EXTINF:-1 tvg-id="017" tvg-name="Fubo Sports Network (1080p) ❣️KB" tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="Sports",017 | Fubo Sports Network (1080p) ❣️KB
+https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="018" tvg-name="TUDN (United States) (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Sports",018 | TUDN (United States) (1080p) [Geo-blocked] ❣️KB
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+#EXTINF:-1 tvg-id="019" tvg-name="Alkarma TV Talmaza Discipleship (1080p) [Not 24/7] ❣️KB" tvg-logo="https://i.imgur.com/t2ZkRbr.png" group-title="Sports;Religious",019 | Alkarma TV Talmaza Discipleship (1080p) [Not 24/7] ❣️KB
 https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="022" tvg-name="Willow Sports (1080p) ❣️KB" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Sports",022 | Willow Sports (1080p) ❣️KB
+#EXTINF:-1 tvg-id="020" tvg-name="beIN SPORTS XTRA en Espanol (1080p) ❣️KB" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="Sports",020 | beIN SPORTS XTRA en Espanol (1080p) ❣️KB
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:-1 tvg-id="021" tvg-name="NBC Sports NOW (1080p) ❣️KB" tvg-logo="https://i.imgur.com/EzNf2Yx.png" group-title="Sports",021 | NBC Sports NOW (1080p) ❣️KB
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+#EXTINF:-1 tvg-id="022" tvg-name="Unbeaten (1080p) ❣️KB" tvg-logo="https://i.imgur.com/LmkNt3v.png" group-title="Sports",022 | Unbeaten (1080p) ❣️KB
+https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
+#EXTINF:-1 tvg-id="023" tvg-name="Women's Sports Network (1080p) ❣️KB" tvg-logo="https://i.imgur.com/rhIwUcQ.png" group-title="Sports;Undefined",023 | Women's Sports Network (1080p) ❣️KB
+https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
+#EXTINF:-1 tvg-id="024" tvg-name="Willow Sports (1080p) ❣️KB" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Sports",024 | Willow Sports (1080p) ❣️KB
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
-#EXTINF:-1 tvg-id="023" tvg-name="Sports First TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/Vxnwrjm.png" group-title="Sports",023 | Sports First TV (1080p) ❣️KB
-https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
-#EXTINF:-1 tvg-id="024" tvg-name="CCTV-Storm Football (1080p) ❣️KB" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="Sports",024 | CCTV-Storm Football (1080p) ❣️KB
-http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="025" tvg-name="Fox Sports 2 (1080p) ❣️KB" tvg-logo="https://imgx.fubo.tv/station_logos/fs2_c.png" group-title="Sports",025 | Fox Sports 2 (1080p) ❣️KB
-http://23.237.104.27:8080/USA_FS1/index.m3u8
+#EXTINF:-1 tvg-id="025" tvg-name="American Ninja Warrior (1080p) ❣️KB" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="Sports",025 | American Ninja Warrior (1080p) ❣️KB
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
 #EXTINF:-1 tvg-id="026" tvg-name="FITE 24/7 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ESV6qgH.png" group-title="Sports",026 | FITE 24/7 (1080p) ❣️KB
 https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
-#EXTINF:-1 tvg-id="027" tvg-name="ESPN 2 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports",027 | ESPN 2 (1080p) ❣️KB
-http://23.237.104.27:8080/USA_ESPN2/index.m3u8
-#EXTINF:-1 tvg-id="028" tvg-name="ESPN (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",028 | ESPN (1080p) ❣️KB
-http://23.237.104.27:8080/USA_ESPN1/index.m3u8
-#EXTINF:-1 tvg-id="029" tvg-name="NFL Network (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png" group-title="Sports",029 | NFL Network (1080p) ❣️KB
-http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="030" tvg-name="Racer Network (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg" group-title="Sports",030 | Racer Network (1080p) ❣️KB
-https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="031" tvg-name="SEC Network (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png" group-title="Sports",031 | SEC Network (1080p) ❣️KB
-http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="032" tvg-name="ACC Network (1080p) ❣️KB" tvg-logo="https://i.imgur.com/TpCkbkT.png" group-title="Sports",032 | ACC Network (1080p) ❣️KB
-http://23.237.104.106:8080/USA_ACCN/index.m3u8
-#EXTINF:-1 tvg-id="033" tvg-name="NESN (1080p) ❣️KB" tvg-logo="https://i.imgur.com/Lv1bUG5.png" group-title="Sports",033 | NESN (1080p) ❣️KB
-http://23.237.104.106:8080/USA_NESN/index.m3u8
-#EXTINF:-1 tvg-id="034" tvg-name="Golf Channel Latin America (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golf_Channel_Logo_2018.png/960px-Golf_Channel_Logo_2018.png" group-title="Sports",034 | Golf Channel Latin America (1080p) ❣️KB
-http://15.204.246.24:8080/GolfChannelHD/index.m3u8
-#EXTINF:-1 tvg-id="035" tvg-name="beIN SPORTS XTRA en Espanol (1080p) ❣️KB" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="Sports",035 | beIN SPORTS XTRA en Espanol (1080p) ❣️KB
-https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
-#EXTINF:-1 tvg-id="036" tvg-name="Kozoom TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/M1Ee79b.png" group-title="Sports",036 | Kozoom TV (1080p) ❣️KB
-https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
-#EXTINF:-1 tvg-id="037" tvg-name="TUDN (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Sports",037 | TUDN (1080p) [Geo-blocked] ❣️KB
-https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
-#EXTINF:-1 tvg-id="038" tvg-name="Eurovision Sport (1080p) ❣️KB" tvg-logo="https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png" group-title="Sports",038 | Eurovision Sport (1080p) ❣️KB
-https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
-#EXTINF:-1 tvg-id="039" tvg-name="ESPN Deportes (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/960px-ESPN_Deportes.svg.png" group-title="Sports",039 | ESPN Deportes (1080p) ❣️KB
-http://168.228.194.242:48002/play/a0of/index.m3u8
-#EXTINF:-1 tvg-id="040" tvg-name="Claro Sports (1080p) ❣️KB" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Sports",040 | Claro Sports (1080p) ❣️KB
-http://45.171.64.30:6060/play/a00w/index.m3u8
-#EXTINF:-1 tvg-id="041" tvg-name="FOX Central (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",041 | FOX Central (1080p) ❣️KB
-http://181.78.106.127:5000/play/a009/index.m3u8
-#EXTINF:-1 tvg-id="042" tvg-name="Racer Select (1080p) ❣️KB" tvg-logo="https://i.imgur.com/CurtYvn.png" group-title="Sports",042 | Racer Select (1080p) ❣️KB
-https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="043" tvg-name="Strongman Champions League (1080p) ❣️KB" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" group-title="Sports",043 | Strongman Champions League (1080p) ❣️KB
+#EXTINF:-1 tvg-id="027" tvg-name="Strongman Champions League (1080p) ❣️KB" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" group-title="Sports",027 | Strongman Champions League (1080p) ❣️KB
 https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="044" tvg-name="Stadium (1080p) ❣️KB" tvg-logo="https://i.imgur.com/SnZOiER.png" group-title="Sports",044 | Stadium (1080p) ❣️KB
-https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="045" tvg-name="Women's Sports Network (1080p) ❣️KB" tvg-logo="https://i.imgur.com/rhIwUcQ.png" group-title="Sports;Undefined",045 | Women's Sports Network (1080p) ❣️KB
-https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
-#EXTINF:-1 tvg-id="046" tvg-name="Monster Jam (1080p) ❣️KB" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-title="Outdoor;Sports",046 | Monster Jam (1080p) ❣️KB
-https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="047" tvg-name="Pac-12 Insider (1080p) ❣️KB" tvg-logo="https://i.imgur.com/736QREy.png" group-title="Sports",047 | Pac-12 Insider (1080p) ❣️KB
-https://pac12-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="048" tvg-name="Pickleball TV (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://pickleballtv.com/wp-content/themes/bootscore-child-main/img/logo/full-logo.svg" group-title="Sports",048 | Pickleball TV (1080p) [Geo-blocked] ❣️KB
-https://amg27547-amg27547c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="049" tvg-name="FUEL TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Sports",049 | FUEL TV (1080p) ❣️KB
+#EXTINF:-1 tvg-id="028" tvg-name="Red Bull TV DE (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",028 | Red Bull TV DE (1080p) ❣️KB
+https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/582/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="029" tvg-name="FUEL TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Sports",029 | FUEL TV (1080p) ❣️KB
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
-#EXTINF:-1 tvg-id="050" tvg-name="ESPN8: The Ocho (1080p) ❣️KB" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png" group-title="Sports",050 | ESPN8: The Ocho (1080p) ❣️KB
-https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
-#EXTINF:-1 tvg-id="051" tvg-name="Red Bull TV ES (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",051 | Red Bull TV ES (1080p) ❣️KB
+#EXTINF:-1 tvg-id="030" tvg-name="RACER International (1080p) ❣️KB" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png" group-title="Sports",030 | RACER International (1080p) ❣️KB
+https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-id="031" tvg-name="Red Bull TV ES (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",031 | Red Bull TV ES (1080p) ❣️KB
 https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="052" tvg-name="Red Bull TV US (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",052 | Red Bull TV US (1080p) ❣️KB
-https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="053" tvg-name="NHL Network (1080p) ❣️KB" tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="Sports",053 | NHL Network (1080p) ❣️KB
-https://nhl-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="054" tvg-name="Red Bull TV BR (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",054 | Red Bull TV BR (1080p) ❣️KB
+#EXTINF:-1 tvg-id="032" tvg-name="beIN SPORTS XTRA (1080p) ❣️KB" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="Sports",032 | beIN SPORTS XTRA (1080p) ❣️KB
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="033" tvg-name="Kozoom TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/M1Ee79b.png" group-title="Sports",033 | Kozoom TV (1080p) ❣️KB
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
+#EXTINF:-1 tvg-id="034" tvg-name="TyC Sports (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Sports",034 | TyC Sports (1080p) ❣️KB
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+#EXTINF:-1 tvg-id="035" tvg-name="CCTV-Golf & Tennis (1080p) ❣️KB" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="Sports",035 | CCTV-Golf & Tennis (1080p) ❣️KB
+http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="036" tvg-name="Racer Select (1080p) ❣️KB" tvg-logo="https://i.imgur.com/CurtYvn.png" group-title="Sports",036 | Racer Select (1080p) ❣️KB
+https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="037" tvg-name="ACC Network (1080p) ❣️KB" tvg-logo="https://i.imgur.com/TpCkbkT.png" group-title="Sports",037 | ACC Network (1080p) ❣️KB
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+#EXTINF:-1 tvg-id="038" tvg-name="SEC Network (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png" group-title="Sports",038 | SEC Network (1080p) ❣️KB
+http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="039" tvg-name="CCTV-Billiards (1080p) ❣️KB" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="Sports",039 | CCTV-Billiards (1080p) ❣️KB
+http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="040" tvg-name="NESN (1080p) ❣️KB" tvg-logo="https://i.imgur.com/Lv1bUG5.png" group-title="Sports",040 | NESN (1080p) ❣️KB
+http://23.237.104.106:8080/USA_NESN/index.m3u8
+#EXTINF:-1 tvg-id="041" tvg-name="NFL Network (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png" group-title="Sports",041 | NFL Network (1080p) ❣️KB
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="042" tvg-name="CCTV-Storm Football (1080p) ❣️KB" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="Sports",042 | CCTV-Storm Football (1080p) ❣️KB
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="043" tvg-name="Fox Sports 2 (1080p) ❣️KB" tvg-logo="https://imgx.fubo.tv/station_logos/fs2_c.png" group-title="Sports",043 | Fox Sports 2 (1080p) ❣️KB
+http://23.237.104.27:8080/USA_FS1/index.m3u8
+#EXTINF:-1 tvg-id="044" tvg-name="Red Bull TV BR (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",044 | Red Bull TV BR (1080p) ❣️KB
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="055" tvg-name="Red Bull TV UK (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",055 | Red Bull TV UK (1080p) ❣️KB
-https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="056" tvg-name="Red Bull TV AU (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",056 | Red Bull TV AU (1080p) ❣️KB
+#EXTINF:-1 tvg-id="045" tvg-name="ESPN 2 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports",045 | ESPN 2 (1080p) ❣️KB
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
+#EXTINF:-1 tvg-id="046" tvg-name="Eurovision Sport (1080p) ❣️KB" tvg-logo="https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png" group-title="Sports",046 | Eurovision Sport (1080p) ❣️KB
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+#EXTINF:-1 tvg-id="047" tvg-name="ESPN (United States) (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",047 | ESPN (United States) (1080p) ❣️KB
+http://23.237.104.27:8080/USA_ESPN1/index.m3u8
+#EXTINF:-1 tvg-id="048" tvg-name="Red Bull TV AU (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",048 | Red Bull TV AU (1080p) ❣️KB
 https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="057" tvg-name="Cricket Gold (1080p) ❣️KB" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-title="Sports",057 | Cricket Gold (1080p) ❣️KB
-https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
-#EXTINF:-1 tvg-id="058" tvg-name="ESPN 2 Latin America Colombia (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Sports",058 | ESPN 2 Latin America Colombia (1080p) ❣️KB
-http://38.211.118.56:50002/play/a0fa/index.m3u8
-#EXTINF:-1 tvg-id="059" tvg-name="Premier Sports 2 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/UQeXWd2.png" group-title="Sports",059 | Premier Sports 2 (1080p) ❣️KB
-https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
-#EXTINF:-1 tvg-id="060" tvg-name="PGA Tour (1080p) ❣️KB" tvg-logo="https://i.imgur.com/J0TY9dG.png" group-title="Sports",060 | PGA Tour (1080p) ❣️KB
-https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="061" tvg-name="FOX Central ElSalvador (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",061 | FOX Central ElSalvador (1080p) ❣️KB
-http://186.33.57.100:8000/play/a2po/index.m3u8
-#EXTINF:-1 tvg-id="062" tvg-name="DSports Uruguay Premium (1080p) ❣️KB" tvg-logo="https://i.imgur.com/d2ZVpVo.png" group-title="Sports",062 | DSports Uruguay Premium (1080p) ❣️KB
-http://186.33.57.100:8000/play/a2o3/index.m3u8
-#EXTINF:-1 tvg-id="063" tvg-name="Entel Gol+ (1080p) ❣️KB" tvg-logo="https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png" group-title="Sports",063 | Entel Gol+ (1080p) ❣️KB
-http://186.33.57.100:8000/play/a2il/index.m3u8
-#EXTINF:-1 tvg-id="064" tvg-name="VTV Plus (1080p) ❣️KB" tvg-logo="https://i.imgur.com/nlHDv90.png" group-title="Sports",064 | VTV Plus (1080p) ❣️KB
-http://186.33.57.100:8000/play/a1st/index.m3u8
-#EXTINF:-1 tvg-id="065" tvg-name="FOX Central Nicaragua (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",065 | FOX Central Nicaragua (1080p) ❣️KB
-http://186.33.57.100:8000/play/a2r5/index.m3u8
-#EXTINF:-1 tvg-id="066" tvg-name="World Poker Tour Poland (1080p) ❣️KB" tvg-logo="https://i.imgur.com/98kLMjj.png" group-title="Sports",066 | World Poker Tour Poland (1080p) ❣️KB
-https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
-#EXTINF:-1 tvg-id="067" tvg-name="Win+ Futbol (1080p) ❣️KB" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="Sports",067 | Win+ Futbol (1080p) ❣️KB
-http://190.61.42.218:9000/play/a01s/index.m3u8
-#EXTINF:-1 tvg-id="068" tvg-name="FOX (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",068 | FOX (1080p) ❣️KB
-http://186.33.57.100:8000/play/a1t9/index.m3u8
-#EXTINF:-1 tvg-id="069" tvg-name="ESPN Latin America Colombia (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",069 | ESPN Latin America Colombia (1080p) ❣️KB
-http://181.78.211.244:8005/play/a08q/index.m3u8
-#EXTINF:-1 tvg-id="070" tvg-name="DraftKings Network (1080p) ❣️KB" tvg-logo="https://i.imgur.com/SFYhgrt.png" group-title="Sports",070 | DraftKings Network (1080p) ❣️KB
-https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
-#EXTINF:-1 tvg-id="071" tvg-name="Sports Television (1080p) [Not 24/7] ❣️KB" tvg-logo="https://i.imgur.com/HvFpGeH.png" group-title="Sports",071 | Sports Television (1080p) [Not 24/7] ❣️KB
-https://live.koryocdn.org/sports/index.m3u8
-#EXTINF:-1 tvg-id="072" tvg-name="F1 Channel (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/cjXzWsI.png" group-title="Sports",072 | F1 Channel (1080p) [Geo-blocked] ❣️KB
+#EXTINF:-1 tvg-id="049" tvg-name="Pickleball TV (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://pickleballtv.com/wp-content/themes/bootscore-child-main/img/logo/full-logo.svg" group-title="Sports",049 | Pickleball TV (1080p) [Geo-blocked] ❣️KB
+https://amg27547-amg27547c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="050" tvg-name="Golf Channel Latin America (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golf_Channel_Logo_2018.png/960px-Golf_Channel_Logo_2018.png" group-title="Sports",050 | Golf Channel Latin America (1080p) ❣️KB
+http://15.204.246.24:8080/GolfChannelHD/index.m3u8
+#EXTINF:-1 tvg-id="051" tvg-name="Racer Network (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg" group-title="Sports",051 | Racer Network (1080p) ❣️KB
+https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="052" tvg-name="F1 Channel (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/cjXzWsI.png" group-title="Sports",052 | F1 Channel (1080p) [Geo-blocked] ❣️KB
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="073" tvg-name="Billiard TV (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/BZijfKh.png" group-title="Sports",073 | Billiard TV (1080p) [Geo-blocked] ❣️KB
-https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
-#EXTINF:-1 tvg-id="074" tvg-name="Tigo Sports (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Sports",074 | Tigo Sports (1080p) ❣️KB
-http://186.33.57.100:8000/play/a27r/index.m3u8
-#EXTINF:-1 tvg-id="075" tvg-name="AS3 Sport TV (1080p) ❣️KB" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-title="Sports",075 | AS3 Sport TV (1080p) ❣️KB
+#EXTINF:-1 tvg-id="053" tvg-name="DraftKings Network (1080p) ❣️KB" tvg-logo="https://i.imgur.com/SFYhgrt.png" group-title="Sports",053 | DraftKings Network (1080p) ❣️KB
+https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
+#EXTINF:-1 tvg-id="054" tvg-name="Rally TV (1080p) ❣️KB" tvg-logo="https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png" group-title="Sports",054 | Rally TV (1080p) ❣️KB
+https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
+#EXTINF:-1 tvg-id="055" tvg-name="The Cowboy Channel Canada (1080p) ❣️KB" tvg-logo="https://i.imgur.com/xwntWOP.png" group-title="Sports",055 | The Cowboy Channel Canada (1080p) ❣️KB
+https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
+#EXTINF:-1 tvg-id="056" tvg-name="Red Bull TV SD (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",056 | Red Bull TV SD (1080p) ❣️KB
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="057" tvg-name="Red Bull TV US (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",057 | Red Bull TV US (1080p) ❣️KB
+https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="058" tvg-name="ESPN Deportes (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/960px-ESPN_Deportes.svg.png" group-title="Sports",058 | ESPN Deportes (1080p) ❣️KB
+http://168.228.194.242:48002/play/a0of/index.m3u8
+#EXTINF:-1 tvg-id="059" tvg-name="Cricket Gold (1080p) ❣️KB" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-title="Sports",059 | Cricket Gold (1080p) ❣️KB
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+#EXTINF:-1 tvg-id="060" tvg-name="Claro Sports (1080p) ❣️KB" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Sports",060 | Claro Sports (1080p) ❣️KB
+http://45.171.64.30:6060/play/a00w/index.m3u8
+#EXTINF:-1 tvg-id="061" tvg-name="FOX Central (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",061 | FOX Central (1080p) ❣️KB
+http://181.78.106.127:5000/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="062" tvg-name="Sports Television (1080p) [Not 24/7] ❣️KB" tvg-logo="https://i.imgur.com/HvFpGeH.png" group-title="Sports",062 | Sports Television (1080p) [Not 24/7] ❣️KB
+https://live.koryocdn.org/sports/index.m3u8
+#EXTINF:-1 tvg-id="063" tvg-name="TSN The Ocho (1080p) ❣️KB" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="Sports",063 | TSN The Ocho (1080p) ❣️KB
+https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
+#EXTINF:-1 tvg-id="064" tvg-name="Esport3 Originals (1080p) [Not 24/7] ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png" group-title="Public;Sports",064 | Esport3 Originals (1080p) [Not 24/7] ❣️KB
+https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+#EXTINF:-1 tvg-id="065" tvg-name="Red Bull TV UK (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",065 | Red Bull TV UK (1080p) ❣️KB
+https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="066" tvg-name="Stadium (1080p) ❣️KB" tvg-logo="https://i.imgur.com/SnZOiER.png" group-title="Sports",066 | Stadium (1080p) ❣️KB
+https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="067" tvg-name="Premier Sports 2 (Philippines) (1080p) ❣️KB" tvg-logo="https://i.imgur.com/UQeXWd2.png" group-title="Sports",067 | Premier Sports 2 (Philippines) (1080p) ❣️KB
+https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
+#EXTINF:-1 tvg-id="068" tvg-name="AS3 Sport TV (1080p) ❣️KB" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-title="Sports",068 | AS3 Sport TV (1080p) ❣️KB
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="076" tvg-name="Win Sports (1080p) ❣️KB" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Sports",076 | Win Sports (1080p) ❣️KB
-http://138.121.15.230:9002/WIN-SPORT/index.m3u8
+#EXTINF:-1 tvg-id="069" tvg-name="World Poker Tour Poland (1080p) ❣️KB" tvg-logo="https://i.imgur.com/98kLMjj.png" group-title="Sports",069 | World Poker Tour Poland (1080p) ❣️KB
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
+#EXTINF:-1 tvg-id="070" tvg-name="FUEL TV AU (1080p) ❣️KB" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Sports",070 | FUEL TV AU (1080p) ❣️KB
+https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="071" tvg-name="Billiard TV (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/BZijfKh.png" group-title="Sports",071 | Billiard TV (1080p) [Geo-blocked] ❣️KB
+https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
+#EXTINF:-1 tvg-id="072" tvg-name="Entel Gol+ (1080p) ❣️KB" tvg-logo="https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png" group-title="Sports",072 | Entel Gol+ (1080p) ❣️KB
+http://186.33.57.100:8000/play/a2il/index.m3u8
+#EXTINF:-1 tvg-id="073" tvg-name="FOX (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",073 | FOX (1080p) ❣️KB
+http://186.33.57.100:8000/play/a1t9/index.m3u8
+#EXTINF:-1 tvg-id="074" tvg-name="Tigo Sports (Honduras) (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Sports",074 | Tigo Sports (Honduras) (1080p) ❣️KB
+http://186.33.57.100:8000/play/a2r7/index.m3u8
+#EXTINF:-1 tvg-id="075" tvg-name="DSports Uruguay Premium (1080p) ❣️KB" tvg-logo="https://i.imgur.com/d2ZVpVo.png" group-title="Sports",075 | DSports Uruguay Premium (1080p) ❣️KB
+http://186.33.57.100:8000/play/a2o3/index.m3u8
+#EXTINF:-1 tvg-id="076" tvg-name="ESPN 2 Latin America Colombia (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Sports",076 | ESPN 2 Latin America Colombia (1080p) ❣️KB
+http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTINF:-1 tvg-id="077" tvg-name="FOX Central Guatemala (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",077 | FOX Central Guatemala (1080p) ❣️KB
 http://186.33.57.100:8000/play/a2on/index.m3u8
-#EXTINF:-1 tvg-id="078" tvg-name="Red Bull TV DE (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",078 | Red Bull TV DE (1080p) ❣️KB
-https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/582/whaletvplus/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="079" tvg-name="Premier Sports (1080p) ❣️KB" tvg-logo="https://i.imgur.com/BURPHzI.png" group-title="Sports",079 | Premier Sports (1080p) ❣️KB
-https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
-#EXTINF:-1 tvg-id="080" tvg-name="FUEL TV AU (1080p) ❣️KB" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Sports",080 | FUEL TV AU (1080p) ❣️KB
-https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="081" tvg-name="beIN Sports 8 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/CaFEyVn.png" group-title="Sports",081 | beIN Sports 8 (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
-#EXTINF:-1 tvg-id="082" tvg-name="beIN Sports 7 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/iODFwZi.png" group-title="Sports",082 | beIN Sports 7 (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
-#EXTINF:-1 tvg-id="083" tvg-name="Alkass Five (1080p) ❣️KB" tvg-logo="https://i.imgur.com/6RGNGsM.png" group-title="Sports",083 | Alkass Five (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
-#EXTINF:-1 tvg-id="084" tvg-name="beIN Sports News (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="Sports",084 | beIN Sports News (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
-#EXTINF:-1 tvg-id="085" tvg-name="beIN Sports 4 Turk (1080p) ❣️KB" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/96/Logo_bein_sports_4.png/revision/latest/scale-to-width-down/1000?cb=20251213115820" group-title="Sports",085 | beIN Sports 4 Turk (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
-#EXTINF:-1 tvg-id="086" tvg-name="Fubo Sports Network HD (1080p) ❣️KB" tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="Sports",086 | Fubo Sports Network HD (1080p) ❣️KB
-http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
-#EXTINF:-1 tvg-id="087" tvg-name="Alkass Two (1080p) ❣️KB" tvg-logo="https://i.imgur.com/8w61kFX.png" group-title="Sports",087 | Alkass Two (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
-#EXTINF:-1 tvg-id="088" tvg-name="TV4 Sport Live 2 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/a59DoEM.png" group-title="Sports",088 | TV4 Sport Live 2 (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
-#EXTINF:-1 tvg-id="089" tvg-name="V Sport Motor (1080p) ❣️KB" tvg-logo="https://i.imgur.com/zspl8AY.png" group-title="Sports",089 | V Sport Motor (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
-#EXTINF:-1 tvg-id="090" tvg-name="Zona DAZN (1080p) ❣️KB" tvg-logo="https://i.imgur.com/Jop3Vip.png" group-title="Sports",090 | Zona DAZN (1080p) ❣️KB
-http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
-#EXTINF:-1 tvg-id="091" tvg-name="TV4 Sport Live 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/rveZPpn.png" group-title="Sports",091 | TV4 Sport Live 1 (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8
-#EXTINF:-1 tvg-id="092" tvg-name="beIN Sports 4 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/vwAgJNi.png" group-title="Sports",092 | beIN Sports 4 (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
-#EXTINF:-1 tvg-id="093" tvg-name="V Sport Vinter (1080p) ❣️KB" tvg-logo="https://i.imgur.com/1vtjktv.png" group-title="Sports",093 | V Sport Vinter (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
-#EXTINF:-1 tvg-id="094" tvg-name="Fox Sports News (1080p) ❣️KB" tvg-logo="https://i.imgur.com/FhMQrJk.png" group-title="News;Sports",094 | Fox Sports News (1080p) ❣️KB
-https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
-#EXTINF:-1 tvg-id="095" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Sports",Real Madrid TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Sports",095 | like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Sports",Real Madrid TV (1080p) ❣️KB
-http://90.163.85.113:8093/stream/26/index.m3u8
-#EXTINF:-1 tvg-id="096" tvg-name="Rai Sport (1080p) ❣️KB" tvg-logo="https://i.imgur.com/6PEevOM.png" group-title="Sports",096 | Rai Sport (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
-#EXTINF:-1 tvg-id="097" tvg-name="beIN Sports 5 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/2Rha5aY.png" group-title="Sports",097 | beIN Sports 5 (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
-#EXTINF:-1 tvg-id="098" tvg-name="beIN Sports 6 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/0wBdLYb.png" group-title="Sports",098 | beIN Sports 6 (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
-#EXTINF:-1 tvg-id="099" tvg-name="Alkass Ten (1080p) ❣️KB" tvg-logo="https://i.imgur.com/zbWYks3.png" group-title="Sports",099 | Alkass Ten (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
-#EXTINF:-1 tvg-id="100" tvg-name="TV4 Tennis (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ZW4rCG1.png" group-title="Sports",100 | TV4 Tennis (1080p) ❣️KB
-http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
-#EXTINF:-1 tvg-id="101" tvg-name="Big Ten Network (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-title="Sports",101 | Big Ten Network (1080p) ❣️KB
-http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
-#EXTINF:-1 tvg-id="102" tvg-name="Premier Sports 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/eOybZMU.png" group-title="Sports",102 | Premier Sports 1 (1080p) ❣️KB
-http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
-#EXTINF:-1 tvg-id="103" tvg-name="beIN Sports 3 Turk (1080p) ❣️KB" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000" group-title="Sports",103 | beIN Sports 3 Turk (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
-#EXTINF:-1 tvg-id="104" tvg-name="Alkass Nine (1080p) ❣️KB" tvg-logo="https://i.imgur.com/HZmyKrS.png" group-title="Sports",104 | Alkass Nine (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
-#EXTINF:-1 tvg-id="105" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Sports",M4 Sport (1080p) ❣️KB" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d6/M4_Sport_2025.svg/revision/latest?cb=20250725212653" group-title="Sports",105 | like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Sports",M4 Sport (1080p) ❣️KB
-http://88.212.7.14/live/uatlmvixrr/index.m3u8
-#EXTINF:-1 tvg-id="106" tvg-name="TSN The Ocho (1080p) ❣️KB" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="Sports",106 | TSN The Ocho (1080p) ❣️KB
-https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
-#EXTINF:-1 tvg-id="107" tvg-name="Alkass Four (1080p) ❣️KB" tvg-logo="https://i.imgur.com/iDL65Wu.png" group-title="Sports",107 | Alkass Four (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
-#EXTINF:-1 tvg-id="108" tvg-name="beIN SPORTS XTRA (1080p) ❣️KB" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="Sports",108 | beIN SPORTS XTRA (1080p) ❣️KB
-https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="109" tvg-name="ESPN 6 Latin America (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Sports",109 | ESPN 6 Latin America (1080p) ❣️KB
-http://38.250.174.39:8199/play/a01a/index.m3u8
-#EXTINF:-1 tvg-id="110" tvg-name="Alkass Three (1080p) ❣️KB" tvg-logo="https://i.imgur.com/d57BdFh.png" group-title="Sports",110 | Alkass Three (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
-#EXTINF:-1 tvg-id="111" tvg-name="Sky Sport Uno (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Uno_-_Logo_2020.svg/960px-Sky_Sport_Uno_-_Logo_2020.svg.png" group-title="Sports",111 | Sky Sport Uno (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
-#EXTINF:-1 tvg-id="112" tvg-name="Sky Sport Tennis (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" group-title="Sports",112 | Sky Sport Tennis (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8
-#EXTINF:-1 tvg-id="113" tvg-name="beIN Sports Xtra 3 (1080p) ❣️KB" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png" group-title="Sports",113 | beIN Sports Xtra 3 (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
-#EXTINF:-1 tvg-id="114" tvg-name="Sport (1080p) ❣️KB" tvg-logo="https://i.imgur.com/oAtcxNZ.png" group-title="Sports",114 | Sport (1080p) ❣️KB
-http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="115" tvg-name="beIN Sports 1 Turk (1080p) ❣️KB" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-title="Sports",115 | beIN Sports 1 Turk (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
-#EXTINF:-1 tvg-id="116" tvg-name="beIN Sports 2 Turk (1080p) ❣️KB" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest?cb=20230910185720" group-title="Sports",116 | beIN Sports 2 Turk (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
-#EXTINF:-1 tvg-id="117" tvg-name="Alkass SHOOF 3 (1080p) ❣️KB" tvg-logo="https://shoof.alkass.net/assets/images/shoof3.png" group-title="Sports",117 | Alkass SHOOF 3 (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
-#EXTINF:-1 tvg-id="118" tvg-name="Ziggo Sport 3 (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",118 | Ziggo Sport 3 (1080p) ❣️KB
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
-#EXTINF:-1 tvg-id="119" tvg-name="beIN Sports English 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/uqVwDrB.png" group-title="Sports",119 | beIN Sports English 1 (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
-#EXTINF:-1 tvg-id="120" tvg-name="DAZN 3 Spain (1080p) ❣️KB" tvg-logo="https://i.imgur.com/2rXsq2m.png" group-title="Sports",120 | DAZN 3 Spain (1080p) ❣️KB
-http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
-#EXTINF:-1 tvg-id="121" tvg-name="DAZN F1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/yFCr5XX.png" group-title="Sports",121 | DAZN F1 (1080p) ❣️KB
-http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
-#EXTINF:-1 tvg-id="122" tvg-name="Alkass Eight (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ADQkn9l.png" group-title="Sports",122 | Alkass Eight (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
-#EXTINF:-1 tvg-id="123" tvg-name="FIFA+ (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Sports",123 | FIFA+ (1080p) ❣️KB
-https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="124" tvg-name="Swerve Combat (1080p) ❣️KB" tvg-logo="https://i.imgur.com/eFZh7aG.png" group-title="Sports",124 | Swerve Combat (1080p) ❣️KB
-https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="125" tvg-name="beIN Sports 9 (1080p) ❣️KB" tvg-logo="https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png" group-title="Sports;Undefined",125 | beIN Sports 9 (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
-#EXTINF:-1 tvg-id="126" tvg-name="Alkass Seven (1080p) ❣️KB" tvg-logo="https://i.imgur.com/3eyHP3S.png" group-title="Sports",126 | Alkass Seven (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
-#EXTINF:-1 tvg-id="127" tvg-name="beIN Sports 1 France (1080p) ❣️KB" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Sports",127 | beIN Sports 1 France (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
-#EXTINF:-1 tvg-id="128" tvg-name="Ziggo Sport 6 (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",128 | Ziggo Sport 6 (1080p) ❣️KB
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
-#EXTINF:-1 tvg-id="129" tvg-name="Alkass Six (1080p) ❣️KB" tvg-logo="https://i.imgur.com/CrPSPSC.png" group-title="Sports",129 | Alkass Six (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
-#EXTINF:-1 tvg-id="130" tvg-name="RMC Sport 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/NsFTG7u.png" group-title="Sports",130 | RMC Sport 1 (1080p) ❣️KB
-http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
-#EXTINF:-1 tvg-id="131" tvg-name="Sky Sport Moto GP (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png" group-title="Sports",131 | Sky Sport Moto GP (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
-#EXTINF:-1 tvg-id="132" tvg-name="Sky Sport Max (1080p) ❣️KB" tvg-logo="https://i.imgur.com/WS3JZ4F.png" group-title="Sports",132 | Sky Sport Max (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
-#EXTINF:-1 tvg-id="133" tvg-name="Ziggo Sport 2 (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",133 | Ziggo Sport 2 (1080p) ❣️KB
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
-#EXTINF:-1 tvg-id="134" tvg-name="Canal+ Foot (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png" group-title="Sports",134 | Canal+ Foot (1080p) ❣️KB
-http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
-#EXTINF:-1 tvg-id="135" tvg-name="NBA TV Canada (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a4/NBA_TV_Canada_2020.png" group-title="Sports",135 | NBA TV Canada (1080p) ❣️KB
-http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
-#EXTINF:-1 tvg-id="136" tvg-name="Alkass SHOOF (1080p) ❣️KB" tvg-logo="https://shoof.alkass.net/assets/images/shoof.png" group-title="Sports",136 | Alkass SHOOF (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
-#EXTINF:-1 tvg-id="137" tvg-name="MMA-TV.com (1080p) ❣️KB" tvg-logo="https://i.imgur.com/QhdxNsB.png" group-title="Sports",137 | MMA-TV.com (1080p) ❣️KB
-https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
-#EXTINF:-1 tvg-id="138" tvg-name="Ziggo Sport SD (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",138 | Ziggo Sport SD (1080p) ❣️KB
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
-#EXTINF:-1 tvg-id="139" tvg-name="Alkass One (1080p) ❣️KB" tvg-logo="https://i.imgur.com/10mmlha.png" group-title="Sports",139 | Alkass One (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
-#EXTINF:-1 tvg-id="140" tvg-name="Red Bull TV (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",140 | Red Bull TV (1080p) ❣️KB
-https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="141" tvg-name="L1 Max (1080p) ❣️KB" tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="Sports",141 | L1 Max (1080p) ❣️KB
-http://190.93.224.42/LIGA-1-MAX/index.m3u8
-#EXTINF:-1 tvg-id="142" tvg-name="SportsGrid (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ulGKX30.png" group-title="Sports",142 | SportsGrid (1080p) ❣️KB
+#EXTINF:-1 tvg-id="078" tvg-name="FOX Central Pamana (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",078 | FOX Central Pamana (1080p) ❣️KB
+http://186.33.57.100:8000/play/a2oo/index.m3u8
+#EXTINF:-1 tvg-id="079" tvg-name="VTV Plus (1080p) ❣️KB" tvg-logo="https://i.imgur.com/nlHDv90.png" group-title="Sports",079 | VTV Plus (1080p) ❣️KB
+http://186.33.57.100:8000/play/a1st/index.m3u8
+#EXTINF:-1 tvg-id="080" tvg-name="ESPN Latin America Colombia (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",080 | ESPN Latin America Colombia (1080p) ❣️KB
+http://181.78.211.244:8005/play/a08q/index.m3u8
+#EXTINF:-1 tvg-id="081" tvg-name="FOX Central Nicaragua (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",081 | FOX Central Nicaragua (1080p) ❣️KB
+http://186.33.57.100:8000/play/a2r5/index.m3u8
+#EXTINF:-1 tvg-id="082" tvg-name="SportsGrid (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ulGKX30.png" group-title="Sports",082 | SportsGrid (1080p) ❣️KB
 https://sportsgrid-tribal.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="143" tvg-name="beIN Sports Xtra 2 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="Sports",143 | beIN Sports Xtra 2 (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
-#EXTINF:-1 tvg-id="144" tvg-name="beIN Sports Xtra 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="Sports",144 | beIN Sports Xtra 1 (1080p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
-#EXTINF:-1 tvg-id="145" tvg-name="DD Sports (1080p) ❣️KB" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Sports",145 | DD Sports (1080p) ❣️KB
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-#EXTINF:-1 tvg-id="146" tvg-name="World Poker Tour UK (1080p) ❣️KB" tvg-logo="https://i.imgur.com/98kLMjj.png" group-title="Sports",146 | World Poker Tour UK (1080p) ❣️KB
-https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-id="147" tvg-name="America Sports (1080p) ❣️KB" tvg-logo="https://i.imgur.com/GOQ9zOI.png" group-title="Sports",147 | America Sports (1080p) ❣️KB
-http://200.50.155.180:8010/play/a0h0d/index.m3u8
-#EXTINF:-1 tvg-id="148" tvg-name="talkSPORT (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png" group-title="Sports",148 | talkSPORT (1080p) ❣️KB
-https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="149" tvg-name="Setanta Sports 3 (1080p) ❣️KB" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013" group-title="Sports",149 | Setanta Sports 3 (1080p) ❣️KB
-http://85.117.61.84/setanta3/index.m3u8
-#EXTINF:-1 tvg-id="150" tvg-name="Setanta Sports+ Georgia (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ZtoZQUV.png" group-title="Sports",150 | Setanta Sports+ Georgia (1080p) ❣️KB
-http://85.117.61.84/setanta2/index.m3u8
-#EXTINF:-1 tvg-id="151" tvg-name="TAP Sports (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/4GmuJMD.png" group-title="Sports",151 | TAP Sports (1080p) [Geo-blocked] ❣️KB
+#EXTINF:-1 tvg-id="083" tvg-name="Win Sports (1080p) ❣️KB" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Sports",083 | Win Sports (1080p) ❣️KB
+http://138.121.15.230:9002/WIN-SPORT/index.m3u8
+#EXTINF:-1 tvg-id="084" tvg-name="MMA-TV.com (1080p) ❣️KB" tvg-logo="https://i.imgur.com/QhdxNsB.png" group-title="Sports",084 | MMA-TV.com (1080p) ❣️KB
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
+#EXTINF:-1 tvg-id="085" tvg-name="Tigo Sports (Bolivia) (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Sports",085 | Tigo Sports (Bolivia) (1080p) ❣️KB
+http://186.33.57.100:8000/play/a27r/index.m3u8
+#EXTINF:-1 tvg-id="086" tvg-name="Rai Sport (1080p) ❣️KB" tvg-logo="https://i.imgur.com/6PEevOM.png" group-title="Sports",086 | Rai Sport (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
+#EXTINF:-1 tvg-id="087" tvg-name="Win+ Futbol (1080p) ❣️KB" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="Sports",087 | Win+ Futbol (1080p) ❣️KB
+http://190.61.42.218:9000/play/a01s/index.m3u8
+#EXTINF:-1 tvg-id="088" tvg-name="beIN Sports News (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="Sports",088 | beIN Sports News (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+#EXTINF:-1 tvg-id="089" tvg-name="TV4 Tennis (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ZW4rCG1.png" group-title="Sports",089 | TV4 Tennis (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
+#EXTINF:-1 tvg-id="090" tvg-name="Sky Sport Max (1080p) ❣️KB" tvg-logo="https://i.imgur.com/WS3JZ4F.png" group-title="Sports",090 | Sky Sport Max (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
+#EXTINF:-1 tvg-id="091" tvg-name="Sky Sport Uno (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Uno_-_Logo_2020.svg/960px-Sky_Sport_Uno_-_Logo_2020.svg.png" group-title="Sports",091 | Sky Sport Uno (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
+#EXTINF:-1 tvg-id="092" tvg-name="DAZN 3 Spain (1080p) ❣️KB" tvg-logo="https://i.imgur.com/2rXsq2m.png" group-title="Sports",092 | DAZN 3 Spain (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
+#EXTINF:-1 tvg-id="093" tvg-name="DAZN F1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/yFCr5XX.png" group-title="Sports",093 | DAZN F1 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
+#EXTINF:-1 tvg-id="094" tvg-name="Ziggo Sport 3 (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",094 | Ziggo Sport 3 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
+#EXTINF:-1 tvg-id="095" tvg-name="V Sport Motor (1080p) ❣️KB" tvg-logo="https://i.imgur.com/zspl8AY.png" group-title="Sports",095 | V Sport Motor (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
+#EXTINF:-1 tvg-id="096" tvg-name="Ziggo Sport 6 (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",096 | Ziggo Sport 6 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
+#EXTINF:-1 tvg-id="097" tvg-name="Red Bull TV (1080p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports",097 | Red Bull TV (1080p) ❣️KB
+https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="098" tvg-name="Sky Sport Moto GP (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png" group-title="Sports",098 | Sky Sport Moto GP (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
+#EXTINF:-1 tvg-id="099" tvg-name="beIN Sports 6 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/0wBdLYb.png" group-title="Sports",099 | beIN Sports 6 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+#EXTINF:-1 tvg-id="100" tvg-name="Ziggo Sport 2 (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",100 | Ziggo Sport 2 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
+#EXTINF:-1 tvg-id="101" tvg-name="V Sport Vinter (1080p) ❣️KB" tvg-logo="https://i.imgur.com/1vtjktv.png" group-title="Sports",101 | V Sport Vinter (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
+#EXTINF:-1 tvg-id="102" tvg-name="Canal+ Foot (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png" group-title="Sports",102 | Canal+ Foot (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+#EXTINF:-1 tvg-id="103" tvg-name="beIN Sports 5 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/2Rha5aY.png" group-title="Sports",103 | beIN Sports 5 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+#EXTINF:-1 tvg-id="104" tvg-name="ESPN8: The Ocho (1080p) ❣️KB" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png" group-title="Sports",104 | ESPN8: The Ocho (1080p) ❣️KB
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+#EXTINF:-1 tvg-id="105" tvg-name="like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Sports",Real Madrid TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Sports",105 | like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Sports",Real Madrid TV (1080p) ❣️KB
+http://90.163.85.113:8093/stream/26/index.m3u8
+#EXTINF:-1 tvg-id="106" tvg-name="beIN Sports 1 France (1080p) ❣️KB" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Sports",106 | beIN Sports 1 France (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+#EXTINF:-1 tvg-id="107" tvg-name="beIN Sports 4 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/vwAgJNi.png" group-title="Sports",107 | beIN Sports 4 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1 tvg-id="108" tvg-name="Premier Sports (1080p) ❣️KB" tvg-logo="https://i.imgur.com/BURPHzI.png" group-title="Sports",108 | Premier Sports (1080p) ❣️KB
+https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
+#EXTINF:-1 tvg-id="109" tvg-name="beIN Sports 1 Turk (1080p) ❣️KB" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-title="Sports",109 | beIN Sports 1 Turk (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+#EXTINF:-1 tvg-id="110" tvg-name="beIN Sports 4 Turk (1080p) ❣️KB" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/96/Logo_bein_sports_4.png/revision/latest/scale-to-width-down/1000?cb=20251213115820" group-title="Sports",110 | beIN Sports 4 Turk (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+#EXTINF:-1 tvg-id="111" tvg-name="Big Ten Network (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-title="Sports",111 | Big Ten Network (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
+#EXTINF:-1 tvg-id="112" tvg-name="NBA TV Canada (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a4/NBA_TV_Canada_2020.png" group-title="Sports",112 | NBA TV Canada (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
+#EXTINF:-1 tvg-id="113" tvg-name="Premier Sports 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/eOybZMU.png" group-title="Sports",113 | Premier Sports 1 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
+#EXTINF:-1 tvg-id="114" tvg-name="beIN Sports English 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/uqVwDrB.png" group-title="Sports",114 | beIN Sports English 1 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+#EXTINF:-1 tvg-id="115" tvg-name="beIN Sports Xtra 2 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="Sports",115 | beIN Sports Xtra 2 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+#EXTINF:-1 tvg-id="116" tvg-name="RMC Sport 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/NsFTG7u.png" group-title="Sports",116 | RMC Sport 1 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+#EXTINF:-1 tvg-id="117" tvg-name="beIN Sports 2 Turk (1080p) ❣️KB" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest?cb=20230910185720" group-title="Sports",117 | beIN Sports 2 Turk (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+#EXTINF:-1 tvg-id="118" tvg-name="beIN Sports 3 Turk (1080p) ❣️KB" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000" group-title="Sports",118 | beIN Sports 3 Turk (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+#EXTINF:-1 tvg-id="119" tvg-name="PGA Tour (1080p) ❣️KB" tvg-logo="https://i.imgur.com/J0TY9dG.png" group-title="Sports",119 | PGA Tour (1080p) ❣️KB
+https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="120" tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Sports",M4 Sport (1080p) ❣️KB" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d6/M4_Sport_2025.svg/revision/latest?cb=20250725212653" group-title="Sports",120 | like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Sports",M4 Sport (1080p) ❣️KB
+http://88.212.7.14/live/uatlmvixrr/index.m3u8
+#EXTINF:-1 tvg-id="121" tvg-name="TAP Sports (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/4GmuJMD.png" group-title="Sports",121 | TAP Sports (1080p) [Geo-blocked] ❣️KB
 https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8
+#EXTINF:-1 tvg-id="122" tvg-name="Alkass Three (1080p) ❣️KB" tvg-logo="https://i.imgur.com/d57BdFh.png" group-title="Sports",122 | Alkass Three (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
+#EXTINF:-1 tvg-id="123" tvg-name="ESPN 6 Latin America (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Sports",123 | ESPN 6 Latin America (1080p) ❣️KB
+http://38.250.174.39:8199/play/a01a/index.m3u8
+#EXTINF:-1 tvg-id="124" tvg-name="ESPN 3 Latin America (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Sports",124 | ESPN 3 Latin America (1080p) ❣️KB
+http://38.250.174.39:8199/play/a01l/index.m3u8
+#EXTINF:-1 tvg-id="125" tvg-name="ESPN 4 Latin America (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Sports",125 | ESPN 4 Latin America (1080p) ❣️KB
+http://38.250.174.39:8199/play/a03i/index.m3u8
+#EXTINF:-1 tvg-id="126" tvg-name="World Poker Tour UK (1080p) ❣️KB" tvg-logo="https://i.imgur.com/98kLMjj.png" group-title="Sports",126 | World Poker Tour UK (1080p) ❣️KB
+https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="127" tvg-name="Alkass SHOOF 3 (1080p) ❣️KB" tvg-logo="https://shoof.alkass.net/assets/images/shoof3.png" group-title="Sports",127 | Alkass SHOOF 3 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
+#EXTINF:-1 tvg-id="128" tvg-name="Alkass Two (1080p) ❣️KB" tvg-logo="https://i.imgur.com/8w61kFX.png" group-title="Sports",128 | Alkass Two (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
+#EXTINF:-1 tvg-id="129" tvg-name="beIN Sports Xtra 3 (1080p) ❣️KB" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png" group-title="Sports",129 | beIN Sports Xtra 3 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+#EXTINF:-1 tvg-id="130" tvg-name="Alkass Six (1080p) ❣️KB" tvg-logo="https://i.imgur.com/CrPSPSC.png" group-title="Sports",130 | Alkass Six (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
+#EXTINF:-1 tvg-id="131" tvg-name="Alkass Five (1080p) ❣️KB" tvg-logo="https://i.imgur.com/6RGNGsM.png" group-title="Sports",131 | Alkass Five (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
+#EXTINF:-1 tvg-id="132" tvg-name="TV4 Sport Live 2 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/a59DoEM.png" group-title="Sports",132 | TV4 Sport Live 2 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
+#EXTINF:-1 tvg-id="133" tvg-name="Alkass Ten (1080p) ❣️KB" tvg-logo="https://i.imgur.com/zbWYks3.png" group-title="Sports",133 | Alkass Ten (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
+#EXTINF:-1 tvg-id="134" tvg-name="Sport (Slovakia) (1080p) ❣️KB" tvg-logo="https://i.imgur.com/oAtcxNZ.png" group-title="Sports",134 | Sport (Slovakia) (1080p) ❣️KB
+http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="135" tvg-name="TV4 Sport Live 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/rveZPpn.png" group-title="Sports",135 | TV4 Sport Live 1 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8
+#EXTINF:-1 tvg-id="136" tvg-name="Alkass SHOOF (1080p) ❣️KB" tvg-logo="https://shoof.alkass.net/assets/images/shoof.png" group-title="Sports",136 | Alkass SHOOF (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
+#EXTINF:-1 tvg-id="137" tvg-name="Zona DAZN (1080p) ❣️KB" tvg-logo="https://i.imgur.com/Jop3Vip.png" group-title="Sports",137 | Zona DAZN (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
+#EXTINF:-1 tvg-id="138" tvg-name="Fubo Sports Network HD (1080p) ❣️KB" tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="Sports",138 | Fubo Sports Network HD (1080p) ❣️KB
+http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
+#EXTINF:-1 tvg-id="139" tvg-name="Alkass One (1080p) ❣️KB" tvg-logo="https://i.imgur.com/10mmlha.png" group-title="Sports",139 | Alkass One (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
+#EXTINF:-1 tvg-id="140" tvg-name="Sky Sport Tennis (Italy) (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" group-title="Sports",140 | Sky Sport Tennis (Italy) (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8
+#EXTINF:-1 tvg-id="141" tvg-name="Alkass Seven (1080p) ❣️KB" tvg-logo="https://i.imgur.com/3eyHP3S.png" group-title="Sports",141 | Alkass Seven (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
+#EXTINF:-1 tvg-id="142" tvg-name="Alkass Nine (1080p) ❣️KB" tvg-logo="https://i.imgur.com/HZmyKrS.png" group-title="Sports",142 | Alkass Nine (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
+#EXTINF:-1 tvg-id="143" tvg-name="Alkass Eight (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ADQkn9l.png" group-title="Sports",143 | Alkass Eight (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
+#EXTINF:-1 tvg-id="144" tvg-name="Alkass Four (1080p) ❣️KB" tvg-logo="https://i.imgur.com/iDL65Wu.png" group-title="Sports",144 | Alkass Four (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
+#EXTINF:-1 tvg-id="145" tvg-name="Ziggo Sport SD (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",145 | Ziggo Sport SD (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
+#EXTINF:-1 tvg-id="146" tvg-name="beIN Sports 9 (1080p) ❣️KB" tvg-logo="https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png" group-title="Sports;Undefined",146 | beIN Sports 9 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
+#EXTINF:-1 tvg-id="147" tvg-name="beIN Sports Xtra 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="Sports",147 | beIN Sports Xtra 1 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+#EXTINF:-1 tvg-id="148" tvg-name="FIFA+ (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Sports",148 | FIFA+ (1080p) ❣️KB
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="149" tvg-name="L1 Max (1080p) ❣️KB" tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="Sports",149 | L1 Max (1080p) ❣️KB
+http://190.93.224.42/LIGA-1-MAX/index.m3u8
+#EXTINF:-1 tvg-id="150" tvg-name="beIN Sports 8 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/CaFEyVn.png" group-title="Sports",150 | beIN Sports 8 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+#EXTINF:-1 tvg-id="151" tvg-name="beIN Sports 7 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/iODFwZi.png" group-title="Sports",151 | beIN Sports 7 (1080p) ❣️KB
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
 #EXTINF:-1 tvg-id="152" tvg-name="Tennis Channel (1080p) ❣️KB" tvg-logo="https://i.imgur.com/tsljAnY.png" group-title="Sports",152 | Tennis Channel (1080p) ❣️KB
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 tvg-id="153" tvg-name="Vinx TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/6EGV2eo.png" group-title="Sports",153 | Vinx TV (1080p) ❣️KB
-https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
+#EXTINF:-1 tvg-id="153" tvg-name="America Sports (1080p) ❣️KB" tvg-logo="https://i.imgur.com/GOQ9zOI.png" group-title="Sports",153 | America Sports (1080p) ❣️KB
+http://200.50.155.180:8010/play/a0h0d/index.m3u8
 #EXTINF:-1 tvg-id="154" tvg-name="Oman Sports TV (1080p) [Not 24/7] ❣️KB" tvg-logo="https://i.imgur.com/1omi7p8.png" group-title="Sports",154 | Oman Sports TV (1080p) [Not 24/7] ❣️KB
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="155" tvg-name="Futbol (1080p) ❣️KB" tvg-logo="https://i.imgur.com/RngmCDn.png" group-title="Sports",155 | Futbol (1080p) ❣️KB
-http://185.121.1.163:8083/FootballHD/index.m3u8
-#EXTINF:-1 tvg-id="156" tvg-name="Mpira TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/n9RQLIM.jpg" group-title="Sports",156 | Mpira TV (1080p) ❣️KB
-https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8
-#EXTINF:-1 tvg-id="157" tvg-name="FUEL TV US (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Sports",157 | FUEL TV US (1080p) [Geo-blocked] ❣️KB
-https://amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="158" tvg-name="like Gecko) Chrome/133.0.0.0 Safari/537.36" group-title="Sports",L'Equipe (1080p) ❣️KB" tvg-logo="https://i.imgur.com/t35zhM9.png" group-title="Sports",158 | like Gecko) Chrome/133.0.0.0 Safari/537.36" group-title="Sports",L'Equipe (1080p) ❣️KB
-https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
-#EXTINF:-1 tvg-id="159" tvg-name="Trace Sport Stars (1080p) ❣️KB" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="Sports",159 | Trace Sport Stars (1080p) ❣️KB
+#EXTINF:-1 tvg-id="155" tvg-name="Setanta Sports+ Georgia (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ZtoZQUV.png" group-title="Sports",155 | Setanta Sports+ Georgia (1080p) ❣️KB
+http://85.117.61.84/setanta2/index.m3u8
+#EXTINF:-1 tvg-id="156" tvg-name="Setanta Sports 3 (1080p) ❣️KB" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013" group-title="Sports",156 | Setanta Sports 3 (1080p) ❣️KB
+http://85.117.61.84/setanta3/index.m3u8
+#EXTINF:-1 tvg-id="157" tvg-name="Vinx TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/6EGV2eo.png" group-title="Sports",157 | Vinx TV (1080p) ❣️KB
+https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
+#EXTINF:-1 tvg-id="158" tvg-name="Trace Sport Stars (1080p) ❣️KB" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="Sports",158 | Trace Sport Stars (1080p) ❣️KB
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="160" tvg-name="Real Madrid TV English HD (1080p) ❣️KB" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Sports",160 | Real Madrid TV English HD (1080p) ❣️KB
-https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
-#EXTINF:-1 tvg-id="161" tvg-name="eSports Max TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="Sports;Animation",161 | eSports Max TV (1080p) ❣️KB
+#EXTINF:-1 tvg-id="159" tvg-name="InTrouble (1080p) ❣️KB" tvg-logo="https://i.imgur.com/a40chFI.png" group-title="Auto;Outdoor;Sports",159 | InTrouble (1080p) ❣️KB
+https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="160" tvg-name="FUEL TV US (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Sports",160 | FUEL TV US (1080p) [Geo-blocked] ❣️KB
+https://amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="161" tvg-name="Star Sports Khel (1080p) ❣️KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" group-title="Sports",161 | Star Sports Khel (1080p) ❣️KB
+http://103.175.73.12:8080/live/151/151_0.m3u8
+#EXTINF:-1 tvg-id="162" tvg-name="Futbol (1080p) ❣️KB" tvg-logo="https://i.imgur.com/RngmCDn.png" group-title="Sports",162 | Futbol (1080p) ❣️KB
+http://185.121.1.163:8083/FootballHD/index.m3u8
+#EXTINF:-1 tvg-id="163" tvg-name="Swerve Combat (1080p) ❣️KB" tvg-logo="https://i.imgur.com/eFZh7aG.png" group-title="Sports",163 | Swerve Combat (1080p) ❣️KB
+https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="164" tvg-name="like Gecko) Chrome/133.0.0.0 Safari/537.36" group-title="Sports",L'Equipe (1080p) ❣️KB" tvg-logo="https://i.imgur.com/t35zhM9.png" group-title="Sports",164 | like Gecko) Chrome/133.0.0.0 Safari/537.36" group-title="Sports",L'Equipe (1080p) ❣️KB
+https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
+#EXTINF:-1 tvg-id="165" tvg-name="talkSPORT (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png" group-title="Sports",165 | talkSPORT (1080p) ❣️KB
+https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="166" tvg-name="CCTV-5+ (1080p) ❣️KB" tvg-logo="https://i.imgur.com/OK8mdJV.png" group-title="Sports",166 | CCTV-5+ (1080p) ❣️KB
+https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
+#EXTINF:-1 tvg-id="167" tvg-name="DD Sports (1080p) ❣️KB" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Sports",167 | DD Sports (1080p) ❣️KB
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+#EXTINF:-1 tvg-id="168" tvg-name="eSports Max TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="Sports;Animation",168 | eSports Max TV (1080p) ❣️KB
 https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="162" tvg-name="Prime (1080p) ❣️KB" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="General;Sports",162 | Prime (1080p) ❣️KB
-https://cdn.bestream.io/prime/prime.m3u8
-#EXTINF:-1 tvg-id="163" tvg-name="CCTV-Billiards (1080p) ❣️KB" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="Sports",163 | CCTV-Billiards (1080p) ❣️KB
-http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="164" tvg-name="CCTV-Golf & Tennis (1080p) ❣️KB" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="Sports",164 | CCTV-Golf & Tennis (1080p) ❣️KB
-http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="165" tvg-name="Jordan Sport (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/2EmrZPQ.png" group-title="Sports",165 | Jordan Sport (1080p) [Geo-blocked] ❣️KB
-https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
-#EXTINF:-1 tvg-id="166" tvg-name="Esport3 Originals (1080p) [Not 24/7] ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png" group-title="Public;Sports",166 | Esport3 Originals (1080p) [Not 24/7] ❣️KB
-https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
-#EXTINF:-1 tvg-id="167" tvg-name="TNT Sports Premium ArgentinaHD (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",167 | TNT Sports Premium ArgentinaHD (1080p) ❣️KB
-http://181.78.79.131:8000/play/a0q9
-#EXTINF:-1 tvg-id="168" tvg-name="Equidia (1080p) ❣️KB" tvg-logo="https://i.imgur.com/QPpbRcZ.png" group-title="Sports",168 | Equidia (1080p) ❣️KB
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
-#EXTINF:-1 tvg-id="169" tvg-name="DD Sports HD (1080p) ❣️KB" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Sports",169 | DD Sports HD (1080p) ❣️KB
-https://cdn.pishow.tv/ott/live/1161/master.m3u8
+#EXTINF:-1 tvg-id="169" tvg-name="Real Madrid TV English HD (1080p) ❣️KB" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Sports",169 | Real Madrid TV English HD (1080p) ❣️KB
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
 #EXTINF:-1 tvg-id="170" tvg-name="MadeinBO TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/47X44DD.png" group-title="Sports",170 | MadeinBO TV (1080p) ❣️KB
 https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
-#EXTINF:-1 tvg-id="171" tvg-name="M Sports (1080p) ❣️KB" tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" group-title="Sports",171 | M Sports (1080p) ❣️KB
+#EXTINF:-1 tvg-id="171" tvg-name="Fox Sports News (1080p) ❣️KB" tvg-logo="https://i.imgur.com/FhMQrJk.png" group-title="News;Sports",171 | Fox Sports News (1080p) ❣️KB
+https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
+#EXTINF:-1 tvg-id="172" tvg-name="Prime (Syria) (1080p) ❣️KB" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="General;Sports",172 | Prime (Syria) (1080p) ❣️KB
+https://cdn.bestream.io/prime/prime.m3u8
+#EXTINF:-1 tvg-id="173" tvg-name="Mpira TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/n9RQLIM.jpg" group-title="Sports",173 | Mpira TV (1080p) ❣️KB
+https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8
+#EXTINF:-1 tvg-id="174" tvg-name="TNT Sports Premium ArgentinaHD (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",174 | TNT Sports Premium ArgentinaHD (1080p) ❣️KB
+http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 tvg-id="175" tvg-name="M Sports (1080p) ❣️KB" tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" group-title="Sports",175 | M Sports (1080p) ❣️KB
 https://cdn.rabta.stream/M-Sports/index.m3u8
-#EXTINF:-1 tvg-id="172" tvg-name="Belarus-5 (1080p) [Not 24/7] ❣️KB" tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="Sports",172 | Belarus-5 (1080p) [Not 24/7] ❣️KB
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="173" tvg-name="HTSpor TV (1080p) ❣️KB" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Sports",173 | HTSpor TV (1080p) ❣️KB
-https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-#EXTINF:-1 tvg-id="174" tvg-name="SOS Kanal Plus (1080p) ❣️KB" tvg-logo="https://i.imgur.com/9SD40uH.png" group-title="Sports",174 | SOS Kanal Plus (1080p) ❣️KB
-https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="175" tvg-name="KSA Sports 4 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/TNZEKP6.png" group-title="Sports",175 | KSA Sports 4 (1080p) ❣️KB
-https://m3u8-byte.alwaysdata.net/live/17.m3u8
 #EXTINF:-1 tvg-id="176" tvg-name="ACI Sport TV SD (1080p) ❣️KB" tvg-logo="https://i.imgur.com/U8cHMOt.png" group-title="Sports",176 | ACI Sport TV SD (1080p) ❣️KB
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
-#EXTINF:-1 tvg-id="177" tvg-name="KSA Sports 3 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/BXfCvez.png" group-title="Sports",177 | KSA Sports 3 (1080p) ❣️KB
-https://m3u8-byte.alwaysdata.net/live/16.m3u8
-#EXTINF:-1 tvg-id="178" tvg-name="KSA Sports 2 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/v8ULLqg.png" group-title="Sports",178 | KSA Sports 2 (1080p) ❣️KB
-https://m3u8-byte.alwaysdata.net/live/10.m3u8
+#EXTINF:-1 tvg-id="177" tvg-name="Jordan Sport (1080p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/2EmrZPQ.png" group-title="Sports",177 | Jordan Sport (1080p) [Geo-blocked] ❣️KB
+https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
+#EXTINF:-1 tvg-id="178" tvg-name="SOS Kanal Plus (1080p) ❣️KB" tvg-logo="https://i.imgur.com/9SD40uH.png" group-title="Sports",178 | SOS Kanal Plus (1080p) ❣️KB
+https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="179" tvg-name="MNB Sport (1080p) ❣️KB" tvg-logo="https://i.imgur.com/z854PC3.png" group-title="Sports",179 | MNB Sport (1080p) ❣️KB
 https://live.mnb.mn/hls/mnb_sport.stream.m3u8
-#EXTINF:-1 tvg-id="180" tvg-name="CCTV-5+ (1080p) ❣️KB" tvg-logo="https://i.imgur.com/OK8mdJV.png" group-title="Sports",180 | CCTV-5+ (1080p) ❣️KB
-https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
-#EXTINF:-1 tvg-id="181" tvg-name="KSA Sports 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ONKNOAp.png" group-title="Sports",181 | KSA Sports 1 (1080p) ❣️KB
-https://m3u8-byte.alwaysdata.net/live/9.m3u8
-#EXTINF:-1 tvg-id="182" tvg-name="Tennis Channel 2 (1080p) ❣️KB" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7382296F-97F6-4450-B77B-8FE331FC04F6/3-1x1.png" group-title="Sports",182 | Tennis Channel 2 (1080p) ❣️KB
+#EXTINF:-1 tvg-id="180" tvg-name="Belarus-5 (1080p) [Not 24/7] ❣️KB" tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="Sports",180 | Belarus-5 (1080p) [Not 24/7] ❣️KB
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="181" tvg-name="Tennis Channel 2 (1080p) ❣️KB" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7382296F-97F6-4450-B77B-8FE331FC04F6/3-1x1.png" group-title="Sports",181 | Tennis Channel 2 (1080p) ❣️KB
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
-#EXTINF:-1 tvg-id="183" tvg-name="More Than Sports TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/SLrjImc.png" group-title="Sports",183 | More Than Sports TV (1080p) ❣️KB
-https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-#EXTINF:-1 tvg-id="184" tvg-name="Eurosport 2 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports",184 | Eurosport 2 (1080p) ❣️KB
+#EXTINF:-1 tvg-id="182" tvg-name="DD Sports HD (1080p) ❣️KB" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Sports",182 | DD Sports HD (1080p) ❣️KB
+https://cdn.pishow.tv/ott/live/1161/master.m3u8
+#EXTINF:-1 tvg-id="183" tvg-name="Eurosport 2 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports",183 | Eurosport 2 (1080p) ❣️KB
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="185" tvg-name="FOX Central Pamana (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",185 | FOX Central Pamana (1080p) ❣️KB
-http://186.33.57.100:8000/play/a2oo/index.m3u8
-#EXTINF:-1 tvg-id="186" tvg-name="Eurosport 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports",186 | Eurosport 1 (1080p) ❣️KB
+#EXTINF:-1 tvg-id="184" tvg-name="HTSpor TV (1080p) ❣️KB" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Sports",184 | HTSpor TV (1080p) ❣️KB
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 tvg-id="185" tvg-name="KSA Sports 4 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/TNZEKP6.png" group-title="Sports",185 | KSA Sports 4 (1080p) ❣️KB
+https://m3u8-byte.alwaysdata.net/live/17.m3u8
+#EXTINF:-1 tvg-id="186" tvg-name="More Than Sports TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/SLrjImc.png" group-title="Sports",186 | More Than Sports TV (1080p) ❣️KB
+https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
+#EXTINF:-1 tvg-id="187" tvg-name="Eurosport 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports",187 | Eurosport 1 (1080p) ❣️KB
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="187" tvg-name="Eurosport 1 Turkiye (1080p) ❣️KB" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports",187 | Eurosport 1 Turkiye (1080p) ❣️KB
-https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
-#EXTINF:-1 tvg-id="188" tvg-name="5Stars (1080p) ❣️KB" tvg-logo="https://i.imgur.com/IQtAKIa.png" group-title="Sports",188 | 5Stars (1080p) ❣️KB
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="189" tvg-name="TJK TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Sports",189 | TJK TV (1080p) ❣️KB
-https://tjktv-live.tjk.org/tjktv.m3u8
-#EXTINF:-1 tvg-id="190" tvg-name="Eurosport 2 Russia (1080p) ❣️KB" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports",190 | Eurosport 2 Russia (1080p) ❣️KB
-https://s7.iptv-24.net/1452/playlist.m3u8
-#EXTINF:-1 tvg-id="191" tvg-name="5Plus (1080p) ❣️KB" tvg-logo="https://i.imgur.com/L3RA9Lv.png" group-title="Sports",191 | 5Plus (1080p) ❣️KB
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="192" tvg-name="5Gold (1080p) ❣️KB" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-title="Sports",192 | 5Gold (1080p) ❣️KB
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="193" tvg-name="Eurosport 1 Russia (1080p) ❣️KB" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports",193 | Eurosport 1 Russia (1080p) ❣️KB
-https://s7.iptv-24.net/1439/playlist.m3u8
-#EXTINF:-1 tvg-id="194" tvg-name="Star Sports Khel (1080p) ❣️KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" group-title="Sports",194 | Star Sports Khel (1080p) ❣️KB
-http://103.175.73.12:8080/live/151/151_0.m3u8
-#EXTINF:-1 tvg-id="195" tvg-name="Volleyball (1080p) ❣️KB" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" group-title="Sports",195 | Volleyball (1080p) ❣️KB
-https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
-#EXTINF:-1 tvg-id="196" tvg-name="5Max (1080p) ❣️KB" tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png" group-title="Sports",196 | 5Max (1080p) ❣️KB
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="197" tvg-name="5Live (1080p) ❣️KB" tvg-logo="https://i.imgur.com/0yr3yvd.png" group-title="Sports",197 | 5Live (1080p) ❣️KB
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="198" tvg-name="One 2 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/JQLhYEs.png" group-title="Sports",198 | One 2 (1080p) ❣️KB
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="199" tvg-name="A Spor SD (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="Sports",199 | A Spor SD (1080p) ❣️KB
+#EXTINF:-1 tvg-id="188" tvg-name="A Spor SD (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="Sports",188 | A Spor SD (1080p) ❣️KB
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 tvg-id="200" tvg-name="Diema Sport (1080p) ❣️KB" tvg-logo="https://i.imgur.com/NFsWTVp.png" group-title="Sports",200 | Diema Sport (1080p) ❣️KB
-https://cdn.bulgariatv.workers.dev/diemasport.m3u8
-#EXTINF:-1 tvg-id="201" tvg-name="FON TV (1080p) ❣️KB" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ" group-title="Sports",201 | FON TV (1080p) ❣️KB
+#EXTINF:-1 tvg-id="189" tvg-name="FOX Central ElSalvador (1080p) ❣️KB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",189 | FOX Central ElSalvador (1080p) ❣️KB
+http://186.33.57.100:8000/play/a2po/index.m3u8
+#EXTINF:-1 tvg-id="190" tvg-name="TJK TV (1080p) ❣️KB" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Sports",190 | TJK TV (1080p) ❣️KB
+https://tjktv-live.tjk.org/tjktv.m3u8
+#EXTINF:-1 tvg-id="191" tvg-name="Volleyball (1080p) ❣️KB" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" group-title="Sports",191 | Volleyball (1080p) ❣️KB
+https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
+#EXTINF:-1 tvg-id="192" tvg-name="Sportivnyy (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="Sports",192 | Sportivnyy (1080p) ❣️KB
+https://live-3.otcnet.ru/sportivny/index.m3u8
+#EXTINF:-1 tvg-id="193" tvg-name="KSA Sports 3 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/BXfCvez.png" group-title="Sports",193 | KSA Sports 3 (1080p) ❣️KB
+https://m3u8-byte.alwaysdata.net/live/16.m3u8
+#EXTINF:-1 tvg-id="194" tvg-name="Eurosport 1 Turkiye (1080p) ❣️KB" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports",194 | Eurosport 1 Turkiye (1080p) ❣️KB
+https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
+#EXTINF:-1 tvg-id="195" tvg-name="Eurosport 2 Russia (1080p) ❣️KB" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports",195 | Eurosport 2 Russia (1080p) ❣️KB
+https://s7.iptv-24.net/1452/playlist.m3u8
+#EXTINF:-1 tvg-id="196" tvg-name="Eurosport 1 Russia (1080p) ❣️KB" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports",196 | Eurosport 1 Russia (1080p) ❣️KB
+https://s7.iptv-24.net/1439/playlist.m3u8
+#EXTINF:-1 tvg-id="197" tvg-name="5Gold (1080p) ❣️KB" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-title="Sports",197 | 5Gold (1080p) ❣️KB
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="198" tvg-name="5Plus (1080p) ❣️KB" tvg-logo="https://i.imgur.com/L3RA9Lv.png" group-title="Sports",198 | 5Plus (1080p) ❣️KB
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="199" tvg-name="KSA Sports 1 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/ONKNOAp.png" group-title="Sports",199 | KSA Sports 1 (1080p) ❣️KB
+https://m3u8-byte.alwaysdata.net/live/9.m3u8
+#EXTINF:-1 tvg-id="200" tvg-name="One 2 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/JQLhYEs.png" group-title="Sports",200 | One 2 (1080p) ❣️KB
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="201" tvg-name="5Live (1080p) ❣️KB" tvg-logo="https://i.imgur.com/0yr3yvd.png" group-title="Sports",201 | 5Live (1080p) ❣️KB
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="202" tvg-name="KSA Sports 2 (1080p) ❣️KB" tvg-logo="https://i.imgur.com/v8ULLqg.png" group-title="Sports",202 | KSA Sports 2 (1080p) ❣️KB
+https://m3u8-byte.alwaysdata.net/live/10.m3u8
+#EXTINF:-1 tvg-id="203" tvg-name="5Stars (1080p) ❣️KB" tvg-logo="https://i.imgur.com/IQtAKIa.png" group-title="Sports",203 | 5Stars (1080p) ❣️KB
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="204" tvg-name="5Max (1080p) ❣️KB" tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png" group-title="Sports",204 | 5Max (1080p) ❣️KB
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="205" tvg-name="FON TV (1080p) ❣️KB" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ" group-title="Sports",205 | FON TV (1080p) ❣️KB
 https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
-#EXTINF:-1 tvg-id="202" tvg-name="HTV Sports (1080p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png" group-title="Sports",202 | HTV Sports (1080p) ❣️KB
-https://dethich.pw/htvthethao/index.m3u8
-#EXTINF:-1 tvg-id="203" tvg-name="InTrouble (1080p) ❣️KB" tvg-logo="https://i.imgur.com/a40chFI.png" group-title="Auto;Outdoor;Sports",203 | InTrouble (1080p) ❣️KB
-https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="204" tvg-name="Africa 24 Sport (1080p) ❣️KB" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" group-title="News;Sports",204 | Africa 24 Sport (1080p) ❣️KB
-https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
-#EXTINF:-1 tvg-id="205" tvg-name="Prima Sport 5 HD (1080i) ❣️KB" tvg-logo="https://www.media-max.ro/wp-content/uploads/2022/11/Prima-Sport-5-HD-disponibil-in-grila-Vodafone.jpg" group-title="Sports",205 | Prima Sport 5 HD (1080i) ❣️KB
-http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
-#EXTINF:-1 tvg-id="206" tvg-name="ESPNU HD (720p) ❣️KB" tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="Sports",206 | ESPNU HD (720p) ❣️KB
-http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+#EXTINF:-1 tvg-id="206" tvg-name="Prima Sport 5 HD (1080i) ❣️KB" tvg-logo="https://www.media-max.ro/wp-content/uploads/2022/11/Prima-Sport-5-HD-disponibil-in-grila-Vodafone.jpg" group-title="Sports",206 | Prima Sport 5 HD (1080i) ❣️KB
+http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
 #EXTINF:-1 tvg-id="207" tvg-name="ESPN 2 HD (720p) ❣️KB" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports",207 | ESPN 2 HD (720p) ❣️KB
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-#EXTINF:-1 tvg-id="208" tvg-name="Sport1 HD ❣️KB" tvg-logo="https://i.imgur.com/X5X3tKC.png" group-title="Sports",208 | Sport1 HD ❣️KB
+#EXTINF:-1 tvg-id="208" tvg-name="ESPNU HD (720p) ❣️KB" tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="Sports",208 | ESPNU HD (720p) ❣️KB
+http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+#EXTINF:-1 tvg-id="209" tvg-name="Sport1 (Czech Republic) HD ❣️KB" tvg-logo="https://i.imgur.com/X5X3tKC.png" group-title="Sports",209 | Sport1 (Czech Republic) HD ❣️KB
 http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="209" tvg-name="Sport2 HD ❣️KB" tvg-logo="https://i.imgur.com/UxflVoU.png" group-title="Sports",209 | Sport2 HD ❣️KB
+#EXTINF:-1 tvg-id="210" tvg-name="Sport2 HD ❣️KB" tvg-logo="https://i.imgur.com/UxflVoU.png" group-title="Sports",210 | Sport2 HD ❣️KB
 http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="210" tvg-name="ON Sports HD (720p) ❣️KB" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports.png" group-title="Sports",210 | ON Sports HD (720p) ❣️KB
+#EXTINF:-1 tvg-id="211" tvg-name="ON Sports HD (720p) ❣️KB" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports.png" group-title="Sports",211 | ON Sports HD (720p) ❣️KB
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
-#EXTINF:-1 tvg-id="211" tvg-name="FightBox HD ❣️KB" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="Sports",211 | FightBox HD ❣️KB
+#EXTINF:-1 tvg-id="212" tvg-name="FightBox HD ❣️KB" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="Sports",212 | FightBox HD ❣️KB
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
-#EXTINF:-1 tvg-id="212" tvg-name="ESPN Premium HD ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Sports",212 | ESPN Premium HD ❣️KB
+#EXTINF:-1 tvg-id="213" tvg-name="ESPN Premium HD ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Sports",213 | ESPN Premium HD ❣️KB
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
-#EXTINF:-1 tvg-id="213" tvg-name="Lazio Style Channel HD (720p) ❣️KB" tvg-logo="https://i.imgur.com/vDB8HFq.png" group-title="Sports",213 | Lazio Style Channel HD (720p) ❣️KB
-https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="214" tvg-name="TVI Ficcao (720p) ❣️KB" tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png" group-title="Sports;Series",214 | TVI Ficcao (720p) ❣️KB
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
-#EXTINF:-1 tvg-id="215" tvg-name="Swerve Sports (720p) ❣️KB" tvg-logo="https://i.imgur.com/GT0Yi2T.png" group-title="Sports",215 | Swerve Sports (720p) ❣️KB
-https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="216" tvg-name="Horse TV (720p) ❣️KB" tvg-logo="https://i.imgur.com/nK4UUX4.png" group-title="Sports",216 | Horse TV (720p) ❣️KB
-https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="217" tvg-name="Yes Network (720p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/YES_Network_logo.svg/960px-YES_Network_logo.svg.png" group-title="Sports",217 | Yes Network (720p) ❣️KB
-http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="218" tvg-name="FTF Sports (720p) ❣️KB" tvg-logo="https://i.imgur.com/yvUjOI3.png" group-title="Sports",218 | FTF Sports (720p) ❣️KB
-https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
-#EXTINF:-1 tvg-id="219" tvg-name="NBA TV (720p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="Sports",219 | NBA TV (720p) ❣️KB
-http://23.237.104.106:8080/USA_NBA/index.m3u8
-#EXTINF:-1 tvg-id="220" tvg-name="Lacrosse TV (720p) ❣️KB" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj" group-title="Sports",220 | Lacrosse TV (720p) ❣️KB
+#EXTINF:-1 tvg-id="215" tvg-name="Lacrosse TV (720p) ❣️KB" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj" group-title="Sports",215 | Lacrosse TV (720p) ❣️KB
 https://a-cdn.klowdtv.com/live2/lsn_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="216" tvg-name="Right Now TV (720p) ❣️KB" tvg-logo="https://i.imgur.com/u8zXUOg.png" group-title="Entertainment;Sports",216 | Right Now TV (720p) ❣️KB
+https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="217" tvg-name="Swerve Sports (720p) ❣️KB" tvg-logo="https://i.imgur.com/GT0Yi2T.png" group-title="Sports",217 | Swerve Sports (720p) ❣️KB
+https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="218" tvg-name="HBCU-GO Sports (720p) ❣️KB" tvg-logo="https://i.imgur.com/TY6sx5W.png" group-title="Sports",218 | HBCU-GO Sports (720p) ❣️KB
+https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="219" tvg-name="ITV Deportes (720p) ❣️KB" tvg-logo="https://iili.io/J1kV1Bn.png" group-title="Entertainment;Sports",219 | ITV Deportes (720p) ❣️KB
+https://thm-it-roku.otteravision.com/thm/it/it.m3u8
+#EXTINF:-1 tvg-id="220" tvg-name="Horse TV (720p) ❣️KB" tvg-logo="https://i.imgur.com/nK4UUX4.png" group-title="Sports",220 | Horse TV (720p) ❣️KB
+https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="221" tvg-name="Nautical Channel (720p) ❣️KB" tvg-logo="https://i.imgur.com/2ByDyzL.png" group-title="Sports",221 | Nautical Channel (720p) ❣️KB
 https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="222" tvg-name="Whiplash (720p) ❣️KB" tvg-logo="https://whiplash.cc/assets/img/channels/whiplash.png" group-title="Sports;General",222 | Whiplash (720p) ❣️KB
-https://cdn.whiplash.cc/whiplash/index.m3u8
-#EXTINF:-1 tvg-id="223" tvg-name="Ovacion TV (720p) [Not 24/7] ❣️KB" tvg-logo="https://i.imgur.com/7Xndgxk.png" group-title="Sports",223 | Ovacion TV (720p) [Not 24/7] ❣️KB
-http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
-#EXTINF:-1 tvg-id="224" tvg-name="ITV Deportes (720p) ❣️KB" tvg-logo="https://iili.io/J1kV1Bn.png" group-title="Entertainment;Sports",224 | ITV Deportes (720p) ❣️KB
-https://thm-it-roku.otteravision.com/thm/it/it.m3u8
-#EXTINF:-1 tvg-id="225" tvg-name="Game+ (720p) ❣️KB" tvg-logo="https://i.imgur.com/Lj69WbR.png" group-title="Sports",225 | Game+ (720p) ❣️KB
-https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="226" tvg-name="Tennis Channel +2 (720p) ❣️KB" tvg-logo="https://i.imgur.com/tsljAnY.png" group-title="Sports",226 | Tennis Channel +2 (720p) ❣️KB
-https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
-#EXTINF:-1 tvg-id="227" tvg-name="HBCU-GO Sports (720p) ❣️KB" tvg-logo="https://i.imgur.com/TY6sx5W.png" group-title="Sports",227 | HBCU-GO Sports (720p) ❣️KB
-https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="228" tvg-name="Right Now TV (720p) ❣️KB" tvg-logo="https://i.imgur.com/u8zXUOg.png" group-title="Entertainment;Sports",228 | Right Now TV (720p) ❣️KB
-https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="229" tvg-name="Strongman (720p) ❣️KB" tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="Sports",229 | Strongman (720p) ❣️KB
-https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="230" tvg-name="Golazo Network (720p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png" group-title="Sports",230 | Golazo Network (720p) ❣️KB
-https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
-#EXTINF:-1 tvg-id="231" tvg-name="REV'N Action (720p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/xsm8mMd.png" group-title="Auto;Outdoor;Series;Sports",231 | REV'N Action (720p) [Geo-blocked] ❣️KB
-https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8
-#EXTINF:-1 tvg-id="232" tvg-name="Pluto TV Snooker 900 (720p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" group-title="Sports",232 | Pluto TV Snooker 900 (720p) ❣️KB
-https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8
-#EXTINF:-1 tvg-id="233" tvg-name="Pluto TV Snooker 900 DK (720p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" group-title="Sports",233 | Pluto TV Snooker 900 DK (720p) ❣️KB
-https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8
-#EXTINF:-1 tvg-id="234" tvg-name="Pluto TV Snooker 900 NO (720p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" group-title="Sports",234 | Pluto TV Snooker 900 NO (720p) ❣️KB
-https://jmp2.uk/plu-68ac55fe3efb41cd979a6877.m3u8
-#EXTINF:-1 tvg-id="235" tvg-name="PBR RidePass (720p) ❣️KB" tvg-logo="https://i.imgur.com/gUxH97E.png" group-title="Sports",235 | PBR RidePass (720p) ❣️KB
-https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8
-#EXTINF:-1 tvg-id="236" tvg-name="CBS Sports HQ (720p) ❣️KB" tvg-logo="https://i.imgur.com/q8BENJg.png" group-title="Sports",236 | CBS Sports HQ (720p) ❣️KB
-https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
-#EXTINF:-1 tvg-id="237" tvg-name="FUTV (720p) ❣️KB" tvg-logo="https://i.imgur.com/f8BkLql.png" group-title="Sports",237 | FUTV (720p) ❣️KB
-http://186.33.57.100:8000/play/a179/index.m3u8
-#EXTINF:-1 tvg-id="238" tvg-name="FIFA+ United States (720p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Sports",238 | FIFA+ United States (720p) ❣️KB
-https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="239" tvg-name="TVS Women Sports (720p) ❣️KB" tvg-logo="https://i.imgur.com/8hC4PfF.png" group-title="Sports",239 | TVS Women Sports (720p) ❣️KB
-https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
-#EXTINF:-1 tvg-id="240" tvg-name="PFL MMA (720p) ❣️KB" tvg-logo="https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png" group-title="Sports",240 | PFL MMA (720p) ❣️KB
-https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
-#EXTINF:-1 tvg-id="241" tvg-name="TVS Sports Bureau (720p) ❣️KB" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Sports",241 | TVS Sports Bureau (720p) ❣️KB
-https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8
-#EXTINF:-1 tvg-id="242" tvg-name="TVS Sports (720p) [Not 24/7] ❣️KB" tvg-logo="https://i.imgur.com/Lwwq62E.png" group-title="Sports",242 | TVS Sports (720p) [Not 24/7] ❣️KB
-https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8
-#EXTINF:-1 tvg-id="243" tvg-name="Canal Showsport (720p) ❣️KB" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="Sports",243 | Canal Showsport (720p) ❣️KB
-https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
-#EXTINF:-1 tvg-id="244" tvg-name="beIN Sports (720p) ❣️KB" tvg-logo="https://i.imgur.com/RLrMBlm.png" group-title="Sports",244 | beIN Sports (720p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
-#EXTINF:-1 tvg-id="245" tvg-name="beIN Sports Xtra 9 (720p) ❣️KB" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png" group-title="Sports",245 | beIN Sports Xtra 9 (720p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
-#EXTINF:-1 tvg-id="246" tvg-name="MUTV (720p) ❣️KB" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png" group-title="Sports",246 | MUTV (720p) ❣️KB
-https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-#EXTINF:-1 tvg-id="247" tvg-name="Strongman UK (720p) ❣️KB" tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="Sports",247 | Strongman UK (720p) ❣️KB
+#EXTINF:-1 tvg-id="222" tvg-name="FTF Sports (720p) ❣️KB" tvg-logo="https://i.imgur.com/yvUjOI3.png" group-title="Sports",222 | FTF Sports (720p) ❣️KB
+https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
+#EXTINF:-1 tvg-id="223" tvg-name="Strongman UK (720p) ❣️KB" tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="Sports",223 | Strongman UK (720p) ❣️KB
 https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="248" tvg-name="Alkass SHOOF 2 (720p) ❣️KB" tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-title="Sports",248 | Alkass SHOOF 2 (720p) ❣️KB
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
-#EXTINF:-1 tvg-id="249" tvg-name="TV4 Sport Live 4 (720p) ❣️KB" tvg-logo="https://i.imgur.com/KBHOg6D.png" group-title="Sports",249 | TV4 Sport Live 4 (720p) ❣️KB
-http://edge01.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
+#EXTINF:-1 tvg-id="224" tvg-name="Strongman (720p) ❣️KB" tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="Sports",224 | Strongman (720p) ❣️KB
+https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="225" tvg-name="NBA TV (720p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="Sports",225 | NBA TV (720p) ❣️KB
+http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 tvg-id="226" tvg-name="Yes Network (720p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/YES_Network_logo.svg/960px-YES_Network_logo.svg.png" group-title="Sports",226 | Yes Network (720p) ❣️KB
+http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="227" tvg-name="Game+ (720p) ❣️KB" tvg-logo="https://i.imgur.com/Lj69WbR.png" group-title="Sports",227 | Game+ (720p) ❣️KB
+https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="228" tvg-name="Tennis Channel +2 (720p) ❣️KB" tvg-logo="https://i.imgur.com/tsljAnY.png" group-title="Sports",228 | Tennis Channel +2 (720p) ❣️KB
+https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
+#EXTINF:-1 tvg-id="229" tvg-name="REV'N Action (720p) [Geo-blocked] ❣️KB" tvg-logo="https://i.imgur.com/xsm8mMd.png" group-title="Auto;Outdoor;Series;Sports",229 | REV'N Action (720p) [Geo-blocked] ❣️KB
+https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8
+#EXTINF:-1 tvg-id="230" tvg-name="PFL MMA (720p) ❣️KB" tvg-logo="https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png" group-title="Sports",230 | PFL MMA (720p) ❣️KB
+https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
+#EXTINF:-1 tvg-id="231" tvg-name="Ovacion TV (720p) [Not 24/7] ❣️KB" tvg-logo="https://i.imgur.com/7Xndgxk.png" group-title="Sports",231 | Ovacion TV (720p) [Not 24/7] ❣️KB
+http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
+#EXTINF:-1 tvg-id="232" tvg-name="Pluto TV Snooker 900 (Sweden) (720p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" group-title="Sports",232 | Pluto TV Snooker 900 (Sweden) (720p) ❣️KB
+https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8
+#EXTINF:-1 tvg-id="233" tvg-name="MUTV (720p) ❣️KB" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png" group-title="Sports",233 | MUTV (720p) ❣️KB
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="234" tvg-name="Pluto TV Snooker 900 (Sweden) NO (720p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" group-title="Sports",234 | Pluto TV Snooker 900 (Sweden) NO (720p) ❣️KB
+https://jmp2.uk/plu-68ac55fe3efb41cd979a6877.m3u8
+#EXTINF:-1 tvg-id="235" tvg-name="Canal Showsport (720p) ❣️KB" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="Sports",235 | Canal Showsport (720p) ❣️KB
+https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+#EXTINF:-1 tvg-id="236" tvg-name="FIFA+ German (720p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Sports",236 | FIFA+ German (720p) ❣️KB
+https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="237" tvg-name="FIFA+ Italy (720p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Sports",237 | FIFA+ Italy (720p) ❣️KB
+https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="238" tvg-name="Pluto TV Snooker 900 (Sweden) DK (720p) ❣️KB" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" group-title="Sports",238 | Pluto TV Snooker 900 (Sweden) DK (720p) ❣️KB
+https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8
+#EXTINF:-1 tvg-id="239" tvg-name="FUTV (720p) ❣️KB" tvg-logo="https://i.imgur.com/f8BkLql.png" group-title="Sports",239 | FUTV (720p) ❣️KB
+http://186.33.57.100:8000/play/a179/index.m3u8
+#EXTINF:-1 tvg-id="240" tvg-name="FIFA+ Women (720p) ❣️KB" tvg-logo="https://i.imgur.com/xy9ZxVO.png" group-title="Sports",240 | FIFA+ Women (720p) ❣️KB
+https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="241" tvg-name="Glory Kickboxing Poland (720p) ❣️KB" tvg-logo="https://i.imgur.com/tS7Ub7i.png" group-title="Sports",241 | Glory Kickboxing Poland (720p) ❣️KB
+https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="242" tvg-name="FIFA+ French (720p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Sports",242 | FIFA+ French (720p) ❣️KB
+https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="243" tvg-name="FIFA+ Portuguese (720p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Sports",243 | FIFA+ Portuguese (720p) ❣️KB
+https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="244" tvg-name="TVS Sports Bureau (720p) ❣️KB" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Sports",244 | TVS Sports Bureau (720p) ❣️KB
+https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8
+#EXTINF:-1 tvg-id="245" tvg-name="TV4 Hockey (720p) ❣️KB" tvg-logo="https://i.imgur.com/GZ0rLfa.png" group-title="Sports",245 | TV4 Hockey (720p) ❣️KB
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
+#EXTINF:-1 tvg-id="246" tvg-name="ESPNU (720p) ❣️KB" tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="Sports",246 | ESPNU (720p) ❣️KB
+http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
+#EXTINF:-1 tvg-id="247" tvg-name="FIFA+ Spain (720p) ❣️KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Sports",247 | FIFA+ Spain (720p) ❣️KB
+https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="248" tvg-name="TV4 Sport Live 4 (720p) ❣️KB" tvg-logo="https://i.imgur.com/KBHOg6D.png" group-title="Sports",248 | TV4 Sport Live 4 (720p) ❣️KB
+http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
+#EXTINF:-1 tvg-id="249" tvg-name="Fox Sports 1 (720p) ❣️KB" tvg-logo="https://i.imgur.com/O9BapV9.png" group-title="Sports",249 | Fox Sports 1 (720p) ❣️KB
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTINF:-1 tvg-id="250" tvg-name="KALLYAN TV ❣️KB" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Sports;All",250 | KALLYAN TV ❣️KB
 https://github.com/Mrbotrx/Mrbotrx/raw/refs/heads/main/IPTV_LINKS_VIDEO.mp4
