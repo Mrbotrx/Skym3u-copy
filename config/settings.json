@@ -1,0 +1,20 @@
+{
+  "project_name": "VIPMOD_KB",
+  "developer": "Kallyan Biswas",
+  "facebook": "www.Facebook.com/kallyan.biswas.28",
+  "telegram": "https://t.me/iptvlinksm3u8",
+  "timezone": "Asia/Dhaka",
+  "update_interval_hours": 3,
+  "channel_suffix": "🔰KB★",
+  "main_channel_id": "01",
+  "main_channel_name": "MAIN TV",
+  "main_playlist": "Vipmod_kb.m3u8",
+  "playlists_dir": "playlists",
+  "max_workers": 10,
+  "request_timeout": 15,
+  "retry_attempts": 2,
+  "preserve_previous_playlist": true,
+  "automatic_categories": true,
+  "automatic_channel_ids": true,
+  "backup_streams": true
+}
