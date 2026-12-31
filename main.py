@@ -101,4 +101,4 @@ def run_pipeline(repo_root: Path, skip_stream_check: bool = False) -> int:
 
 if __name__ == "__main__":
     skip_check = "--skip-check" in sys.argv
-    sys.exit(run_pipeline(Path(__file__).resolve().parent, skip_check=skip_check))
+    sys.exit(run_pipeline(Path(__file__).resolve().parent, skip_stream_check=skip_check))
