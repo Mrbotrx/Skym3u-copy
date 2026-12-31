@@ -1,0 +1,87 @@
+#EXTM3U
+
+# ============================================
+# VIPMOD_KB IPTV PLAYLIST
+# ============================================
+# Developer: Kallyan Biswas
+# Facebook: www.Facebook.com/kallyan.biswas.28
+# Telegram: https://t.me/iptvlinksm3u8
+# Playlist: VIPMOD_KB - Others
+# Total Channels: 23
+# Working Channels: 23
+# Total Streams: 23
+# Backup Streams: 0
+# Total Categories: 1
+# Permanent Channels: 0
+# Last Updated: 2026-12-31 19:09:45
+# Timezone: Asia/Dhaka
+# Status: AUTOMATICALLY UPDATED
+# ============================================
+#EXTINF:-1 tvg-id="106" tvg-name="Action Hollywood" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw1zW8RLLNCQm6UHcIIJZlscOB5vhs7BF2I7SfTthYGv3LtHeRSut2-Ag&s=10" group-title="Others",Action Hollywood 🔰KB★
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
+
+#EXTINF:-1 tvg-id="101" tvg-name="AMC Thriller" tvg-logo="" group-title="Others",AMC Thriller 🔰KB★
+https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8
+
+#EXTINF:-1 tvg-id="102" tvg-name="AXN" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/axn.webp" group-title="Others",AXN 🔰KB★
+https://robiproxi.bushmr263.workers.dev/?url=https://ipbase-proxy.torongoplus.workers.dev/proxy/direct?url=https://xtream.iptv-channels.workers.dev/iptv/XHP4F64V8MXFXTKTQ5VSM88K/7007/index.m3u8
+
+#EXTINF:-1 tvg-id="05" tvg-name="Channel 1" tvg-logo="https://i.postimg.cc/Zqgx8hm1/20260430-184013.png" group-title="Others",Channel 1 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8
+
+#EXTINF:-1 tvg-id="26" tvg-name="Channel 9 TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_0f3afa480f77dd7d97d49b449a05f3fa_playmist_channel_9_400x400.jpg" group-title="Others",Channel 9 TV 🔰KB★
+https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
+
+#EXTINF:-1 tvg-id="41" tvg-name="Channel S" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/Channel_S_Official_LOGO.png" group-title="Others",Channel S 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8
+
+#EXTINF:-1 tvg-id="33" tvg-name="Desh TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/59/%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%9F%E0%A6%BF%E0%A6%AD%E0%A6%BF.svg" group-title="Others",Desh TV 🔰KB★
+https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
+
+#EXTINF:-1 tvg-id="47" tvg-name="Drama 24" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/30554e50000b538aef52a9181052af56.jpg" group-title="Others",Drama 24 🔰KB★
+https://vods2.aynaott.com/gseriesDrama/index.m3u8
+
+#EXTINF:-1 tvg-id="232" tvg-name="Duronto" tvg-logo="https://i.postimg.cc/0QRKCsfQ/20240823_020937.png" group-title="Others",Duronto 🔰KB★
+https://livetv.shamon-cable.net/proxy/proxy.php?id=f77ac002c66a5cdb97abbfce57fa37109fdc
+
+#EXTINF:-1 tvg-id="228" tvg-name="FANCODE 1" tvg-logo="https://i.postimg.cc/ZRV7W8cV/fancode.png" group-title="Others",FANCODE 1 🔰KB★
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+
+#EXTINF:-1 tvg-id="44" tvg-name="Green TV" tvg-logo="https://i.postimg.cc/ry4QcVbh/20240822-231240.png" group-title="Others",Green TV 🔰KB★
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/greentv.stream/index.m3u8
+
+#EXTINF:-1 tvg-id="24" tvg-name="GTV" tvg-logo="https://i.ibb.co.com/cc5rftrN/Gazi-TV.png" group-title="Others",GTV 🔰KB★
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="107" tvg-name="House of Scream" tvg-logo="" group-title="Others",House of Scream 🔰KB★
+https://cc-y2z89muounal4.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-y2z89muounal4/b8b76fc9-0a70-4025-a234-9e29a150048f/0.m3u8
+
+#EXTINF:-1 tvg-id="178" tvg-name="ID HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png" group-title="Others",ID HD 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8
+
+#EXTINF:-1 tvg-id="114" tvg-name="KBS World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/06/30/images_59a9a82a8d9a83e385137488f082edba_goplay_poster.png" group-title="Others",KBS World 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8
+
+#EXTINF:-1 tvg-id="116" tvg-name="Lotus Macau" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/30/images_92c2ee59ecc600cbfe5d3f125fda5d56_goplay_thumbnail.jpg?w=1080" group-title="Others",Lotus Macau 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/lotus_macau_hd.m3u8
+
+#EXTINF:-1 tvg-id="38" tvg-name="Matri bhumi TV" tvg-logo="" group-title="Others",Matri bhumi TV 🔰KB★
+https://live.playmax.live/matribhumi/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="115" tvg-name="NHK World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/06/08/posters_3a3397fcad39927bb0cd737b41b0ce8d_goplay_poster_copy.jpg" group-title="Others",NHK World 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/nhk_world.m3u8
+
+#EXTINF:-1 tvg-id="110" tvg-name="Rush by AMC" tvg-logo="" group-title="Others",Rush by AMC 🔰KB★
+https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8
+
+#EXTINF:-1 tvg-id="99" tvg-name="SONYONE HITS COMDIE" tvg-logo="" group-title="Others",SONYONE HITS COMDIE 🔰KB★
+https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
+
+#EXTINF:-1 tvg-id="46" tvg-name="Thikana" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b9a8bdbfcea2fb4656204d06f615682a_playmist_thikana400x400.jpg" group-title="Others",Thikana 🔰KB★
+https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="34" tvg-name="w_300,q_85/KECGB54BuUSiBsg_dHyj/posters/58af9c58-ed80-458c-af13-cf381680cec6.png  group-title= Bangla ,Rajdhani TV" tvg-logo="" group-title="Others",w_300,q_85/KECGB54BuUSiBsg_dHyj/posters/58af9c58-ed80-458c-af13-cf381680cec6.png" group-title="Bangla",Rajdhani TV 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
+
+#EXTINF:-1 tvg-id="98" tvg-name="Zee Cafe HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_3f444c12fb8036e614a6480fe0d98d6e_goplay_thumbnail.jpg" group-title="Others",Zee Cafe HD 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/zee_café_f4rn9wp5kx2tm7v.m3u8

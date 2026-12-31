@@ -1,0 +1,42 @@
+#EXTM3U
+
+# ============================================
+# VIPMOD_KB IPTV PLAYLIST
+# ============================================
+# Developer: Kallyan Biswas
+# Facebook: www.Facebook.com/kallyan.biswas.28
+# Telegram: https://t.me/iptvlinksm3u8
+# Playlist: VIPMOD_KB - Bangladesh
+# Total Channels: 8
+# Working Channels: 8
+# Total Streams: 8
+# Backup Streams: 0
+# Total Categories: 1
+# Permanent Channels: 0
+# Last Updated: 2026-12-31 19:09:45
+# Timezone: Asia/Dhaka
+# Status: AUTOMATICALLY UPDATED
+# ============================================
+#EXTINF:-1 tvg-id="17" tvg-name="ATN Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/ATN_Bangla.png" group-title="Bangladesh",ATN Bangla 🔰KB★
+https://tvsen5.aynaott.com/xftySRGEbmGTSB/index.m3u8
+
+#EXTINF:-1 tvg-id="04" tvg-name="BTV CTG" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/0cff8323fa888ccb69dde38a6880f150.jpg" group-title="Bangladesh",BTV CTG 🔰KB★
+https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgn/index.m3u8
+
+#EXTINF:-1 tvg-id="03" tvg-name="BTV National" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1778082545894.png" group-title="Bangladesh",BTV National 🔰KB★
+https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
+
+#EXTINF:-1 tvg-id="06" tvg-name="Somoy TV" tvg-logo="https://i.postimg.cc/QCKgdb09/20240822-230145.png" group-title="Bangladesh",Somoy TV 🔰KB★
+https://tvsen6.aynaott.com/4XcyfrbtnRGhBNG/index.m3u8
+
+#EXTINF:-1 tvg-id="193" tvg-name="tvg-logo= https://raw.githubusercontent.com/mdarif2743/Sky-life-bd/main/IMG_20260723_130039_939.jpg , SKY LIFE BD(FREE IPTV) live sports" tvg-logo="" group-title="Bangladesh",tvg-logo="https://raw.githubusercontent.com/mdarif2743/Sky-life-bd/main/IMG_20260723_130039_939.jpg", SKY LIFE BD(FREE IPTV) live sports 🔰KB★
+https://hrt-stream.movie.af/live/smil:lemartv.smil/chunklist_w193419883_b3128000.m3u8
+
+#EXTINF:-1 tvg-id="60" tvg-name="w_300,q_85/Ay52-JQBv9knK3AHFDWt/posters/00afb30b-3c19-4c4c-abd8-891db94e4767.webp  group-title= Hindi ,Sony Max 2" tvg-logo="" group-title="Bangladesh",w_300,q_85/Ay52-JQBv9knK3AHFDWt/posters/00afb30b-3c19-4c4c-abd8-891db94e4767.webp" group-title="Hindi",Sony Max 2 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
+
+#EXTINF:-1 tvg-id="59" tvg-name="w_300,q_85/Ay52-JQBv9knK3AHFDWt/posters/00afb30b-3c19-4c4c-abd8-891db94e4767.webp  group-title= Hindi ,Sony Max HD" tvg-logo="" group-title="Bangladesh",w_300,q_85/Ay52-JQBv9knK3AHFDWt/posters/00afb30b-3c19-4c4c-abd8-891db94e4767.webp" group-title="Hindi",Sony Max HD 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8
+
+#EXTINF:-1 tvg-id="58" tvg-name="w_300,q_85/Ay52-JQBv9knK3AHFDWt/posters/00afb30b-3c19-4c4c-abd8-891db94e4767.webp  group-title= Hindi ,Sony Max" tvg-logo="" group-title="Bangladesh",w_300,q_85/Ay52-JQBv9knK3AHFDWt/posters/00afb30b-3c19-4c4c-abd8-891db94e4767.webp" group-title="Hindi",Sony Max 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8

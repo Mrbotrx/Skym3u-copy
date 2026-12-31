@@ -1,0 +1,48 @@
+#EXTM3U
+
+# ============================================
+# VIPMOD_KB IPTV PLAYLIST
+# ============================================
+# Developer: Kallyan Biswas
+# Facebook: www.Facebook.com/kallyan.biswas.28
+# Telegram: https://t.me/iptvlinksm3u8
+# Playlist: VIPMOD_KB - Movies
+# Total Channels: 10
+# Working Channels: 10
+# Total Streams: 10
+# Backup Streams: 0
+# Total Categories: 1
+# Permanent Channels: 0
+# Last Updated: 2026-12-31 19:09:45
+# Timezone: Asia/Dhaka
+# Status: AUTOMATICALLY UPDATED
+# ============================================
+#EXTINF:-1 tvg-id="118" tvg-name="MNX" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/mnx.webp" group-title="Movies",MNX 🔰KB★
+https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd?drmScheme=clearkey&drmLicense=40f019b86241d23ef075633fd7f1e927%3A058dec845bd340178a388edd104a015e
+
+#EXTINF:-1 tvg-id="109" tvg-name="Movie Sphere UK" tvg-logo="" group-title="Movies",Movie Sphere UK 🔰KB★
+https://moviesphereuk-samsunguk.amagi.tv/480p-vtt/index.m3u8
+
+#EXTINF:-1 tvg-id="119" tvg-name="Movies Now" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/movies-now.webp" group-title="Movies",Movies Now 🔰KB★
+https://times-ott-live.akamaized.net/moviesnow_wv_drm/index.mpd?drmScheme=clearkey&drmLicense=40f019b86241d23ef075633fd7f1e927%3A058dec845bd340178a388edd104a015e
+
+#EXTINF:-1 tvg-id="100" tvg-name="Movies Thriller" tvg-logo="" group-title="Movies",Movies Thriller 🔰KB★
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
+
+#EXTINF:-1 tvg-id="117" tvg-name="Pix 11" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_df5bc6edb722446e3223f42772b0919e_playmist_pix11_400x400.jpg" group-title="Movies",Pix 11 🔰KB★
+https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
+
+#EXTINF:-1 tvg-id="108" tvg-name="screamin movie" tvg-logo="" group-title="Movies",screamin movie 🔰KB★
+https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
+
+#EXTINF:-1 tvg-id="111" tvg-name="Sony PIX HD Movies" tvg-logo="https://assets-prod.services.toffeelive.com/Ly6C-JQBv9knK3AHOjXt/posters/252e64ca-8d99-46e7-a951-e10c1703c11d.webp" group-title="Movies",Sony PIX HD Movies 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
+
+#EXTINF:-1 tvg-id="235" tvg-name="Star Movies HD" tvg-logo="https://i.postimg.cc/SQZ5GM52/Star-Movies.jpg" group-title="Movies",Star Movies HD 🔰KB★
+https://livetv.shamon-cable.net/proxy/proxy.php?id=3e6ca4b52d65f35f5a311cd5c2216e30c066
+
+#EXTINF:-1 tvg-id="236" tvg-name="Star Movies Select" tvg-logo="https://i.imgur.com/CadZIdk.png" group-title="Movies",Star Movies Select 🔰KB★
+https://livetv.shamon-cable.net/proxy/proxy.php?id=a39e1118a1b9695740e2bf612a4ffab193d5
+
+#EXTINF:-1 tvg-id="42" tvg-name="w_300,q_85/CXz4PJwBcqxnFHJBPwrG/posters/2f913e34-3a6c-45e6-9f1f-97bf129a2ff5.png  group-title= Bangla ,Movie Bangla" tvg-logo="" group-title="Movies",w_300,q_85/CXz4PJwBcqxnFHJBPwrG/posters/2f913e34-3a6c-45e6-9f1f-97bf129a2ff5.png" group-title="Bangla",Movie Bangla 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8

@@ -1,0 +1,90 @@
+#EXTM3U
+
+# ============================================
+# VIPMOD_KB IPTV PLAYLIST
+# ============================================
+# Developer: Kallyan Biswas
+# Facebook: www.Facebook.com/kallyan.biswas.28
+# Telegram: https://t.me/iptvlinksm3u8
+# Playlist: VIPMOD_KB - Sports
+# Total Channels: 24
+# Working Channels: 24
+# Total Streams: 24
+# Backup Streams: 0
+# Total Categories: 1
+# Permanent Channels: 0
+# Last Updated: 2026-12-31 19:09:45
+# Timezone: Asia/Dhaka
+# Status: AUTOMATICALLY UPDATED
+# ============================================
+#EXTINF:-1 tvg-id="216" tvg-name=",A Spor" tvg-logo="https://imglink.cc/cdn/RY7jBwPKAr.jpg" group-title="Sports",,A Spor 🔰KB★
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
+
+#EXTINF:-1 tvg-id="222" tvg-name="Bahrain Sports 1" tvg-logo="https://s3.aynaott.com/storage/0ec8d8b83b191cf915316a1751c8787e" group-title="Sports",Bahrain Sports 1 🔰KB★
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="221" tvg-name="Cricket Gold" tvg-logo="https://s3.aynaott.com/storage/7d20b575edc4e4b5276faa8c246e72a4" group-title="Sports",Cricket Gold 🔰KB★
+https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
+
+#EXTINF:-1 tvg-id="218" tvg-name="D Sports" tvg-logo="https://imglink.cc/cdn/RY7jBwPKAr.jpg" group-title="Sports",D Sports 🔰KB★
+https://s2.bufaloweb.com/bufalo9/tracks-v4a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="194" tvg-name="Euro Sport HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/27/images_d3f68cd820db872785431b81c682d782_goplay_poster_copy.jpg" group-title="Sports",Euro Sport HD 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 tvg-id="223" tvg-name="FB TV" tvg-logo="" group-title="Sports",FB TV 🔰KB★
+https://robiproxi.bushmr263.workers.dev/?url=http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="205" tvg-name="Goal TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_db46edea3e5aae6a063369b686c1192d_playmist_goal_tv_400x400.jpg" group-title="Sports",Goal TV 🔰KB★
+https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
+
+#EXTINF:-1 tvg-id="204" tvg-name="Gol TV" tvg-logo="" group-title="Sports",Gol TV 🔰KB★
+https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports1080p.m3u8
+
+#EXTINF:-1 tvg-id="206" tvg-name="KTV Sport Plus" tvg-logo="https://s3.aynaott.com/storage/44c0d062e5dda8b8a4f2e9933165cd91" group-title="Sports",KTV Sport Plus 🔰KB★
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8
+
+#EXTINF:-1 tvg-id="196" tvg-name="Laliga HD" tvg-logo="https://i.postimg.cc/v8JPQjFK/laliga.png" group-title="Sports",Laliga HD 🔰KB★
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
+
+#EXTINF:-1 tvg-id="217" tvg-name="M Spotrs" tvg-logo="https://imglink.cc/cdn/RY7jBwPKAr.jpg" group-title="Sports",M Spotrs 🔰KB★
+https://cdn.rabta.stream/M-Sports/index.m3u8
+
+#EXTINF:-1 tvg-id="203" tvg-name="Oman Sports TV HD" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-04-09/images_db7e2ba86e75cc789ccffacd59521127_playmist_oman_sports_tv_hd400x400.jpg" group-title="Sports",Oman Sports TV HD 🔰KB★
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="202" tvg-name="Realmadrid" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-06/images_6b43965cf8ff9e05973fde793d1ba4d2_playmist_sportv_logo_png_seeklogo_424355.png" group-title="Sports",Realmadrid 🔰KB★
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
+
+#EXTINF:-1 tvg-id="186" tvg-name="Sky Sports Cricket" tvg-logo="https://i.postimg.cc/4NyDyTLY/Gemini-Generated-Image-ywt7duywt7duywt7.jpg" group-title="Sports",Sky Sports Cricket 🔰KB★
+https://robiproxi.bushmr263.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F7c13a51576b9ff2601f08f5d57dd5169%2Findex.m3u8%3Fs%3DuiXES2ePt7xTpQnbJxn7Dg%26e%3D2074684474%26scheme%3Dhttps&ref=https%3A%2F%2Frutube.ru%2F
+
+#EXTINF:-1 tvg-id="197" tvg-name="Sony Sports Ten 1 HD" tvg-logo="https://alixbd.com/assets/images/sonytensports1_1789212111.png" group-title="Sports",Sony Sports Ten 1 HD 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
+
+#EXTINF:-1 tvg-id="198" tvg-name="Sony Sports Ten 2 HD" tvg-logo="https://alixbd.com/assets/images/sonysports2_1788793127.png" group-title="Sports",Sony Sports Ten 2 HD 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
+
+#EXTINF:-1 tvg-id="199" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://alixbd.com/assets/images/sonytensports5_1789211983.png" group-title="Sports",Sony Sports Ten 5 HD 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
+
+#EXTINF:-1 tvg-id="207" tvg-name="Sports First 1" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1e8f6268734530db4020f0af078ed8cb_playmist_sports_first400x400.jpg" group-title="Sports",Sports First 1 🔰KB★
+https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409/variant/22100007.m3u8
+
+#EXTINF:-1 tvg-id="241" tvg-name="Sports Grid" tvg-logo="https://s3.aynaott.com/storage/1aa37e387ed56a1260b285558eec7c46" group-title="Sports",Sports Grid 🔰KB★
+https://livetv.shamon-cable.net/proxy/proxy.php?id=b40d0d5a2792b7941c8b1a8f292157a3c2df
+
+#EXTINF:-1 tvg-id="220" tvg-name="Tahora sports" tvg-logo="https://imglink.cc/cdn/RY7jBwPKAr.jpg" group-title="Sports",Tahora sports 🔰KB★
+https://tda-nnaa-drct-pa6dy.fast.nbcuni.com/live/master_2.m3u8
+
+#EXTINF:-1 tvg-id="227" tvg-name="TNT Sport 1" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_4af9a282522f487a6ed41692f99baad6_playmist_tnt_sports_1400x400.jpg" group-title="Sports",TNT Sport 1 🔰KB★
+https://tvsen5.aynaott.com/asdfadsfAWERve46/index.m3u8
+
+#EXTINF:-1 tvg-id="195" tvg-name="TYC Sports" tvg-logo="https://imglink.cc/cdn/RY7jBwPKAr.jpg" group-title="Sports",TYC Sports 🔰KB★
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/cb573d1e786c64869bd43863cef04482847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a8724cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7a9b55f448c6fa4e4011ac37b14fa83439fd501b2d5825a83458422f717949af1dd861287e4ab599975824e6912422ff9bab4f2a3529bd5806035907067135005a6eba4f740388950501cd6cb8bee35b14395c912886e61ef5bd857d264c32b8b19b7ed4b97a8b9f44b5576f1970c2f74f6a5e8a1d3011e912abbaee0d6763cbef3177348802dfb2a39379df88445d1975bc6f873cbe4292e39c6905792d2e7d0b8fede1cee50a0adc391334641741742d70dd0fd43ef698c28e69e6962362b63a29552c883a32e136a5d898d5b945e5b8ed28587d0192888073f5ffb6bcd541566ae623f9c84e050728a0ac80f20faa282a906f709fb36f0b06270/63/1920x1080_8796395/index.m3u8
+
+#EXTINF:-1 tvg-id="187" tvg-name="w_300,q_85/ra2x_pQBrjBfS2_RWG9l/posters/795170c2-ec78-457e-9fa0-54a23d23361c.webp  group-title= Sports ,Ten Cricket HD" tvg-logo="" group-title="Sports",w_300,q_85/ra2x_pQBrjBfS2_RWG9l/posters/795170c2-ec78-457e-9fa0-54a23d23361c.webp" group-title="Sports",Ten Cricket HD 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
+
+#EXTINF:-1 tvg-id="181" tvg-name="Willow Sports TV" tvg-logo="https://play-lh.googleusercontent.com/fmz6L0mlFDCRRudZ01RUk_DOLF6ITxEyRYysb2DRDp-mhle4cnsyi5QGF00tSNjPR_B2" group-title="Sports",Willow Sports TV 🔰KB★
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247

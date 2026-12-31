@@ -1,0 +1,54 @@
+#EXTM3U
+
+# ============================================
+# VIPMOD_KB IPTV PLAYLIST
+# ============================================
+# Developer: Kallyan Biswas
+# Facebook: www.Facebook.com/kallyan.biswas.28
+# Telegram: https://t.me/iptvlinksm3u8
+# Playlist: VIPMOD_KB - Music
+# Total Channels: 12
+# Working Channels: 12
+# Total Streams: 12
+# Backup Streams: 0
+# Total Categories: 1
+# Permanent Channels: 0
+# Last Updated: 2026-12-31 19:09:45
+# Timezone: Asia/Dhaka
+# Status: AUTOMATICALLY UPDATED
+# ============================================
+#EXTINF:-1 tvg-id="159" tvg-name="9X Jalwa" tvg-logo="https://imglink.cc/cdn/IYDn_LwwiV.png" group-title="Music",9X Jalwa 🔰KB★
+https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8
+
+#EXTINF:-1 tvg-id="158" tvg-name="9X Tashan" tvg-logo="https://imglink.cc/cdn/IYDn_LwwiV.png" group-title="Music",9X Tashan 🔰KB★
+https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
+
+#EXTINF:-1 tvg-id="160" tvg-name="9XM" tvg-logo="https://i.postimg.cc/SRKS6TwR/20240823_022008.png" group-title="Music",9XM 🔰KB★
+https://wiselp.wiseplayout.com/9XM/master.m3u8
+
+#EXTINF:-1 tvg-id="164" tvg-name="hit music" tvg-logo="https://imglink.cc/cdn/IYDn_LwwiV.png" group-title="Music",hit music 🔰KB★
+https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
+
+#EXTINF:-1 tvg-id="167" tvg-name="Joo Music" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/joo-music.webp" group-title="Music",Joo Music 🔰KB★
+https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="166" tvg-name="MTV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_79fbc39a1e2b6627305b440da7c524d7_playmist_mtv_400x400.jpg" group-title="Music",MTV 🔰KB★
+https://tvsen6.aynaott.com/mtv/mono.m3u8
+
+#EXTINF:-1 tvg-id="163" tvg-name="Rana Cable Music" tvg-logo="https://imglink.cc/cdn/IYDn_LwwiV.png" group-title="Music",Rana Cable Music 🔰KB★
+https://ranacable.duckdns.org/RanaCableMusic/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="161" tvg-name="Sangeet Bangla" tvg-logo="https://imglink.cc/cdn/LmVOSdl3ku.png" group-title="Music",Sangeet Bangla 🔰KB★
+https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
+
+#EXTINF:-1 tvg-id="162" tvg-name="UNKNOWN" tvg-logo="" group-title="Music",UNKNOWN 🔰KB★
+https://server.gaanbangladark.workers.dev/index.m3u8
+
+#EXTINF:-1 tvg-id="157" tvg-name="w_300,q_85/PS6F-JQBv9knK3AHqjVz/posters/0f83ee72-be0f-4861-94df-30b158d3df8d.webp ,B4U Music" tvg-logo="" group-title="Music",w_300,q_85/PS6F-JQBv9knK3AHqjVz/posters/0f83ee72-be0f-4861-94df-30b158d3df8d.webp",B4U Music 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/b4u_music.m3u8
+
+#EXTINF:-1 tvg-id="168" tvg-name="YRF Music" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/yrf-music.webp" group-title="Music",YRF Music 🔰KB★
+https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+
+#EXTINF:-1 tvg-id="169" tvg-name="Zing SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/06/21/images_0a441f0a961daecc6183a44165efecc6_goplay_group_2.png?w=1080" group-title="Music",Zing SD 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8
