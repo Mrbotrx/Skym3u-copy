@@ -1,0 +1,14 @@
+{
+  "channels": [
+    {
+      "id": "01",
+      "name": "MAIN TV",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
+      "group": "Pro",
+      "streams": [
+        "https://github.com/Mrbotrx/Mrbotrx/raw/refs/heads/main/IPTV_LINKS_VIDEO.mp4"
+      ],
+      "permanent": true
+    }
+  ]
+}
