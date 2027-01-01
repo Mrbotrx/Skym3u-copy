@@ -7,13 +7,13 @@
 # Facebook: www.Facebook.com/kallyan.biswas.28
 # Telegram: https://t.me/iptvlinksm3u8
 # Playlist: VIPMOD_KB - Sports
-# Total Channels: 24
-# Working Channels: 24
-# Total Streams: 24
+# Total Channels: 26
+# Working Channels: 26
+# Total Streams: 26
 # Backup Streams: 0
 # Total Categories: 1
 # Permanent Channels: 0
-# Last Updated: 2027-01-01 03:15:12
+# Last Updated: 2027-01-01 11:43:46
 # Timezone: Asia/Dhaka
 # Status: AUTOMATICALLY UPDATED
 # ============================================
@@ -22,6 +22,12 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
 
 #EXTINF:-1 tvg-id="222" tvg-name="Bahrain Sports 1" tvg-logo="https://s3.aynaott.com/storage/0ec8d8b83b191cf915316a1751c8787e" group-title="Sports",Bahrain Sports 1 🔰KB★
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="214" tvg-name="Bein Sports 4" tvg-logo="https://i.postimg.cc/B6TPgPPT/20250120_193903.png" group-title="Sports",Bein Sports 4 🔰KB★
+https://online-tv-3-jvhn.onrender.com/api/proxy?url=http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6125/index.m3u8
+
+#EXTINF:-1 tvg-id="215" tvg-name="Bein Sports 5" tvg-logo="https://i.postimg.cc/B6TPgPPT/20250120_193903.png" group-title="Sports",Bein Sports 5 🔰KB★
+https://online-tv-3-jvhn.onrender.com/api/proxy?url=http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6126/index.m3u8
 
 #EXTINF:-1 tvg-id="221" tvg-name="Cricket Gold" tvg-logo="https://s3.aynaott.com/storage/7d20b575edc4e4b5276faa8c246e72a4" group-title="Sports",Cricket Gold 🔰KB★
 https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
@@ -72,7 +78,7 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
 https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409/variant/22100007.m3u8
 
 #EXTINF:-1 tvg-id="241" tvg-name="Sports Grid" tvg-logo="https://s3.aynaott.com/storage/1aa37e387ed56a1260b285558eec7c46" group-title="Sports",Sports Grid 🔰KB★
-https://livetv.shamon-cable.net/proxy/proxy.php?id=b05c9d1519a5bac6c7d6858e471f5b4eab42
+https://livetv.shamon-cable.net/proxy/proxy.php?id=61a5ff763e6322454d3e7dd361e23bfa626f
 
 #EXTINF:-1 tvg-id="220" tvg-name="Tahora sports" tvg-logo="https://imglink.cc/cdn/RY7jBwPKAr.jpg" group-title="Sports",Tahora sports 🔰KB★
 https://tda-nnaa-drct-pa6dy.fast.nbcuni.com/live/master_2.m3u8

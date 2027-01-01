@@ -13,7 +13,7 @@
 # Backup Streams: 0
 # Total Categories: 12
 # Permanent Channels: 1
-# Last Updated: 2027-01-01 03:15:12
+# Last Updated: 2027-01-01 11:43:46
 # Timezone: Asia/Dhaka
 # Status: AUTOMATICALLY UPDATED
 # ============================================
@@ -28,6 +28,9 @@ https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgn/index.m3u8
 
 #EXTINF:-1 tvg-id="03" tvg-name="BTV National" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1778082545894.png" group-title="Bangladesh",BTV National 🔰KB★
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
+
+#EXTINF:-1 tvg-id="07" tvg-name="Jamuna TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735560213832.png" group-title="Bangladesh",Jamuna TV 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
 
 #EXTINF:-1 tvg-id="06" tvg-name="Somoy TV" tvg-logo="https://i.postimg.cc/QCKgdb09/20240822-230145.png" group-title="Bangladesh",Somoy TV 🔰KB★
 https://tvsen6.aynaott.com/4XcyfrbtnRGhBNG/index.m3u8
@@ -78,10 +81,10 @@ https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73d
 https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="238" tvg-name="Colors Bangla Cinema" tvg-logo="https://i.postimg.cc/DfJPtVHT/Color-Bangla-Cinema.jpg" group-title="India",Colors Bangla Cinema 🔰KB★
-https://livetv.shamon-cable.net/proxy/proxy.php?id=f83002a23123c8ee7e3c681cd950bc9e87bf
+https://livetv.shamon-cable.net/proxy/proxy.php?id=dd69c72d3ddbc6114aaf39e9c889a6a211cc
 
 #EXTINF:-1 tvg-id="237" tvg-name="Colors Bangla" tvg-logo="https://i.postimg.cc/3w6F5VZ5/20240822-231514.png" group-title="India",Colors Bangla 🔰KB★
-https://livetv.shamon-cable.net/proxy/proxy.php?id=84a68da05e082c7ba922e21f8cc91824d36a
+https://livetv.shamon-cable.net/proxy/proxy.php?id=1be9d2825974fbc95b1d72ee721e533fa0d7
 
 #EXTINF:-1 tvg-id="69" tvg-name="Colors Cineplex" tvg-logo="https://i.postimg.cc/Tw3MFyQH/20240823_022713.png" group-title="India",Colors Cineplex 🔰KB★
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
@@ -90,10 +93,10 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chun
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/chunklist_b2628000.m3u8
 
 #EXTINF:-1 tvg-id="239" tvg-name="Colors HD" tvg-logo="https://i.postimg.cc/3w6F5VZ5/20240822-231514.png" group-title="India",Colors HD 🔰KB★
-https://livetv.shamon-cable.net/proxy/proxy.php?id=0e324843119e599beaac32d786454bf589bf
+https://livetv.shamon-cable.net/proxy/proxy.php?id=2b329dc914f6b1f8e91ff49b3d94822a2d69
 
-#EXTINF:-1 tvg-id="83" tvg-name="Dangal TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/36/Dangalv2.png" group-title="India",Dangal TV 🔰KB★
-https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8
+#EXTINF:-1 tvg-id="84" tvg-name="DANGAL2" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ac/Dangal_2.png" group-title="India",DANGAL2 🔰KB★
+https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8
 
 #EXTINF:-1 tvg-id="89" tvg-name="DIL SE Movie" tvg-logo="https://imglink.cc/cdn/cScI5tEUjV.png" group-title="India",DIL SE Movie 🔰KB★
 https://zee5.cdn.runn.tv/zfast/stream/zeedil/playlist.m3u8
@@ -108,7 +111,7 @@ https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 https://vods2.aynaott.com/hindimovies/index.m3u8
 
 #EXTINF:-1 tvg-id="240" tvg-name="Jalsha Movies" tvg-logo="https://i.postimg.cc/rFcCkS5m/20240822_231714.png" group-title="India",Jalsha Movies 🔰KB★
-https://livetv.shamon-cable.net/proxy/proxy.php?id=72b8469981e420bf4e8faa19b9f43c8a0035
+https://livetv.shamon-cable.net/proxy/proxy.php?id=9edd12f816cf693215ba090b2f4d39026895
 
 #EXTINF:-1 tvg-id="86" tvg-name="MAHA MOVIES" tvg-logo="https://go4.pw/ASIA/TELEGU/MAAMOVIESHD.png" group-title="India",MAHA MOVIES 🔰KB★
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
@@ -125,6 +128,9 @@ https://vg-pitaaratvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413
 #EXTINF:-1 tvg-id="71" tvg-name="Roja Movies" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="India",Roja Movies 🔰KB★
 https://stream.rojatv.cloud/rojatv/rojatv/index.m3u8
 
+#EXTINF:-1 tvg-id="57" tvg-name="Ruposhi Bangla" tvg-logo="http://data.jaagobd.com/media/channel_logos/rb.png" group-title="India",Ruposhi Bangla 🔰KB★
+https://app.uckingcrazy1.workers.dev/api/play/Ruposhi%20Bangla.m3u8
+
 #EXTINF:-1 tvg-id="105" tvg-name="SET hindi" tvg-logo="" group-title="India",SET hindi 🔰KB★
 https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
 
@@ -138,10 +144,10 @@ https://e77bef9b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2
 https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/chunklist_b2628000.m3u8
 
 #EXTINF:-1 tvg-id="233" tvg-name="Star Gold HD" tvg-logo="https://i.postimg.cc/6pCXvxyz/20240823_022553.png" group-title="India",Star Gold HD 🔰KB★
-https://livetv.shamon-cable.net/proxy/proxy.php?id=8bd215dd4f5cb9b142b0086b8fc2d123e899
+https://livetv.shamon-cable.net/proxy/proxy.php?id=f84b17f0cdfb5eefbd8bd8ffcdfe06d3897b
 
 #EXTINF:-1 tvg-id="234" tvg-name="Star Gold Select" tvg-logo="https://i.postimg.cc/6pCXvxyz/20240823_022553.png" group-title="India",Star Gold Select 🔰KB★
-https://livetv.shamon-cable.net/proxy/proxy.php?id=7eba3ea0658dc43ed2d5f1cfa609823d7e4d
+https://livetv.shamon-cable.net/proxy/proxy.php?id=e740d20852998a6fce9f1319c9c99482da84
 
 #EXTINF:-1 tvg-id="85" tvg-name="STAR MAA MOVIES HD" tvg-logo="https://go4.pw/ASIA/INDIA/sky-star-movie.png" group-title="India",STAR MAA MOVIES HD 🔰KB★
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8
@@ -294,19 +300,16 @@ https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-s
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 
 #EXTINF:-1 tvg-id="235" tvg-name="Star Movies HD" tvg-logo="https://i.postimg.cc/SQZ5GM52/Star-Movies.jpg" group-title="Movies",Star Movies HD 🔰KB★
-https://livetv.shamon-cable.net/proxy/proxy.php?id=9749e045efab832c3f45c62130607f6241a2
+https://livetv.shamon-cable.net/proxy/proxy.php?id=4ac7c7e60d6f1a8ab2519c2d1620eac9eaf4
 
 #EXTINF:-1 tvg-id="236" tvg-name="Star Movies Select" tvg-logo="https://i.imgur.com/CadZIdk.png" group-title="Movies",Star Movies Select 🔰KB★
-https://livetv.shamon-cable.net/proxy/proxy.php?id=c14d6aeba41cf3b314e5c403b4239d985588
+https://livetv.shamon-cable.net/proxy/proxy.php?id=1011c7cdd009ae78cd7e5d5704eaea27b77b
 
 #EXTINF:-1 tvg-id="42" tvg-name="w_300,q_85/CXz4PJwBcqxnFHJBPwrG/posters/2f913e34-3a6c-45e6-9f1f-97bf129a2ff5.png  group-title= Bangla ,Movie Bangla" tvg-logo="" group-title="Movies",w_300,q_85/CXz4PJwBcqxnFHJBPwrG/posters/2f913e34-3a6c-45e6-9f1f-97bf129a2ff5.png" group-title="Bangla",Movie Bangla 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8
 
 #EXTINF:-1 tvg-id="159" tvg-name="9X Jalwa" tvg-logo="https://imglink.cc/cdn/IYDn_LwwiV.png" group-title="Music",9X Jalwa 🔰KB★
 https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8
-
-#EXTINF:-1 tvg-id="158" tvg-name="9X Tashan" tvg-logo="https://imglink.cc/cdn/IYDn_LwwiV.png" group-title="Music",9X Tashan 🔰KB★
-https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
 
 #EXTINF:-1 tvg-id="160" tvg-name="9XM" tvg-logo="https://i.postimg.cc/SRKS6TwR/20240823_022008.png" group-title="Music",9XM 🔰KB★
 https://wiselp.wiseplayout.com/9XM/master.m3u8
@@ -322,9 +325,6 @@ https://tvsen6.aynaott.com/mtv/mono.m3u8
 
 #EXTINF:-1 tvg-id="163" tvg-name="Rana Cable Music" tvg-logo="https://imglink.cc/cdn/IYDn_LwwiV.png" group-title="Music",Rana Cable Music 🔰KB★
 https://ranacable.duckdns.org/RanaCableMusic/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="161" tvg-name="Sangeet Bangla" tvg-logo="https://imglink.cc/cdn/LmVOSdl3ku.png" group-title="Music",Sangeet Bangla 🔰KB★
-https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
 
 #EXTINF:-1 tvg-id="162" tvg-name="UNKNOWN" tvg-logo="" group-title="Music",UNKNOWN 🔰KB★
 https://server.gaanbangladark.workers.dev/index.m3u8
@@ -366,22 +366,19 @@ https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
 https://vods2.aynaott.com/gseriesDrama/index.m3u8
 
 #EXTINF:-1 tvg-id="232" tvg-name="Duronto" tvg-logo="https://i.postimg.cc/0QRKCsfQ/20240823_020937.png" group-title="Others",Duronto 🔰KB★
-https://livetv.shamon-cable.net/proxy/proxy.php?id=c4511b6dc0121df0f307bf781372f6249fb9
+https://livetv.shamon-cable.net/proxy/proxy.php?id=f7f78cbd56991eb0a7b77ee1c353d6a740dc
 
 #EXTINF:-1 tvg-id="228" tvg-name="FANCODE 1" tvg-logo="https://i.postimg.cc/ZRV7W8cV/fancode.png" group-title="Others",FANCODE 1 🔰KB★
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-
-#EXTINF:-1 tvg-id="44" tvg-name="Green TV" tvg-logo="https://i.postimg.cc/ry4QcVbh/20240822-231240.png" group-title="Others",Green TV 🔰KB★
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/greentv.stream/index.m3u8
-
-#EXTINF:-1 tvg-id="24" tvg-name="GTV" tvg-logo="https://i.ibb.co.com/cc5rftrN/Gazi-TV.png" group-title="Others",GTV 🔰KB★
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="107" tvg-name="House of Scream" tvg-logo="" group-title="Others",House of Scream 🔰KB★
 https://cc-y2z89muounal4.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-y2z89muounal4/b8b76fc9-0a70-4025-a234-9e29a150048f/0.m3u8
 
 #EXTINF:-1 tvg-id="178" tvg-name="ID HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png" group-title="Others",ID HD 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8
+
+#EXTINF:-1 tvg-id="09" tvg-name="Independent TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1778087037971.png" group-title="Others",Independent TV 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
 
 #EXTINF:-1 tvg-id="114" tvg-name="KBS World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/06/30/images_59a9a82a8d9a83e385137488f082edba_goplay_poster.png" group-title="Others",KBS World 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8
@@ -401,9 +398,6 @@ https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="99" tvg-name="SONYONE HITS COMDIE" tvg-logo="" group-title="Others",SONYONE HITS COMDIE 🔰KB★
 https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
 
-#EXTINF:-1 tvg-id="46" tvg-name="Thikana" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b9a8bdbfcea2fb4656204d06f615682a_playmist_thikana400x400.jpg" group-title="Others",Thikana 🔰KB★
-https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="34" tvg-name="w_300,q_85/KECGB54BuUSiBsg_dHyj/posters/58af9c58-ed80-458c-af13-cf381680cec6.png  group-title= Bangla ,Rajdhani TV" tvg-logo="" group-title="Others",w_300,q_85/KECGB54BuUSiBsg_dHyj/posters/58af9c58-ed80-458c-af13-cf381680cec6.png" group-title="Bangla",Rajdhani TV 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
 
@@ -418,6 +412,12 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
 
 #EXTINF:-1 tvg-id="222" tvg-name="Bahrain Sports 1" tvg-logo="https://s3.aynaott.com/storage/0ec8d8b83b191cf915316a1751c8787e" group-title="Sports",Bahrain Sports 1 🔰KB★
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="214" tvg-name="Bein Sports 4" tvg-logo="https://i.postimg.cc/B6TPgPPT/20250120_193903.png" group-title="Sports",Bein Sports 4 🔰KB★
+https://online-tv-3-jvhn.onrender.com/api/proxy?url=http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6125/index.m3u8
+
+#EXTINF:-1 tvg-id="215" tvg-name="Bein Sports 5" tvg-logo="https://i.postimg.cc/B6TPgPPT/20250120_193903.png" group-title="Sports",Bein Sports 5 🔰KB★
+https://online-tv-3-jvhn.onrender.com/api/proxy?url=http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6126/index.m3u8
 
 #EXTINF:-1 tvg-id="221" tvg-name="Cricket Gold" tvg-logo="https://s3.aynaott.com/storage/7d20b575edc4e4b5276faa8c246e72a4" group-title="Sports",Cricket Gold 🔰KB★
 https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
@@ -468,7 +468,7 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
 https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409/variant/22100007.m3u8
 
 #EXTINF:-1 tvg-id="241" tvg-name="Sports Grid" tvg-logo="https://s3.aynaott.com/storage/1aa37e387ed56a1260b285558eec7c46" group-title="Sports",Sports Grid 🔰KB★
-https://livetv.shamon-cable.net/proxy/proxy.php?id=b05c9d1519a5bac6c7d6858e471f5b4eab42
+https://livetv.shamon-cable.net/proxy/proxy.php?id=61a5ff763e6322454d3e7dd361e23bfa626f
 
 #EXTINF:-1 tvg-id="220" tvg-name="Tahora sports" tvg-logo="https://imglink.cc/cdn/RY7jBwPKAr.jpg" group-title="Sports",Tahora sports 🔰KB★
 https://tda-nnaa-drct-pa6dy.fast.nbcuni.com/live/master_2.m3u8

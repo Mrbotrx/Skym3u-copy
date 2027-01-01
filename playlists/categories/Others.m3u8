@@ -7,13 +7,13 @@
 # Facebook: www.Facebook.com/kallyan.biswas.28
 # Telegram: https://t.me/iptvlinksm3u8
 # Playlist: VIPMOD_KB - Others
-# Total Channels: 23
-# Working Channels: 23
-# Total Streams: 23
+# Total Channels: 21
+# Working Channels: 21
+# Total Streams: 21
 # Backup Streams: 0
 # Total Categories: 1
 # Permanent Channels: 0
-# Last Updated: 2027-01-01 03:15:12
+# Last Updated: 2027-01-01 11:43:46
 # Timezone: Asia/Dhaka
 # Status: AUTOMATICALLY UPDATED
 # ============================================
@@ -42,22 +42,19 @@ https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
 https://vods2.aynaott.com/gseriesDrama/index.m3u8
 
 #EXTINF:-1 tvg-id="232" tvg-name="Duronto" tvg-logo="https://i.postimg.cc/0QRKCsfQ/20240823_020937.png" group-title="Others",Duronto 🔰KB★
-https://livetv.shamon-cable.net/proxy/proxy.php?id=c4511b6dc0121df0f307bf781372f6249fb9
+https://livetv.shamon-cable.net/proxy/proxy.php?id=f7f78cbd56991eb0a7b77ee1c353d6a740dc
 
 #EXTINF:-1 tvg-id="228" tvg-name="FANCODE 1" tvg-logo="https://i.postimg.cc/ZRV7W8cV/fancode.png" group-title="Others",FANCODE 1 🔰KB★
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-
-#EXTINF:-1 tvg-id="44" tvg-name="Green TV" tvg-logo="https://i.postimg.cc/ry4QcVbh/20240822-231240.png" group-title="Others",Green TV 🔰KB★
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/greentv.stream/index.m3u8
-
-#EXTINF:-1 tvg-id="24" tvg-name="GTV" tvg-logo="https://i.ibb.co.com/cc5rftrN/Gazi-TV.png" group-title="Others",GTV 🔰KB★
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="107" tvg-name="House of Scream" tvg-logo="" group-title="Others",House of Scream 🔰KB★
 https://cc-y2z89muounal4.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-y2z89muounal4/b8b76fc9-0a70-4025-a234-9e29a150048f/0.m3u8
 
 #EXTINF:-1 tvg-id="178" tvg-name="ID HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png" group-title="Others",ID HD 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8
+
+#EXTINF:-1 tvg-id="09" tvg-name="Independent TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1778087037971.png" group-title="Others",Independent TV 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
 
 #EXTINF:-1 tvg-id="114" tvg-name="KBS World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/06/30/images_59a9a82a8d9a83e385137488f082edba_goplay_poster.png" group-title="Others",KBS World 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8
@@ -76,9 +73,6 @@ https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/
 
 #EXTINF:-1 tvg-id="99" tvg-name="SONYONE HITS COMDIE" tvg-logo="" group-title="Others",SONYONE HITS COMDIE 🔰KB★
 https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
-
-#EXTINF:-1 tvg-id="46" tvg-name="Thikana" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b9a8bdbfcea2fb4656204d06f615682a_playmist_thikana400x400.jpg" group-title="Others",Thikana 🔰KB★
-https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="34" tvg-name="w_300,q_85/KECGB54BuUSiBsg_dHyj/posters/58af9c58-ed80-458c-af13-cf381680cec6.png  group-title= Bangla ,Rajdhani TV" tvg-logo="" group-title="Others",w_300,q_85/KECGB54BuUSiBsg_dHyj/posters/58af9c58-ed80-458c-af13-cf381680cec6.png" group-title="Bangla",Rajdhani TV 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
