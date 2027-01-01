@@ -7,13 +7,13 @@
 # Facebook: www.Facebook.com/kallyan.biswas.28
 # Telegram: https://t.me/iptvlinksm3u8
 # Playlist: VIPMOD_KB
-# Total Channels: 149
-# Working Channels: 149
-# Total Streams: 149
+# Total Channels: 147
+# Working Channels: 147
+# Total Streams: 147
 # Backup Streams: 0
 # Total Categories: 12
 # Permanent Channels: 1
-# Last Updated: 2027-01-01 19:22:40
+# Last Updated: 2027-01-01 20:38:47
 # Timezone: Asia/Dhaka
 # Status: AUTOMATICALLY UPDATED
 # ============================================
@@ -85,12 +85,6 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chun
 
 #EXTINF:-1 tvg-id="81" tvg-name="COLORS GUJRATI" tvg-logo="https://go4.pw/ASIA/INDIA/COLORS.png" group-title="India",COLORS GUJRATI 🔰KB★
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/chunklist_b2628000.m3u8
-
-#EXTINF:-1 tvg-id="83" tvg-name="Dangal TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/36/Dangalv2.png" group-title="India",Dangal TV 🔰KB★
-https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8
-
-#EXTINF:-1 tvg-id="84" tvg-name="DANGAL2" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ac/Dangal_2.png" group-title="India",DANGAL2 🔰KB★
-https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8
 
 #EXTINF:-1 tvg-id="89" tvg-name="DIL SE Movie" tvg-logo="https://imglink.cc/cdn/cScI5tEUjV.png" group-title="India",DIL SE Movie 🔰KB★
 https://zee5.cdn.runn.tv/zfast/stream/zeedil/playlist.m3u8
@@ -293,8 +287,8 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 #EXTINF:-1 tvg-id="42" tvg-name="w_300,q_85/CXz4PJwBcqxnFHJBPwrG/posters/2f913e34-3a6c-45e6-9f1f-97bf129a2ff5.png  group-title= Bangla ,Movie Bangla" tvg-logo="" group-title="Movies",w_300,q_85/CXz4PJwBcqxnFHJBPwrG/posters/2f913e34-3a6c-45e6-9f1f-97bf129a2ff5.png" group-title="Bangla",Movie Bangla 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8
 
-#EXTINF:-1 tvg-id="158" tvg-name="9X Tashan" tvg-logo="https://imglink.cc/cdn/IYDn_LwwiV.png" group-title="Music",9X Tashan 🔰KB★
-https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
+#EXTINF:-1 tvg-id="159" tvg-name="9X Jalwa" tvg-logo="https://imglink.cc/cdn/IYDn_LwwiV.png" group-title="Music",9X Jalwa 🔰KB★
+https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8
 
 #EXTINF:-1 tvg-id="160" tvg-name="9XM" tvg-logo="https://i.postimg.cc/SRKS6TwR/20240823_022008.png" group-title="Music",9XM 🔰KB★
 https://wiselp.wiseplayout.com/9XM/master.m3u8
