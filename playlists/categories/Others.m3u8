@@ -7,13 +7,13 @@
 # Facebook: www.Facebook.com/kallyan.biswas.28
 # Telegram: https://t.me/iptvlinksm3u8
 # Playlist: VIPMOD_KB - Others
-# Total Channels: 20
-# Working Channels: 20
-# Total Streams: 20
+# Total Channels: 21
+# Working Channels: 21
+# Total Streams: 21
 # Backup Streams: 0
 # Total Categories: 1
 # Permanent Channels: 0
-# Last Updated: 2027-01-01 20:38:47
+# Last Updated: 2027-01-02 03:37:10
 # Timezone: Asia/Dhaka
 # Status: AUTOMATICALLY UPDATED
 # ============================================
@@ -49,6 +49,9 @@ https://cc-y2z89muounal4.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73d
 
 #EXTINF:-1 tvg-id="178" tvg-name="ID HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png" group-title="Others",ID HD 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8
+
+#EXTINF:-1 tvg-id="09" tvg-name="Independent TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1778087037971.png" group-title="Others",Independent TV 🔰KB★
+https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
 
 #EXTINF:-1 tvg-id="114" tvg-name="KBS World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/06/30/images_59a9a82a8d9a83e385137488f082edba_goplay_poster.png" group-title="Others",KBS World 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8

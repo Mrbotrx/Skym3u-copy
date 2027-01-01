@@ -7,13 +7,13 @@
 # Facebook: www.Facebook.com/kallyan.biswas.28
 # Telegram: https://t.me/iptvlinksm3u8
 # Playlist: VIPMOD_KB - India
-# Total Channels: 38
-# Working Channels: 38
-# Total Streams: 38
+# Total Channels: 37
+# Working Channels: 37
+# Total Streams: 37
 # Backup Streams: 0
 # Total Categories: 1
 # Permanent Channels: 0
-# Last Updated: 2027-01-01 20:38:47
+# Last Updated: 2027-01-02 03:37:10
 # Timezone: Asia/Dhaka
 # Status: AUTOMATICALLY UPDATED
 # ============================================
@@ -41,6 +41,9 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chun
 #EXTINF:-1 tvg-id="81" tvg-name="COLORS GUJRATI" tvg-logo="https://go4.pw/ASIA/INDIA/COLORS.png" group-title="India",COLORS GUJRATI 🔰KB★
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/chunklist_b2628000.m3u8
 
+#EXTINF:-1 tvg-id="84" tvg-name="DANGAL2" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ac/Dangal_2.png" group-title="India",DANGAL2 🔰KB★
+https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8
+
 #EXTINF:-1 tvg-id="89" tvg-name="DIL SE Movie" tvg-logo="https://imglink.cc/cdn/cScI5tEUjV.png" group-title="India",DIL SE Movie 🔰KB★
 https://zee5.cdn.runn.tv/zfast/stream/zeedil/playlist.m3u8
 
@@ -49,9 +52,6 @@ https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="92" tvg-name="EPIC HD" tvg-logo="https://go4.pw/India/EPIC.png" group-title="India",EPIC HD 🔰KB★
 https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8
-
-#EXTINF:-1 tvg-id="75" tvg-name="Gold Mines" tvg-logo="https://i.postimg.cc/7ZNqRywh/20240823_023440.png" group-title="India",Gold Mines 🔰KB★
-https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
 
 #EXTINF:-1 tvg-id="79" tvg-name="Hindi Classic 24" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="India",Hindi Classic 24 🔰KB★
 https://vods2.aynaott.com/hindimovies/index.m3u8
@@ -70,9 +70,6 @@ https://vg-pitaaratvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413
 
 #EXTINF:-1 tvg-id="71" tvg-name="Roja Movies" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="India",Roja Movies 🔰KB★
 https://stream.rojatv.cloud/rojatv/rojatv/index.m3u8
-
-#EXTINF:-1 tvg-id="57" tvg-name="Ruposhi Bangla" tvg-logo="http://data.jaagobd.com/media/channel_logos/rb.png" group-title="India",Ruposhi Bangla 🔰KB★
-https://app.uckingcrazy1.workers.dev/api/play/Ruposhi%20Bangla.m3u8
 
 #EXTINF:-1 tvg-id="53" tvg-name="Sananda TV" tvg-logo="https://i.postimg.cc/Kc7BJRCy/20240823_020704.png" group-title="India",Sananda TV 🔰KB★
 https://live.sanandatelevision.in/sananda/tracks-v1a1/mono.m3u8

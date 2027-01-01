@@ -7,13 +7,13 @@
 # Facebook: www.Facebook.com/kallyan.biswas.28
 # Telegram: https://t.me/iptvlinksm3u8
 # Playlist: VIPMOD_KB - Kids
-# Total Channels: 28
-# Working Channels: 28
-# Total Streams: 28
+# Total Channels: 26
+# Working Channels: 26
+# Total Streams: 26
 # Backup Streams: 0
 # Total Categories: 1
 # Permanent Channels: 0
-# Last Updated: 2027-01-01 20:38:47
+# Last Updated: 2027-01-02 03:37:10
 # Timezone: Asia/Dhaka
 # Status: AUTOMATICALLY UPDATED
 # ============================================
@@ -53,9 +53,6 @@ https://dtz4aepbew7ez.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 #EXTINF:-1 tvg-id="152" tvg-name="1. Nick German Pluto TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e4/Nickplutotvlogo2023.png" group-title="Kids",1. Nick German Pluto TV 🔰KB★
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5ede448d3d50590007a4419elivestitch/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel&profilesFromStream=true
 
-#EXTINF:-1 tvg-id="132" tvg-name="1. Nick Jr" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/69/Nicktoons_2023_Logo.svg" group-title="Kids",1. Nick Jr 🔰KB★
-https://tvsen5.aynaott.com/nickjr/tracks-v1a1/mono.ts.m3u8
-
 #EXTINF:-1 tvg-id="131" tvg-name="1. Nickelodeon" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0b/Nick_Jr_%28formerly_Noggin%29_New_Logo.jpg" group-title="Kids",1. Nickelodeon 🔰KB★
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 
@@ -76,9 +73,6 @@ https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8
 
 #EXTINF:-1 tvg-id="120" tvg-name="Discovery Kids" tvg-logo="https://i.postimg.cc/wTvMLMp2/20240823_021706.png" group-title="Kids",Discovery Kids 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/discovery_kids_720/index.m3u8
-
-#EXTINF:-1 tvg-id="133" tvg-name="Disney Channel" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_92666995d4995d2bb46b92598d2b3e48_playmist_disney_channel_400x400.jpg" group-title="Kids",Disney Channel 🔰KB★
-https://tvsen5.aynaott.com/disney/index.m3u8
 
 #EXTINF:-1 tvg-id="156" tvg-name="Epic Kids" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gubbare.png" group-title="Kids",Epic Kids 🔰KB★
 https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
