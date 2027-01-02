@@ -7,13 +7,13 @@
 # Facebook: www.Facebook.com/kallyan.biswas.28
 # Telegram: https://t.me/iptvlinksm3u8
 # Playlist: VIPMOD_KB - Movies
-# Total Channels: 9
-# Working Channels: 9
-# Total Streams: 9
+# Total Channels: 10
+# Working Channels: 10
+# Total Streams: 10
 # Backup Streams: 0
 # Total Categories: 1
 # Permanent Channels: 0
-# Last Updated: 2027-01-02 11:08:18
+# Last Updated: 2027-01-02 19:11:04
 # Timezone: Asia/Dhaka
 # Status: AUTOMATICALLY UPDATED
 # ============================================
@@ -37,6 +37,9 @@ https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-s
 
 #EXTINF:-1 tvg-id="111" tvg-name="Sony PIX HD Movies" tvg-logo="https://assets-prod.services.toffeelive.com/Ly6C-JQBv9knK3AHOjXt/posters/252e64ca-8d99-46e7-a951-e10c1703c11d.webp" group-title="Movies",Sony PIX HD Movies 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
+
+#EXTINF:-1 tvg-id="235" tvg-name="Star Movies HD" tvg-logo="https://i.postimg.cc/SQZ5GM52/Star-Movies.jpg" group-title="Movies",Star Movies HD 🔰KB★
+https://livetv.shamon-cable.net/proxy/proxy.php?id=445b363d51bf6364e683658ca6ab0d04eb47
 
 #EXTINF:-1 tvg-id="236" tvg-name="Star Movies Select" tvg-logo="https://i.imgur.com/CadZIdk.png" group-title="Movies",Star Movies Select 🔰KB★
 https://livetv.shamon-cable.net/proxy/proxy.php?id=34d50be149bb59a399bca8e1beee1cbdd8d4
