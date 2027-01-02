@@ -13,7 +13,7 @@
 # Backup Streams: 0
 # Total Categories: 1
 # Permanent Channels: 0
-# Last Updated: 2027-01-02 03:37:10
+# Last Updated: 2027-01-02 11:08:18
 # Timezone: Asia/Dhaka
 # Status: AUTOMATICALLY UPDATED
 # ============================================
@@ -41,6 +41,9 @@ https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
 #EXTINF:-1 tvg-id="47" tvg-name="Drama 24" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/30554e50000b538aef52a9181052af56.jpg" group-title="Others",Drama 24 🔰KB★
 https://vods2.aynaott.com/gseriesDrama/index.m3u8
 
+#EXTINF:-1 tvg-id="232" tvg-name="Duronto" tvg-logo="https://i.postimg.cc/0QRKCsfQ/20240823_020937.png" group-title="Others",Duronto 🔰KB★
+https://livetv.shamon-cable.net/proxy/proxy.php?id=68475889d833336d9ef3a18dcc303955e556
+
 #EXTINF:-1 tvg-id="228" tvg-name="FANCODE 1" tvg-logo="https://i.postimg.cc/ZRV7W8cV/fancode.png" group-title="Others",FANCODE 1 🔰KB★
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
 
@@ -49,9 +52,6 @@ https://cc-y2z89muounal4.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73d
 
 #EXTINF:-1 tvg-id="178" tvg-name="ID HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png" group-title="Others",ID HD 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8
-
-#EXTINF:-1 tvg-id="09" tvg-name="Independent TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1778087037971.png" group-title="Others",Independent TV 🔰KB★
-https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
 
 #EXTINF:-1 tvg-id="114" tvg-name="KBS World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/06/30/images_59a9a82a8d9a83e385137488f082edba_goplay_poster.png" group-title="Others",KBS World 🔰KB★
 https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8
